@@ -1,0 +1,46 @@
+## About
+
+FluidSynth is a real-time software synthesizer based on the [SoundFont] 2 specifications.
+
+## Features
+
+* Cross platform support (Linux, Mac OSX and Windows to name a few)
+* [SoundFont] 2 support
+* Realtime effect modulation using [SoundFont] 2.01 modulators
+* Shared library which can be used in other programs
+* Built in command line shell
+* Playback of MIDI files
+
+The [Applications] page has a growing list of other software which uses FluidSynth.
+
+[MadeWithFluidSynth] is a page for users to post links to their Music and Audio creations made with [FluidSynth].
+
+## DOCUMENTATION
+
+The [Documentation] page contains information for both users and developers on FluidSynth.
+
+## Applications
+
+FluidSynth currently has only a command line and shell interface which comes built in. Most users will likely want to use another application which interfaces to FluidSynth and provides a more friendly GUI.
+
+The [Applications] page is a list of other applications which use FluidSynth.
+
+## LICENSE
+
+The source code for FluidSynth is distributed under the terms of the GNU Lesser General Public License. There is also a [LicensingFAQ] with a special page about the Apple App Store.
+
+## MAILING LISTS
+
+Currently there is only one email list for all discussions related to FluidSynth (developers and users).
+
+Pretty low traffic at the moment.
+
+[fluid-dev mailing list](http://lists.nongnu.org/mailman/listinfo/fluid-dev)
+
+### Current FluidSynth TEAM
+
+* David Henningsson - fluidsynth [dot] web [at] epost [dot] diwic [dot] se
+* Element Green - element [at] elementsofsound [dot] org
+* Pedro Lopez-Cabanillas - plcl [at] users [dot] sf [dot] net
+
+See AUTHORS file for a list of the many other individuals who have contributed to FluidSynth.
