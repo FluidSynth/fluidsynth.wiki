@@ -27,7 +27,7 @@ The [Documentation] page contains information for both users and developers on F
 
 FluidSynth currently has only a command line and shell interface which comes built in. Most users will likely want to use another application which interfaces to FluidSynth and provides a more friendly GUI. 
 
-The [Applications] page is a list of other applications which use FluidSynth. 
+The [Applications](Applications) page is a list of other applications which use FluidSynth. 
 
 **LICENSE**
 
