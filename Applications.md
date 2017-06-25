@@ -1,4 +1,4 @@
-## List of applications using FluidSynth
+### List of applications using FluidSynth
 
 * MidiEditor - a midi editor for linux.
 * Denemo - a front end for LilyPond music typesetter.
