@@ -26,3 +26,25 @@ A: The VST and ASIO headers are incompatible with LGPL as they forbid redistribu
 **Q: Can I use FluidSynth to make commercial music?**
 
 A: Yes, definitely! FluidSynth can not claim anything when it comes to the sound output. Just check the license conditions on the **input** to FluidSynth - i e the midi input and the soundfonts. 
+
+
+## iOS and the App Store
+
+It is questionable whether iOS and the App Store can fulfil the requirements of the LGPL. From a [long thread](http://lists.nongnu.org/archive/html/fluid-dev/2011-09/msg00033.html) on the fluid-dev mailinglist, it was concluded that the developer distributing an application using FluidSynth must fulfil the following conditions: 
+
+  * He/she must release all changes to the FluidSynth source code under the LGPL. 
+  * He/she must release all other code of the application, either as source or as linkable object files, so that an independent user can relink the application with a different version of FluidSynth. 
+
+In addition, the App Store distribution mechanism might be incompatible with the LGPL, so the developer risks that Apple chooses to remove the application. (And as of 2011, Apple has been likely to remove an app if there are legal doubts about it.) To avoid that risk, the developer can choose to distribute his application through e g [Cydia](http://en.wikipedia.org/wiki/Cydia). 
+
+The following FluidSynth copyright holders have agreed not to actively raise complaints against FluidSynth App Store applications, provided the above conditions are met: 
+
+  * Peter Hanappe 
+  * Josh \"Element\" Green 
+  * Pedro Lopez-Cabanillas 
+  * David Henningsson 
+  * Matt Giuca 
+  * Antoine Schmitt 
+  * Jason Vasquez 
+
+However, FluidSynth has a lot of copyright holders, so the above is NOT a guarantee that no complaints will be raised against Apple for distributing FluidSynth. 
