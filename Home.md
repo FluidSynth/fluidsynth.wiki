@@ -2,7 +2,7 @@
 
 ## About
 
-**FluidSynth** is a real-time software synthesizer based on the [SoundFont] 2 specifications. 
+**FluidSynth** is a free software synthesizer. Its currently based on the [SoundFont] 2 specifications and supports real time MIDI effect controls. It can be used as a shared library for embedding in other applications, can play MIDI files and has a command line shell. Many other applications use FluidSynth for audio synthesis.
 
 **Features**
 
