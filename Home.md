@@ -2,26 +2,26 @@
 
 ## About
 
-**FluidSynth** is a free software synthesizer. Its currently based on the [SoundFont] 2 specifications and supports real time MIDI effect controls. It can be used as a shared library for embedding in other applications, can play MIDI files and has a command line shell. Many other applications use FluidSynth for audio synthesis.
+**FluidSynth** is a free software synthesizer. Its currently based on the [[SoundFont]] 2 specifications and supports real time MIDI effect controls. It can be used as a shared library for embedding in other applications, can play MIDI files and has a command line shell. Many other applications use FluidSynth for audio synthesis.
 
 **Features**
 
   * Cross platform support (Linux, Mac OSX and Windows to name a few) 
-  * [SoundFont] 2 support 
-  * Realtime effect modulation using [SoundFont] 2.01 modulators 
+  * [[SoundFont]] 2 support 
+  * Realtime effect modulation using [[SoundFont]] 2.01 modulators 
   * Shared library which can be used in other programs 
   * Built in command line shell 
   * Playback of MIDI files 
 
 The [Applications](Applications) page has a growing list of other software which uses FluidSynth. 
 
-[MadeWithFluidSynth] is a page for users to post links to their Music and Audio creations made with [FluidSynth]. 
+[[MadeWithFluidSynth]] is a page for users to post links to their Music and Audio creations made with FluidSynth. 
 
 * * *
 
 **DOCUMENTATION**
 
-The [Documentation] page contains information for both users and developers on FluidSynth. 
+The [[Documentation]] page contains information for both users and developers on FluidSynth. 
 
 **Applications**
 
@@ -31,7 +31,7 @@ The [Applications](Applications) page is a list of other applications which use 
 
 **LICENSE**
 
-The source code for FluidSynth is distributed under the terms of the [GNU Lesser General Public License](http://www.gnu.org/licenses/lgpl.html). There is also a [LicensingFAQ] with a special page about the [Apple App Store](LicensingFAQ-AppStore). 
+The source code for FluidSynth is distributed under the terms of the [[GNU Lesser General Public License]](http://www.gnu.org/licenses/lgpl.html). There is also a [[LicensingFAQ]] with a special page about the [Apple App Store](LicensingFAQ-AppStore). 
 
 **MAILING LISTS**
 
