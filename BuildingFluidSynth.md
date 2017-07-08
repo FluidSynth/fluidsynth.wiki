@@ -2,6 +2,8 @@
 
 This page describes building FluidSynth using the deprecated Auto-tools build system. You perhaps want to consider building [[FluidSynth using CMake|BuildingWithCMake]]
 
+***
+
 # Tips on building FluidSynth
 
 Here you will find some information on building FluidSynth on various platforms from the subversion repository. 
