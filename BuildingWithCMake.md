@@ -1,7 +1,5 @@
 # Building FluidSynth with CMake
 
-Note: the former [auto-tools based build system](BuildingFluidSynth) is deprecated. 
-
 ## What is CMake?
 
 CMake is a cross platform build system, that can be used to replace the old auto-tools, providing a nice building environment and advanced features. Some of these features are: 
