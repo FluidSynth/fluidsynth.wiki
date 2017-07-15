@@ -14,16 +14,17 @@ Building [FluidSynth] requires your normal list of applications one would find o
 ### Optional
 
   * [libsndfile](http://www.mega-nerd.com/libsndfile/) - For rendering MIDI to audio files of different formats. 
-  * [JACK](http://jackaudio.org) - Jack Audio Connection Kit, inter-application audio routing found on Linux and Mac OS X 
-  * [ALSA](http://www.alsa-project.org) - Modern audio system found on Linux. FluidSynth supports audio output and the ALSA MIDI sequencer 
+  * [JACK](http://jackaudio.org) - Jack Audio Connection Kit, inter-application audio routing found on Linux and Mac OS X
+  * [ALSA](http://www.alsa-project.org) - Modern audio system found on Linux. FluidSynth supports audio output and the ALSA MIDI sequencer
   * [OSS](http://www.opensound.com) - Open Sound System (the older Unix sound system) 
-  * [PulseAudio](http://www.pulseaudio.org) - Linux sound server 
-  * CoreAudio - Audio system found on Mac OS X 
-  * DirectSound - Sound drivers found on Windows sytems 
-  * [MidiShare](http://midishare.sourceforge.net) - Cross platform MIDI environment 
-  * [LASH](http://www.nongnu.org/lash) - LASH Audio Session Handler, session management support for ALSA and Jack applications 
-  * [LADSPA](http://www.ladspa.org) - Audio plugin architecture. FluidSynth can use LADSPA plugins (**enabling LADSPA support currently not recommended**) 
-  * Readline - For improved command line editing features in the built in shell 
+  * [PortAudio](http://www.portaudio.com) - Free, cross-platform, audio I/O library
+  * [PulseAudio](http://www.pulseaudio.org) - Linux sound server
+  * CoreAudio - Audio system found on Mac OS X
+  * DirectSound - Sound drivers found on Windows sytems
+  * [MidiShare](http://midishare.sourceforge.net) - Cross platform MIDI environment
+  * [LASH](http://www.nongnu.org/lash) - LASH Audio Session Handler, session management support for ALSA and Jack applications
+  * [LADSPA](http://www.ladspa.org) - Audio plugin architecture. FluidSynth can use LADSPA plugins (**enabling LADSPA support currently not recommended**)
+  * Readline - For improved command line editing features in the built in shell
 
 # Distributions
 
