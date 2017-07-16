@@ -21,7 +21,7 @@ You need CMake 2.6 or later to build FluidSynth.
   * [pkg-config](http://pkg-config.freedesktop.org/wiki/) tool. 
   * [glib and gthread](http://www.gtk.org) libraries. 
 
-Some other libraries can be optionally included at build time, providing additional functionality. 
+Some other libraries can be [optionally included](https://github.com/FluidSynth/fluidsynth/wiki/Download#optional) at build time, providing additional functionality. 
 
 ## Common Tips
 
