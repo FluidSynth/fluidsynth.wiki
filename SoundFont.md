@@ -1,4 +1,4 @@
-**SoundFont** is a file format for sample based instrument sounds. You will need a SoundFont to use [FluidSynth]. 
+**SoundFont** is a file format for sample based instrument sounds. You will need a SoundFont to use FluidSynth. 
 
 If you just need to play General Midi files, these SoundFonts are known to work well with FluidSynth: 
 
@@ -10,7 +10,11 @@ More download sites for SoundFonts:
   * [Hammersound](http://www.hammersound.net/) - A nice resource for downloading free SoundFont instrument files. 
   * [ResonanceDB](http://sounds.resonance.org/) (Currently down, until a new hosting location is found) 
 
-**Developer Resources**
+### SoundFont editors
+
+For an up-to-date list of available soundfont editors, please consult the projects [README](https://github.com/FluidSynth/fluidsynth/blob/master/README.md) file.
+
+### Developer Resources
 
 The SoundFont format was originally created by Creative Labs and EMU Systems and used in the SoundBlaster AWE 32 and later cards. There are now many other hardware platforms and software synthesizers supporting this format. SoundFont 2.0 and later are open formats and the specification is freely available. 
 
