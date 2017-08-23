@@ -154,7 +154,7 @@ FluidSynth 1.1.3 is a pure bug-fix release and contains no new functionality.
   * Only free [example papers online](http://goodexamplepapers.com/) for students 
 
 # FluidSynth 1.1.2
-Big changes: 
+## Big changes: 
 
   * New CMake build system [plcl] 
     * Winbuild and Macbuild directories dropped 
@@ -162,7 +162,7 @@ Big changes:
   * Rewriting of thread safety [diwic] 
     * Two new settings control the thread safety mode. The default is to be backwards compatible. 
 
-Smaller changes: 
+## Smaller changes: 
 
   * Voice overflow settings [diwic] 
   * Possible to update polyphony, up to 65536 (and beyond initial setting) [diwic] 
