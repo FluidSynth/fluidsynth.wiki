@@ -1,3 +1,13 @@
+* [1.1.6](#fluidsynth-116)
+* [1.1.5](#fluidsynth-115)
+* [1.1.4](#fluidsynth-114)
+* [1.1.3](#fluidsynth-113)
+* [1.1.2](#fluidsynth-112)
+* [1.1.1](#fluidsynth-111---clarity)
+* [1.1.0](#fluidsynth-110---a-more-solid-fluid)
+* [1.0.9](#fluidsynth-109---a-sound-future)
+* [1.0.8](#fluidsynth-108---its-about-funky-time)
+
 # FluidSynth 1.1.6
 ## Fixes and changes
 
