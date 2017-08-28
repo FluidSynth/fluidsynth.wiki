@@ -26,6 +26,7 @@
   * [LMMS](http://lmms.sourceforge.net/) - Linux Multimedia Studio, a free cross-platform software which allows you to produce music with your computer. 
   * [TuxGuitar](http://www.tuxguitar.com.ar/) - A multitrack guitar tablature editor and player that supports many tablature file formats. 
   * [Quote2Note](http://quote2note.larrylang.net/) - Translates stock quotes into musical notes. 
-  * [SoundFont-Midi-Player](https://play.google.com/store/apps/details?id=org.greh.soundfontmidiplayer) - Android MIDI player app with fast switching of SoundFont files. 
+  * [SoundFont-Midi-Player](https://play.google.com/store/apps/details?id=org.greh.soundfontmidiplayer) - Android MIDI player app with fast switching of SoundFont files.
+  * [ANMP](https://www.github.com/derselbst/ANMP) - A multichannel loopable music player.
 
 Feel free to add your application to this page if it uses FluidSynth.
