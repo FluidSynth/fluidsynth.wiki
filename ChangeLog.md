@@ -1,3 +1,4 @@
+* [1.1.7](#fluidsynth-117)
 * [1.1.6](#fluidsynth-116)
 * [1.1.5](#fluidsynth-115)
 * [1.1.4](#fluidsynth-114)
@@ -8,15 +9,19 @@
 * [1.0.9](#fluidsynth-109---a-sound-future)
 * [1.0.8](#fluidsynth-108---its-about-funky-time)
 
+
+# FluidSynth 1.1.7
+...
+
 # FluidSynth 1.1.6
 ## Fixes and changes
 
-  * Handle MIDI End of track events, ticket [#101](/apps/trac/fluidsynth/ticket/101) (Matt Giuca) 
-  * Prevent broken rendering after an voice overflow, ticket [#100](/apps/trac/fluidsynth/ticket/100) (diwic) 
-  * Enable long arguments where available (plcl) 
-  * Windows: Install fluidsynth.pc (pkg-config spec), ticket [#102](/apps/trac/fluidsynth/ticket/102) (plcl) 
-  * Mac OS X Lion: Fix build failure, ticket [#105](/apps/trac/fluidsynth/ticket/105) (twobits) 
-  * Linux: Prevent libdbus crash (diwic) 
+* Handle MIDI End of track events, ticket #100 (Matt Giuca)
+* Prevent broken rendering after an voice overflow, ticket #99  (diwic)
+* Enable long arguments where available (plcl)
+* Windows: Install fluidsynth.pc (pkg-config spec), ticket #101 (plcl)
+* Mac OS X Lion: Fix build failure, ticket #104  (twobits)
+* Linux: Prevent libdbus crash (diwic)
 
 ## Test results from the FluidSynth tester program
 
