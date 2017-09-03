@@ -43,6 +43,10 @@ Pretty low traffic at the moment.
 
 **Current FluidSynth TEAM**
 
+  * Tom Moebert - tom [d0t] mbrt [at] gmail [d0t] com
+
+**Former FluidSynth TEAM**
+
   * David Henningsson - fluidsynth [dot] web [at] epost [dot] diwic [dot] se
   * Element Green - element [at] elementsofsound [dot] org
   * Pedro Lopez-Cabanillas - plcl [at] users [dot] sf [dot] net
