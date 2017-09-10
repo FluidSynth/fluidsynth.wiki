@@ -7,7 +7,7 @@
   * If there are any new API features or settings, they should be documented in the developers reference document.
   * Update man page with any new command line or settings options
   * Generate new Doxyfile
-
+  * `find . -type f -exec sed -i 's/@NEXT_RELEASE@/REAL_VERSION/g' {} +` with REAL_VERSION=x.y.z
 ## Actual release
 
   * Do a clean checkout from SVN and make a tag 
