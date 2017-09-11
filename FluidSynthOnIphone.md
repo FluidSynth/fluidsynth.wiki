@@ -5,4 +5,4 @@ Thanks go to John Swensen for providing these instructions.
   1. Put the script in the same directory as the configure file. 
   1. Execute `./build_for_iphoneos.sh simulator --disable-jack-support --disable-coreaudio --disable-coremidi --without-readline` for the simulator build or `./build_for_iphoneos.sh device --disable-jack-support --disable-coreaudio --disable-coremidi --without-readline` for the device build 
 
-Please see the [App Store Licensing FAQ](LicensingFAQ-AppStore) about possible licensing issues for iOS and App Store. 
+Please see the [App Store Licensing FAQ](https://github.com/FluidSynth/fluidsynth/wiki/LicensingFAQ#ios-and-the-app-store) about possible licensing issues for iOS and App Store. 
