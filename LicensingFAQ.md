@@ -13,7 +13,7 @@ More information about LGPL is available on <http://www.gnu.org>.
 
 **Q: Can I include FluidSynth in an iPhone app which I sell on Apple's app store?**
 
-A: Please see [this page](LicensingFAQ-AppStore) for information. 
+A: Please see [here](https://github.com/FluidSynth/fluidsynth/wiki/LicensingFAQ#ios-and-the-app-store) for information. 
 
 **Q: I'm willing to pay for a commercial license of FluidSynth. Is there someone I can contact?**
 
