@@ -31,7 +31,7 @@ The [Applications](Applications) page is a list of other applications which use 
 
 **LICENSE**
 
-The source code for FluidSynth is distributed under the terms of the [GNU Lesser General Public License](https://www.gnu.org/licenses/old-licenses/lgpl-2.1.html). There is also a [[LicensingFAQ]] with a special page about the [Apple App Store](LicensingFAQ-AppStore). 
+The source code for FluidSynth is distributed under the terms of the [GNU Lesser General Public License](https://www.gnu.org/licenses/old-licenses/lgpl-2.1.html). There is also a [[LicensingFAQ]] with a special section about the [Apple App Store](https://github.com/FluidSynth/fluidsynth/wiki/LicensingFAQ#ios-and-the-app-store). 
 
 **MAILING LISTS**
 
