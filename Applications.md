@@ -1,10 +1,10 @@
 ### List of applications using FluidSynth
 
-  * [MidiEditor](http://midieditor.sourceforge.net/) - a midi editor for linux. 
-  * [Denemo](http://www.denemo.org) - a front end for [LilyPond](http:///www.lilypond.org) music typesetter. 
+  * [MidiEditor](http://midieditor.sourceforge.net/) - A midi editor for linux. 
+  * [Denemo](http://www.denemo.org) - A front end for [LilyPond](http:///www.lilypond.org) music typesetter. 
   * [Swami](http://swami.sourceforge.net) - A collection of software projects for editing and sharing instruments by Josh Green (also the current maintainer of FluidSynth). 
   * [QSynth](http://qsynth.sourceforge.net) - A Qt front-end for FluidSynth brought to you by Rui Capela. 
-  * [aisings.com](http://aisings.com) - Automatic AI based music generation site that pulls influence from example music. New features under development 
+  * [aisings.com](http://aisings.com) - An automatic AI based music generation site that pulls influence from example music. New features under development. 
   * [MusE](http://lmuse.sourceforge.net) - Linux Music Editor by Werner Schweer, a multi-track sequencer and audio application. 
   * [fluid~](http://www.footils.org/cgi-bin/cms/?show_article=17) - A SoundFont external for Pd and Max/MSP by Frank Barknecht (is now distributed with FluidSynth). 
   * [FluidGUI](http://fluidgui.sourceforge.net/) - A graphical front-end for FluidSynth by Ken Ellinwood. 
@@ -17,13 +17,13 @@
   * [jOrgan](http://jorgan.sourceforge.net/) - Java virtual organ utilizing FluidSynth for pipe sound generation. 
   * [PianoBooster ](http://pianobooster.sourceforge.net/) - An MIDI File Player that teaches you how to play the piano. 
   * [Fluidsynth-DSSI](http://sourceforge.net/projects/dssi/files/fluidsynth-dssi/) - DSSI frontend for FluidSynth. 
-  * [MonAMI](http://monami.sourceforge.net/) - MonAMI is a universal sensor framework, with a FluidSynth reporting plugin. 
+  * [MonAMI](http://monami.sourceforge.net/) - A universal sensor framework, with a FluidSynth reporting plugin. 
   * [Gluid](http://herewe.servebeer.com/gluid/) - Gluid is a mini FluidSynth frontend for the system tray 
-  * [KMid](http://kmid2.sourceforge.net/) - KMid is a featured KDE4 MIDI/karaoke player 
+  * [KMid](http://kmid2.sourceforge.net/) - A featured KDE4 MIDI/karaoke player 
   * [MuseScore](http://musescore.org/) - Free music composition &amp; notation software 
   * [VMPK &amp; FluidSynth](http://store.ovi.com/content/210572) - Virtual MIDI Piano Keyboard with FluidSynth for MeeGo Harmattan devices (Nokia N9 and N950). 
-  * [ScoreDate](http://www.mindmatter.it/scoredate/) - open source software written in Java that helps musicians to learn music reading and ear training 
-  * [LMMS](http://lmms.sourceforge.net/) - Linux Multimedia Studio, a free cross-platform software which allows you to produce music with your computer. 
+  * [ScoreDate](http://www.mindmatter.it/scoredate/) - An open source software written in Java that helps musicians to learn music reading and ear training 
+  * [LMMS](http://github.com/LMMS) - A free and open-source cross-platform digital audio workstation.
   * [TuxGuitar](http://www.tuxguitar.com.ar/) - A multitrack guitar tablature editor and player that supports many tablature file formats. 
   * [Quote2Note](http://quote2note.larrylang.net/) - Translates stock quotes into musical notes. 
   * [SoundFont-Midi-Player](https://play.google.com/store/apps/details?id=org.greh.soundfontmidiplayer) - Android MIDI player app with fast switching of SoundFont files.
