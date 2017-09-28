@@ -12,7 +12,7 @@
   * [jOrgan](http://jorgan.sourceforge.net/) - java virtual organ utilizing FluidSynth for pipe sound generation.  
   * [KMid](http://kmid2.sourceforge.net/) - featured KDE4 MIDI/karaoke player. 
   * [LMMS](http://github.com/LMMS) - free and open-source cross-platform digital audio workstation.
-  * [MidiEditor](http://midieditor.sourceforge.net/) - midi editor for linux. 
+  * [MidiEditor](http://midieditor.sourceforge.net/) - midi editor for Linux. 
   * [MonAMI](http://monami.sourceforge.net/) - universal sensor framework, with a FluidSynth reporting plugin. 
   * [MusE](http://lmuse.sourceforge.net) - Linux Music Editor by Werner Schweer, a multi-track sequencer and audio application. 
   * [MuseScore](http://musescore.org/) - free music composition &amp; notation software. 
@@ -24,7 +24,7 @@
   * [SoundFont-Midi-Player](https://play.google.com/store/apps/details?id=org.greh.soundfontmidiplayer) - Android MIDI player app with fast switching of SoundFont files. 
   * [Swami](http://swami.sourceforge.net) - collection of software projects for editing and sharing instruments by Josh Green (also the current maintainer of FluidSynth). 
   * [The Miditzer](http://www.VirtualOrgan.com) - computer program for PC's that lets you recreate a Wurlitzer Style 216 theater organ. 
-  * [TuxGuitar](http://www.tuxguitar.com.ar/) - multitrack guitar tablature editor and player that supports many tablature file formats. 
+  * [TuxGuitar](http://www.tuxguitar.com.ar/) - multi-track guitar tablature editor and player that supports many tablature file formats. 
   * [VLC](http://www.videolan.org/) - highly portable multimedia player for various audio and video formats. 
   * [VMPK &amp; FluidSynth](http://store.ovi.com/content/210572) - virtual MIDI Piano Keyboard with FluidSynth for MeeGo Harmattan devices (Nokia N9 and N950). 
   * [Z-Maestro](http://www.z-sys.org/products/zmaestro) - Windows application which aims to be similar to Apple Garageband by Zachary Northrup. 
