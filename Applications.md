@@ -4,11 +4,11 @@
   * [ANMP](https://www.github.com/derselbst/ANMP) - multi-channel loopable music player. 
   * [Denemo](http://www.denemo.org) - front end for [LilyPond](http:///www.lilypond.org) music typesetter. 
   * [fluid~](http://www.footils.org/cgi-bin/cms/?show_article=17) - SoundFont external for Pd and Max/MSP by Frank Barknecht (is now distributed with FluidSynth). 
-  * [FluidGUI](http://fluidgui.sourceforge.net/) - graphical front-end for FluidSynth by Ken Ellinwood. 
-  * [Fluidsynth-DSSI](http://sourceforge.net/projects/dssi/files/fluidsynth-dssi/) - DSSI frontend for FluidSynth. 
+  * [FluidGUI](http://fluidgui.sourceforge.net/) - graphical front end for FluidSynth by Ken Ellinwood. 
+  * [Fluidsynth-DSSI](http://sourceforge.net/projects/dssi/files/fluidsynth-dssi/) - DSSI front end for FluidSynth. 
   * [FluidSynthGUI](http://vkiller2k.users.sourceforge.net/devprojects/FluidSynthGUI/main.php) - windows software sampler based on FluidSynth engine. Select your midi input device, assign sound fonts to channels, and play! 
   * [fluidXtra](http://www.schmittmachine.com/fluidXtra.html) - Xtra (Adobe Director plugin) providing FluidSynth and more to Director (MacOSX and Windows), by Antoine Schmitt. 
-  * [Gluid](http://herewe.servebeer.com/gluid/) - mini FluidSynth frontend for the system tray.
+  * [Gluid](http://herewe.servebeer.com/gluid/) - mini FluidSynth front end for the system tray.
   * [jOrgan](http://jorgan.sourceforge.net/) - java virtual organ utilizing FluidSynth for pipe sound generation.  
   * [KMid](http://kmid2.sourceforge.net/) - featured KDE4 MIDI/karaoke player. 
   * [LMMS](http://github.com/LMMS) - free and open-source cross-platform digital audio workstation.
@@ -17,7 +17,7 @@
   * [MusE](http://lmuse.sourceforge.net) - Linux Music Editor by Werner Schweer, a multi-track sequencer and audio application. 
   * [MuseScore](http://musescore.org/) - free music composition &amp; notation software. 
   * [PianoBooster ](http://pianobooster.sourceforge.net/) - MIDI File Player that teaches you how to play the piano. 
-  * [QSynth](http://qsynth.sourceforge.net) - Qt front-end for FluidSynth brought to you by Rui Capela. 
+  * [QSynth](http://qsynth.sourceforge.net) - Qt front end for FluidSynth brought to you by Rui Capela. 
   * [Quote2Note](http://quote2note.larrylang.net/) - Translates stock quotes into musical notes. 
   * [ScoreDate](http://www.mindmatter.it/scoredate/) - open source software written in Java that helps musicians to learn music reading and ear training. 
   * [ScummVM](http://www.scummvm.org/) - program which allows you to run certain classic graphical point-and-click adventure games. 
