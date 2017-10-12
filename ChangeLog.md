@@ -1,3 +1,4 @@
+* [1.1.8](#fluidsynth-118)
 * [1.1.7](#fluidsynth-117)
 * [1.1.6](#fluidsynth-116)
 * [1.1.5](#fluidsynth-115)
@@ -9,6 +10,15 @@
 * [1.0.9](#fluidsynth-109---a-sound-future)
 * [1.0.8](#fluidsynth-108---its-about-funky-time)
 
+# FluidSynth 1.1.8
+Minor maintenance release to address some issues introduced with 1.1.7:
+
+* fix build against glib < 2.30 (#202)
+* fix dsound audio driver on windows (#215)
+* fix a bug around `synth.audio-groups` setting, which caused improper multichannel rendering (#225)
+* cmake 3.0.2 is now required
+* compilation with clang is now possible
+* build fixes on OS/2 (thanks to @komh)
 
 # FluidSynth 1.1.7
 This is mainly considered to be a maintenance release, although it brings a few new features, see below. **Note** that this is expected to be the last release to ship the deprecated and unmaintained autotools build system! Make sure you check out [how to build fluidsynth using CMake](https://github.com/FluidSynth/fluidsynth/wiki/BuildingWithCMake).
