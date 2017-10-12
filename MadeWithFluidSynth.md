@@ -1,4 +1,4 @@
-This page is for links to Music and Audio created by [FluidSynth]. 
+This page is for links to Music and Audio created by FluidSynth. 
 
   * <http://www.analogretro.com/StarRangers> - Christian Collins created the music for the iPhone game Star Rangers using mostly FluidSynth as the synthesizer. 
   * <http://bca.free-artists.net> - Bernd Casper church organ models, utilizing Sven Meier's jOrgan with FluidSynth extension. 
