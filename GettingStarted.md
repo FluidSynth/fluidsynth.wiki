@@ -22,12 +22,12 @@ Normally you would not pass a midi file to fluidsynth but instead use another ap
     
     
 
-For further examples on how to start fluid synth see [ExampleCommandLines]. 
+For further examples on how to start fluid synth see [[ExampleCommandLines]]. 
 
 fluidsynth can also started using QSYNTH which provided a graphical user interface to the synth 
 
 ## Getting Help
 
-For help with starting fluidsynth see the [UserManual] or type \"man fluidsynth\" on the command line. Typing \"fluidsynth --help\" lists all the command line options. 
+For help with starting fluidsynth see the [[UserManual]] or type \"man fluidsynth\" on the command line. Typing \"fluidsynth --help\" lists all the command line options. 
 
 Once fluidsynth has started up type \"help\" to access the built in help. Type \"settings\" to show all the current settings. Type \"info audio.driver\" to list the available hardware devices. 
