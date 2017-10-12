@@ -1,4 +1,4 @@
-Since the 1.1.4 release there are some changes in the CMake build system. Please consult the [ChangeLog1_1_4] for details. One of the changes has been the introduction of several variables with predefined values for install directories (ticket [#90](/apps/trac/fluidsynth/ticket/90), see also the file \"cmake_admin/DefaultDirs.cmake\", changeset:383). The most relevant ones for this release in Linux are the following: 
+Since the 1.1.4 release there are some changes in the CMake build system. Please consult the [[ChangeLog]] for details. One of the changes has been the introduction of several variables with predefined values for install directories, see also the file [cmake_admin/DefaultDirs.cmake](https://github.com/FluidSynth/fluidsynth/blob/master/cmake_admin/DefaultDirs.cmake). The most relevant ones for this release in Linux are the following: 
     
     BIN_INSTALL_DIR=\"bin\" (The install dir for executables)
     LIB_INSTALL_DIR=\"lib\" (The install dir for libraries)
