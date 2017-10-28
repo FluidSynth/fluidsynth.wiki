@@ -7,19 +7,18 @@ This page is dedicated to ideas for inclusion in the FluidSynth 2.0 development 
 ## Proposed Features
 
   * Overhaul API to make it more modular and clean (less exposed internals) 
-  * Add glib as a dependency for portability functions and data types (hash tables, arrays, memory slices, etc) 
   * Sample streaming support 
   * MIDI file rendering in non-realtime (as fast as possible) with exact event timing. 
   * Real synchronous stereo and multi-channel audio (voices guaranteed to start at the same time) 
   * Improve voice stealing algorithm 
   * Audio file output (WAV, AIFF, etc) using libaudiofile 
   * Synthesis verification and test suites. There needs to be an easy way to verify the output and analyze at a sample by sample basis 
-  * Fix LADSPA plugin support and add LV2 support 
+  * Add LV2 support 
   * Research bad out of tune sounding audio when using Chorus and/or Reverb and fix it. 
   * OSC support for control of the features in the telnet interface, from scripts or from language environments such as ChucK, SC, PD, CSound, etc. 
   * RTAudio Output Support 
   * Add libInstPatch as a dependency, which would add the following features (some of these are still in development): 
-  * 24 bit [SoundFont] support 
+  * 24 bit [[SoundFont]] support 
   * Support for other instrument formats (limited DLS and GigaSampler support) 
   * Virtual bank support (XML files which reference instruments in one or more other instrument files) 
   * SFZ File and Bank Support 
