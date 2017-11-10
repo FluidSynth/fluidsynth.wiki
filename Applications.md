@@ -29,5 +29,6 @@
   * [VLC](http://www.videolan.org/) - highly portable multimedia player for various audio and video formats. 
   * [VMPK &amp; FluidSynth](http://store.ovi.com/content/210572) - virtual MIDI Piano Keyboard with FluidSynth for MeeGo Harmattan devices (Nokia N9 and N950). 
   * [Z-Maestro](http://www.z-sys.org/products/zmaestro) - Windows application which aims to be similar to Apple Garageband by Zachary Northrup. 
+  * [eplayOrgan](https://midimusic.github.io) - Windows, Mac and Linux multipurpose organ.
   
 Feel free to add your application to this page if it uses FluidSynth.
