@@ -6,3 +6,4 @@ This page is for links to Music and Audio created by FluidSynth.
   * <http://www.youtube.com/XRayAus> - All X-Ray Oz songs are created with Rosegarden and QSynth (using the FluidR3 soundfont). 
   * <http://musescore.org> - MuseScore? uses FluidSynth for its playback. 
   * <http://suedwestlicht.saar.de> - Some songs created with free software including FluidSynth and Rosegarden, with female vocals. Many instruments come from the FluidR3 [[SoundFont]]. Website is in German. 
+  * <https://midimusic.github.io> - eplayOrgan uses four copies of FluidSynth - a multipurpose playable organ which runs on Windows, Mac or Linux. Use eplayOrgan to play organ midi files or to play your own music from midi keyboards.
