@@ -3,6 +3,7 @@
   * [aisings.com](http://aisings.com) - automatic AI based music generation site that pulls influence from example music. New features under development. 
   * [ANMP](https://www.github.com/derselbst/ANMP) - multi-channel loopable music player. 
   * [Denemo](http://www.denemo.org) - front end for [LilyPond](http:///www.lilypond.org) music typesetter. 
+  * [eplayOrgan](https://midimusic.github.io) - Windows, Mac and Linux multipurpose organ.
   * [fluid~](http://www.footils.org/cgi-bin/cms/?show_article=17) - SoundFont external for Pd and Max/MSP by Frank Barknecht (is now distributed with FluidSynth). 
   * [FluidGUI](http://fluidgui.sourceforge.net/) - graphical front end for FluidSynth by Ken Ellinwood. 
   * [Fluidsynth-DSSI](http://sourceforge.net/projects/dssi/files/fluidsynth-dssi/) - DSSI front end for FluidSynth. 
@@ -29,6 +30,5 @@
   * [VLC](http://www.videolan.org/) - highly portable multimedia player for various audio and video formats. 
   * [VMPK &amp; FluidSynth](http://store.ovi.com/content/210572) - virtual MIDI Piano Keyboard with FluidSynth for MeeGo Harmattan devices (Nokia N9 and N950). 
   * [Z-Maestro](http://www.z-sys.org/products/zmaestro) - Windows application which aims to be similar to Apple Garageband by Zachary Northrup. 
-  * [eplayOrgan](https://midimusic.github.io) - Windows, Mac and Linux multipurpose organ.
   
 Feel free to add your application to this page if it uses FluidSynth.
