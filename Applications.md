@@ -1,6 +1,6 @@
 ### List of applications using FluidSynth
 
-  * [aisings.com](http://aisings.com) - automatic AI based music generation site that pulls influence from example music. New features under development. 
+  * [aisings.com](http://aisings.com) - automatic AI based music generation site that pulls influence from example music.
   * [ANMP](https://www.github.com/derselbst/ANMP) - multi-channel loopable music player. 
   * [Denemo](http://www.denemo.org) - front end for [LilyPond](http:///www.lilypond.org) music typesetter. 
   * [eplayOrgan](https://midimusic.github.io) - Windows, Mac and Linux multipurpose organ.
