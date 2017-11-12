@@ -91,12 +91,21 @@ If your distribution already have a packaged [FluidSynth], sometimes you can gra
 
 ## Building on Windows
 
-Get the requirements from [gtk.org](http://www.gtk.org/download-windows.html), for instance: 
+Get the requirements from [gtk.org](http://ftp.gnome.org/pub/gnome/binaries/), for instance: 
 
-  * [glib_2.24](http://ftp.gnome.org/pub/gnome/binaries/win32/glib/2.24/glib_2.24.0-2_win32.zip)
-  * [glib-dev_2.24](http://ftp.gnome.org/pub/gnome/binaries/win32/glib/2.24/glib-dev_2.24.0-2_win32.zip)
-  * [pkg-config_0.23](http://ftp.gnome.org/pub/gnome/binaries/win32/dependencies/pkg-config_0.23-3_win32.zip)
-  * [proxy-libintl](http://ftp.gnome.org/pub/gnome/binaries/win32/dependencies/proxy-libintl-dev_20090911_win32.zip)
+64-bit Windows:
+  * [glib-2.26](http://ftp.gnome.org/pub/gnome/binaries/win64/glib/2.26/glib_2.26.1-1_win64.zip)
+  * [glib-dev-2.26](http://ftp.gnome.org/pub/gnome/binaries/win64/glib/2.26/glib-dev_2.26.1-1_win64.zip)
+  * [pkg-config-0.23](http://ftp.gnome.org/pub/gnome/binaries/win64/dependencies/pkg-config_0.23-2_win64.zip)
+  * [proxy-libintl](http://ftp.gnome.org/pub/gnome/binaries/win64/dependencies/proxy-libintl-dev_20100902_win64.zip)
+  * [gettext-runtime-0.18](http://ftp.gnome.org/pub/gnome/binaries/win64/dependencies/gettext-runtime_0.18.1.1-2_win64.zip)
+
+32-bit Windows:
+  * [glib-2.28](http://ftp.gnome.org/pub/gnome/binaries/win32/glib/2.28/glib_2.28.8-1_win32.zip)
+  * [glib-dev-2.28](http://ftp.gnome.org/pub/gnome/binaries/win32/glib/2.28/glib-dev_2.28.8-1_win32.zip)
+  * [pkg-config-0.26](http://ftp.gnome.org/pub/gnome/binaries/win32/dependencies/pkg-config_0.26-1_win32.zip)
+  * [proxy-libintl](http://ftp.gnome.org/pub/gnome/binaries/win32/dependencies/proxy-libintl_20100902_win32.zip)
+  * [gettext-runtime-0.18](http://ftp.gnome.org/pub/gnome/binaries/win32/dependencies/gettext-runtime_0.18.1.1-2_win32.zip)
 
 Unpack all required ZIPs (see above) to the same directory, a name without spaces, for instance **C:\\freesw**. Add **C:\\freesw\\bin** to the system PATH. To verify: Start button -&gt; Command Prompt 
     
@@ -109,7 +118,7 @@ Unpack all required ZIPs (see above) to the same directory, a name without space
     gobject-2.0           GObject - GLib Type, Object, Parameter and Signal Library
     
 
-Obtain **dsound.h** and copy it to **C:\\freesw\\include**. Either install the Microsoft [DirectX SDK](http://msdn.microsoft.com/en-us/directx/default.aspx) or alternatively try [Google Code Search](http://www.google.com/codesearch?q=dsound.h&hl=en&btnG=Search+Code) to locate a copy of the header file. Some users have mentioned that the header contained in Wine might work. 
+
 
 For instance, this is the layout of the directory with the dependencies installed: 
     
@@ -130,9 +139,11 @@ For instance, this is the layout of the directory with the dependencies installe
     (...)
     
 
-CMake 2.8 is available from [CMake](http://www.cmake.org/cmake/resources/software.html) official site. Let the installer to add CMake to the system path, and create a desktop shortcut icon. 
+CMake 3.9.6 is available from [CMake](http://www.cmake.org/cmake/resources/software.html) official site. Let the installer to add CMake to the system path, and create a desktop shortcut icon. 
 
 ## Building with MinGW on Windows
+
+Obtain **dsound.h** and copy it to **C:\\freesw\\include**. Either install the Microsoft [DirectX SDK](http://msdn.microsoft.com/en-us/directx/default.aspx) or alternatively try [Google Code Search](http://www.google.com/codesearch?q=dsound.h&hl=en&btnG=Search+Code) to locate a copy of the header file. Some users have mentioned that the header contained in Wine might work.
 
 Note: For simplicity you can unzip the dependencies above directly into your MinGW installation directory. 
 
@@ -153,143 +164,14 @@ Start mingw32-make on the command line to build the project:
 
 ## Building with VisualStudio on Windows
 
-You can get Visual Studio Express 2010, from [Microsoft](http://www.microsoft.com/express/Downloads/). Note: the ISO image (VS2010Express1.iso) contains all VS2010 products, but only MS Visual C is needed. You don't need special options, just the defaults. DirectX SDK is already included in this product. 
+You can get Visual Studio Express Community 2017, from [Microsoft](https://www.visualstudio.com/de/vs/visual-studio-express/). Note: the Community 2017 edition supports many languages, but only C/C++ is needed. You don't need special options, just the defaults.
 
 Run CMake, opening the desktop icon shortcut. 
 
-  * Select \"Visual Studio 10\". 
-  * Select the directory containing FluidSynth sources, and another directory for building. 
-
-This is the report for the first Configure run 
-    
-    Check for working C compiler using: Visual Studio 10
-    Check for working C compiler using: Visual Studio 10 -- works
-    Detecting C compiler ABI info
-    Detecting C compiler ABI info - done
-    Checking whether system has ANSI C header files
-    Looking for include files StandardHeadersExist
-    Looking for include files StandardHeadersExist - not found.
-    ANSI C header files - not found
-    Looking for include files HAVE_UNISTD_H
-    Looking for include files HAVE_UNISTD_H - not found.
-    Looking for DIR in sys/stat.h;sys/types.h;dirent.h
-    Looking for DIR in sys/stat.h;sys/types.h;dirent.h - not found.
-    Looking for string.h
-    Looking for string.h - found
-    Looking for stdlib.h
-    Looking for stdlib.h - found
-    Looking for stdio.h
-    Looking for stdio.h - found
-    Looking for math.h
-    Looking for math.h - found
-    Looking for errno.h
-    Looking for errno.h - found
-    Looking for stdarg.h
-    Looking for stdarg.h - found
-    Looking for memory.h
-    Looking for memory.h - found
-    Looking for sys/mman.h
-    Looking for sys/mman.h - not found
-    Looking for sys/types.h
-    Looking for sys/types.h - found
-    Looking for sys/time.h
-    Looking for sys/time.h - not found
-    Looking for sys/stat.h
-    Looking for sys/stat.h - found
-    Looking for sys/ioctl.h
-    Looking for sys/ioctl.h - not found
-    Looking for fcntl.h
-    Looking for fcntl.h - found
-    Looking for sys/socket.h
-    Looking for sys/socket.h - not found
-    Looking for netinet/in.h
-    Looking for netinet/in.h - not found
-    Looking for netinet/tcp.h
-    Looking for netinet/tcp.h - not found
-    Looking for arpa/inet.h
-    Looking for arpa/inet.h - not found
-    Looking for limits.h
-    Looking for limits.h - found
-    Looking for pthread.h
-    Looking for pthread.h - not found
-    Looking for signal.h
-    Looking for signal.h - found
-    Performing Test _have_inline
-    Performing Test _have_inline - Failed
-    Performing Test _have___inline__
-    Performing Test _have___inline__ - Failed
-    Performing Test _have___inline
-    Performing Test _have___inline - Success
-    Performing Test _have_vla
-    Performing Test _have_vla - Failed
-    Check if the system is big endian
-    Searching 16 bit integer
-    Looking for stdint.h
-    Looking for stdint.h - found
-    Looking for stddef.h
-    Looking for stddef.h - found
-    Check size of unsigned short
-    Check size of unsigned short - done
-    Using unsigned short
-    Check if the system is big endian - little endian
-    Looking for windows.h
-    Looking for windows.h - found
-    Looking for io.h
-    Looking for io.h - found
-    Looking for dsound.h
-    Looking for dsound.h - found
-    Looking for include files HAVE_MMSYSTEM_H
-    Looking for include files HAVE_MMSYSTEM_H - found
-    checking for modules 'glib-2.0>=2.6.5;gthread-2.0>=2.6.5'
-      found glib-2.0, version 2.24.0
-      found gthread-2.0, version 2.24.0
-    checking for module 'sndfile>=1.0.0'
-      package 'sndfile>=1.0.0' not found
-    checking for module 'libpulse-simple>=0.9.8'
-      package 'libpulse-simple>=0.9.8' not found
-    checking for module 'alsa>=0.9.1'
-      package 'alsa>=0.9.1' not found
-    checking for module 'portaudio-2.0>=19'
-      package 'portaudio-2.0>=19' not found
-    checking for module 'jack'
-      package 'jack' not found
-    Could NOT find READLINE  (missing:  READLINE_INCLUDE_DIR READLINE_LIBRARIES)
-    checking for module 'lash-1.0>=0.3'
-      package 'lash-1.0>=0.3' not found
-    checking for module 'dbus-1>=1.0.0'
-      package 'dbus-1>=1.0.0' not found
-    Could NOT find Doxygen  (missing:  DOXYGEN_EXECUTABLE)
-    
-    **************************************************************
-    Summary:
-    libsndfile:            no (raw audio file rendering only)
-    D-Bus:                 no
-    PulseAudio:            no
-    JACK:                  no
-    ALSA:                  no
-    PortAudio:             no
-    OSS:                   no
-    MidiShare:             no
-    CoreAudio:             no
-    CoreMIDI:              no
-    Windows:               yes
-    LADSPA support:        no
-    LASH support:          no
-    LADCCA support:        no
-    OS/2 DART support:     no
-    Audio to file driver:  yes
-    Readline:              no
-    Samples type=float:    no (using double)
-    Profiling:             no
-    Debug:                 no
-    Trap on FPE (debug):   no
-    Check FPE (debug):     no
-    **************************************************************
-    
-    Configuring done
-    
-
-Press the \"Configure\" button again, and then \"Generate\". 
+  * Select \"Visual Studio 2017\". 
+  * Select the directory containing FluidSynth sources, and another directory for building.
+  * Click \"Configure\"
+  * Press \"Generate\"
 
 Go to the build directory, and double click the file FluidSynth.sln, and build the solution. 
 
