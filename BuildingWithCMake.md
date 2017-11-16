@@ -91,7 +91,12 @@ If your distribution already have a packaged [FluidSynth], sometimes you can gra
 
 ## Building on Windows
 
-Get the requirements from [gtk.org](http://ftp.gnome.org/pub/gnome/binaries/), for instance: 
+If you are using Visual Studio 2015 or 2017, you can install glib using the [vcpkg](https://docs.microsoft.com/en-us/cpp/vcpkg) tool:
+```
+vcpkg install glib
+```
+
+Otherwise please download glib and dependencies from [gtk.org](http://ftp.gnome.org/pub/gnome/binaries/): 
 
 64-bit Windows:
   * [glib-2.26](http://ftp.gnome.org/pub/gnome/binaries/win64/glib/2.26/glib_2.26.1-1_win64.zip)
