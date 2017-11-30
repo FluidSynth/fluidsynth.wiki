@@ -111,7 +111,7 @@ the name did not include the version.
 I have no idea how it arrives at this path, but (for me) it is:
 c:/mingw32/lib/gcc/mingw32/6.3.0
 
-Possible problem 4.
+### Possible problem 4.
 
 Windows 10 graphic interface does not allow forward slashes i.e. / in the PATH
 and it does appear from other peoples comments that they may be necessary. I got them in
