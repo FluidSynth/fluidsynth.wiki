@@ -83,7 +83,7 @@ Checkout the source from subversion (as described in the **Ubuntu Linux** sectio
 
 FluidSynth can be built in Windows either by using Visual Studio, Cygwin or MinGW+MSYS. There are likely other methods as well. It can be cross compiled from Linux too!.
 
-Notes on compiling fluidsynth with mingw32 under Windows 10 by csw900 who has done it.
+## **Notes on compiling fluidsynth with mingw32 under Windows 10 by csw900** who has done it.
 
 Problem 1. pkgconfig was not found. I downloaded the .exe file
 an copied it to my mingw32\bin folder
