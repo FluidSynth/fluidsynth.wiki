@@ -83,12 +83,12 @@ Checkout the source from subversion (as described in the **Ubuntu Linux** sectio
 
 FluidSynth can be built in Windows either by using Visual Studio, Cygwin or MinGW+MSYS. There are likely other methods as well. It can be cross compiled from Linux too!.
 
-## **Notes on compiling fluidsynth with mingw32 under Windows 10 by csw900** who has done it.
+## **Notes on compiling fluidsynth with mingw32 under Windows 10 by csw900**.
 
-Problem 1. pkgconfig was not found. I downloaded the .exe file
+### Problem 1. pkgconfig was not found. I downloaded the .exe file
 an copied it to my mingw32\bin folder
 
-Problem 2. How to install the downloaded dependencies.
+### Problem 2. How to install the downloaded dependencies.
 
 A "belt and braces" approach is needed. Download, unzip and add the complete depencency
 folders into the c:\mingw32\deps\bin folder. Also reconstruct the original directory structure
@@ -97,7 +97,7 @@ the PATH so that the executables can be found and executed from the command line
 
 Make sure that cmake is on the PATH, check it can be executed from the command line.
 
-Problem 3. libintl.dll cannot be found. (the linker calls it intl)
+### Problem 3. libintl.dll cannot be found. (the linker calls it intl)
 
 Copy libintl.dll into the ONLY directory the linker is looking.
 It does not use the PATH and only looks in the one place. I changed its name so that
