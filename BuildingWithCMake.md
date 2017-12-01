@@ -115,7 +115,7 @@ Here's how to build the latest commit. If you want to build a specific version, 
 4. You're set. Run `make` to build.
 
 ## Building with Cygwin on Windows
-This method provides a full POSIX environment. _You might run into weird issues with compiled code, such as FluidSynth trying to load Linux audio drivers!_
+This method provides a full UNIX-like environment. _You might run into weird issues with compiled code, such as FluidSynth trying to load Linux audio drivers, or not being able to run FluidSynth without the specific Cygwin DLLs!_
 
 ### Environment setup
 Install [Cygwin](https://www.cygwin.com/) following the setup, and selecting _at least_ the following packages (please note that they might already be marked for installation):
@@ -224,7 +224,7 @@ Get all requirements with [Homebrew](http://mxcl.github.com/homebrew/):
     brew install fluidsynth pkg-config
     
 
-Install XCode, \"DevSDK.pkg\" and \"CoreAudioSDK.pkg\" packages from your Leopard/Snow Leopard Install DVD. 
+Install XCode, \"DevSDK.pkg\" and \"CoreAudioSDK.pkg\" packages from your OS X install media. 
 
 Run CMake from your Applications: 
 
