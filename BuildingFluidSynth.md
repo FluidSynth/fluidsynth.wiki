@@ -1,6 +1,6 @@
 # Note: Auto-tools build system is deprecated!
 
-This page describes building FluidSynth using the deprecated Auto-tools build system and will be removed next major release. You perhaps want to consider building [[FluidSynth using CMake|BuildingWithCMake]].
+This page describes building FluidSynth using the deprecated Auto-tools build system and will be removed next major release. You perhaps want to consider building [[FluidSynth using CMake|BuildingWithCMake]], **as it is very likely that you will run into some issues, especially on Windows**.
 
 ***
 
