@@ -80,7 +80,7 @@ To compile the developer documentation you need [Doxygen](http://www.doxygen.org
 
 ## Building on Linux
 
-If your distribution already have a packaged [FluidSynth], sometimes you can grab the build dependencies automatically by running a command such as 
+If your distribution already has a packaged FluidSynth] sometimes you can grab the build dependencies automatically by running a command such as 
     
     sudo apt-get build-dep fluidsynth --no-install-recommends
     
@@ -89,14 +89,51 @@ If your distribution already have a packaged [FluidSynth], sometimes you can gra
 
   * Note that after (un)installation (with \"sudo make install\" or \"sudo make uninstall\") you might need to run \"sudo ldconfig\" or you'll end up with a new executable calling the old library! 
 
-## Building on Windows
 
-If you are using Visual Studio 2015 or 2017, you can install glib using the [vcpkg](https://docs.microsoft.com/en-us/cpp/vcpkg) tool:
-```
-vcpkg install glib
-```
+## Building with MSYS2 on Windows
+This is probably the easiest and most straightforward method.
 
-Otherwise please download glib and dependencies from [gtk.org](http://ftp.gnome.org/pub/gnome/binaries/): 
+### Requirements
+* [MSYS2](http://www.msys2.org/)
+* DirectX SDK for dsound. You probably already have this installed, so just ignore it. If you encounter issues with CMake later on, then you can [download it directly from Microsoft](http://msdn.microsoft.com/en-us/directx/default.aspx).
+
+### Environment setup
+1. Install MSYS2 in your preferred location and launch it.
+2. Run `pacman -Syyu`. Let it update, close the window when requested
+3. Launch MSYS2 again, either from the mingw32 (32 bit) or mingw64 (64 bit) shell. Choose based on your machine architecture.
+4. Run `pacman -Syyu` and update again. This time it should pull more packages.
+5. Once done, install all the dependencied needed by FluidSynth by running:
+`pacman -S make git mingw-w64-x86_64-pkg-config mingw-w64-x86_64-gcc mingw-w64-x86_64-cmake glib2-devel mingw-w64-x86_64-glib2 mingw-w64-x86_64-libsndfile`
+**This is just an example for 64 bit systems. If you are running the 32 bit version, swap x86_64 for i686.**
+
+### Building
+Here's how to build the latest commit. If you want to build a specific version, download it, and skip to step 2.
+1. Clone the repository (`git clone https://github.com/FluidSynth/fluidsynth`)
+2. Navigate into the source folder and create a new folder, we'll call it 'build'.
+3. Navigate into that folder and run cmake on the previous directory, specifying the Makefile type
+`cmake -G "MSYS Makefiles" ..`
+4. You're set. Run `make` to build.
+
+## Building with Cygwin on Windows
+This method provides a full POSIX environment. _You might run into weird issues with compiled code, such as FluidSynth trying to load Linux audio drivers!_
+
+### Environment setup
+Install [Cygwin](https://www.cygwin.com/) following the setup, and selecting _at least_ the following packages (please note that they might already be marked for installation):
+
+* gcc
+* cmake
+* glib
+* git
+
+### Building
+1. Clone the repository (`git clone https://github.com/FluidSynth/fluidsynth`)
+2. Navigate into the cloned repository and create a new folder, we'll call it 'build'.
+3. Navigate into that folder and run cmake on the previous directory, specifying the Makefile type
+`cmake -G "MSYS Makefiles" ..`
+4. You're set. Run `make` to build.
+
+## Building with MinGW on Windows
+If you want to use MinGW and set environment variables manually, please download glib and dependencies from [gtk.org](http://ftp.gnome.org/pub/gnome/binaries/): 
 
 64-bit Windows:
   * [glib-2.26](http://ftp.gnome.org/pub/gnome/binaries/win64/glib/2.26/glib_2.26.1-1_win64.zip)
@@ -122,9 +159,6 @@ Unpack all required ZIPs (see above) to the same directory, a name without space
     gthread-2.0           GThread - Thread support for GLib
     gobject-2.0           GObject - GLib Type, Object, Parameter and Signal Library
     
-
-
-
 For instance, this is the layout of the directory with the dependencies installed: 
     
     C:\freesw\
@@ -146,8 +180,6 @@ For instance, this is the layout of the directory with the dependencies installe
 
 CMake 3.9.6 is available from [CMake](http://www.cmake.org/cmake/resources/software.html) official site. Let the installer to add CMake to the system path, and create a desktop shortcut icon. 
 
-## Building with MinGW on Windows
-
 Obtain **dsound.h** and copy it to **C:\\freesw\\include**. Either install the Microsoft [DirectX SDK](http://msdn.microsoft.com/en-us/directx/default.aspx) or alternatively try [Google Code Search](http://www.google.com/codesearch?q=dsound.h&hl=en&btnG=Search+Code) to locate a copy of the header file. Some users have mentioned that the header contained in Wine might work.
 
 Note: For simplicity you can unzip the dependencies above directly into your MinGW installation directory. 
@@ -167,9 +199,14 @@ Start mingw32-make on the command line to build the project:
     >mingw32-make.exe
     
 
-## Building with VisualStudio on Windows
+## Building with Visual Studio on Windows
 
-You can get Visual Studio Express Community 2017, from [Microsoft](https://www.visualstudio.com/de/vs/visual-studio-express/). Note: the Community 2017 edition supports many languages, but only C/C++ is needed. You don't need special options, just the defaults.
+You can get Visual Studio Express Community 2017, from [Microsoft](https://www.visualstudio.com/de/vs/visual-studio-express/). _Note: the Community 2017 edition supports many languages, but only C/C++ is needed. You don't need special options, just the defaults._
+
+You can install glib using the [vcpkg](https://docs.microsoft.com/en-us/cpp/vcpkg) tool:
+```
+vcpkg install glib
+```
 
 Run CMake, opening the desktop icon shortcut. 
 
