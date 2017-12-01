@@ -87,7 +87,7 @@ FluidSynth can be built in Windows either by using Visual Studio, Cygwin or MinG
 
 ### Problem 1.
 
-pkgconfig was not found. I downloaded the .exe file and copied it to my mingw32\bin folder
+pkg-config was not found. I downloaded the .exe file and copied it to my mingw32\bin folder
 
 ### Problem 2.
 
@@ -116,7 +116,7 @@ c:/mingw32/lib/gcc/mingw32/6.3.0
 Windows 10 graphic interface does not allow forward slashes i.e. / in the PATH
 and it does appear from other peoples comments that they may be necessary. I got them in
 by using the command
-set PATH=c:/mingw32/bin/deps;%PATH%
+set PATH=c:/mingw32/deps/bin;%PATH%
 
 ## Cygwin
 
