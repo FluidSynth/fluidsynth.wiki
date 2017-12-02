@@ -103,12 +103,12 @@ This is probably the easiest and most straightforward method.
 3. Launch MSYS2 again, either from the mingw32 (32 bit) or mingw64 (64 bit) shell. Choose based on your machine architecture.
 4. Run `pacman -Syyu` and update again. This time it should pull more packages.
 5. Once done, install all the dependencied needed by FluidSynth by running:
-`pacman -S make git mingw-w64-x86_64-pkg-config mingw-w64-x86_64-gcc mingw-w64-x86_64-cmake glib2-devel mingw-w64-x86_64-glib2 mingw-w64-x86_64-libsndfile`
+`pacman -S make mingw-w64-x86_64-pkg-config mingw-w64-x86_64-gcc mingw-w64-x86_64-cmake glib2-devel mingw-w64-x86_64-glib2 mingw-w64-x86_64-libsndfile`
 **This is just an example for 64 bit systems. If you are running the 32 bit version, swap x86_64 for i686.**
 
 ### Building
 Here's how to build the latest commit. If you want to build a specific version, download it, and skip to step 2.
-1. Clone the repository (`git clone https://github.com/FluidSynth/fluidsynth`)
+1. Grab FluidSynths latest release tarball, as described [here](https://github.com/FluidSynth/fluidsynth/wiki/Download#source-archives).
 2. Navigate into the source folder and create a new folder, we'll call it 'build'.
 3. Navigate into that folder and run cmake on the previous directory, specifying the Makefile type
 `cmake -G "MSYS Makefiles" ..`
@@ -123,10 +123,9 @@ Install [Cygwin](https://www.cygwin.com/) following the setup, and selecting _at
 * gcc
 * cmake
 * glib
-* git
 
 ### Building
-1. Clone the repository (`git clone https://github.com/FluidSynth/fluidsynth`)
+1. Grab FluidSynths latest release tarball, as described [here](https://github.com/FluidSynth/fluidsynth/wiki/Download#source-archives).
 2. Navigate into the cloned repository and create a new folder, we'll call it 'build'.
 3. Navigate into that folder and run cmake on the previous directory, specifying the Makefile type
 `cmake -G "MSYS Makefiles" ..`
