@@ -102,7 +102,7 @@ This is probably the easiest and most straightforward method.
 4. Run `pacman -Syyu` and update again. This time it should pull more packages.
 5. Once done, install all the dependencied needed by FluidSynth by running:
 `pacman -S make mingw-w64-x86_64-pkg-config mingw-w64-x86_64-gcc mingw-w64-x86_64-cmake glib2-devel mingw-w64-x86_64-glib2 mingw-w64-x86_64-libsndfile`
-**This is just an example for 64 bit systems. If you are running the 32 bit version, swap x86_64 for i686.**
+**This is just an example for 64 bit systems. If you are running the 32 bit version, replace x86_64 by i686.**
 
 ### Building
 1. Grab FluidSynths latest release tarball, as described [here](https://github.com/FluidSynth/fluidsynth/wiki/Download#source-archives).
