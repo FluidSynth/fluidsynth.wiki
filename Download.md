@@ -9,7 +9,7 @@
 
 Starting with FluidSynth 1.1.0 the [glib](http://www.gtk.org) library is required (links to GTK+ page which also uses glib). 
 
-Building [FluidSynth] requires your normal list of applications one would find on a system for building software (on Unix this includes gcc, autoconf, automake, etc). Most other externally used software is optional. 
+Building FluidSynth requires your normal list of applications one would find on a system for building software (on Unix this includes gcc, autoconf, automake, etc). Most other externally used software is optional. 
 
 ### Optional
 
@@ -65,9 +65,9 @@ With [MacPorts](http://www.macports.org/):
 
 # Source Archives
 
-FluidSynth is also relatively easy to build from a source archive (on Unix like systems). Please see [BuildingWithCMake] for more detailed instructions of how to build FluidSynth from source. 
+FluidSynth is also relatively easy to build from a source archive (on Unix like systems). Please see [[BuildingWithCMake]] for more detailed instructions of how to build FluidSynth from source. 
 
-The [FluidSynth releases](https://sourceforge.net/projects/fluidsynth/files/) page contains released source archives of FluidSynth. 
+The [FluidSynth releases](https://github.com/FluidSynth/fluidsynth/releases) page contains released source archives of FluidSynth. 
 
 Unpack the source using a command line shell: 
     
@@ -76,9 +76,9 @@ Unpack the source using a command line shell:
 
 # Git
 
-The FluidSynth git repository can be found at **git://git.code.sf.net/p/fluidsynth/code-git** and can be [browsed](https://sourceforge.net/p/fluidsynth/code-git/). 
+The FluidSynth git repository can be found at **git://github.com/FluidSynth/fluidsynth** and can be [browsed](https://github.com/FluidSynth/fluidsynth). 
 
 Example check out of FluidSynth trunk using the command line Git client: 
     
-    git clone git://git.code.sf.net/p/fluidsynth/code-git fluidsynth
+    git clone https://github.com/FluidSynth/fluidsynth
     
