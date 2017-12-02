@@ -57,8 +57,6 @@ Here is a screenshot of cmake-gui configuring FluidSynth for Visual Studio 9 200
   * Configure: checks the libraries corresponding to your selections. You can press this button several times after changing options (minimum twice), until you get your best configuration results. 
   * Generate: once the configuration is successful and you are satisfied, it creates the project files. 
 
-![configuring FluidSynth with CMake GUI in Windows](/apps/trac/fluidsynth/raw-attachment/wiki/BuildingWithCMake/cmake_fluid.png)
-
 Finally, execute the build command. If you generated a project file, use your IDE to build it. If you used the Makefiles generator (the default in Linux and other Unix systems) then execute make, gmake or mingw32-make. 
 
 There are many targets available. To see a complete list of them, type: 
@@ -107,7 +105,6 @@ This is probably the easiest and most straightforward method.
 **This is just an example for 64 bit systems. If you are running the 32 bit version, swap x86_64 for i686.**
 
 ### Building
-Here's how to build the latest commit. If you want to build a specific version, download it, and skip to step 2.
 1. Grab FluidSynths latest release tarball, as described [here](https://github.com/FluidSynth/fluidsynth/wiki/Download#source-archives).
 2. Navigate into the source folder and create a new folder, we'll call it 'build'.
 3. Navigate into that folder and run cmake on the previous directory, specifying the Makefile type
@@ -148,7 +145,7 @@ If you want to use MinGW and set environment variables manually, please download
   * [proxy-libintl](http://ftp.gnome.org/pub/gnome/binaries/win32/dependencies/proxy-libintl_20100902_win32.zip)
   * [gettext-runtime-0.18](http://ftp.gnome.org/pub/gnome/binaries/win32/dependencies/gettext-runtime_0.18.1.1-2_win32.zip)
 
-Unpack all required ZIPs (see above) to the same directory, a name without spaces, for instance **C:\\freesw**. Add **C:\\freesw\\bin** to the system PATH. To verify: Start button -&gt; Command Prompt 
+Unpack all required ZIPs (see above) to the same directory, a name without spaces, for instance **C:\\freesw**. Add **C:\\freesw\\bin** to the system PATH by executing `set PATH=C:\freesw\bin;%PATH%`. To verify: Start button -&gt; Command Prompt 
     
     C:\\> pkg-config --list-all
     gio-2.0               GIO - glib I/O library
@@ -177,7 +174,7 @@ For instance, this is the layout of the directory with the dependencies installe
     (...)
     
 
-CMake 3.9.6 is available from [CMake](http://www.cmake.org/cmake/resources/software.html) official site. Let the installer to add CMake to the system path, and create a desktop shortcut icon. 
+CMake 3.9.6 is available from [CMake](http://www.cmake.org/cmake/resources/software.html) official site. Let the installer to add CMake to the system PATH environment variable, and create a desktop shortcut icon.
 
 Obtain **dsound.h** and copy it to **C:\\freesw\\include**. Either install the Microsoft [DirectX SDK](http://msdn.microsoft.com/en-us/directx/default.aspx) or alternatively try [Google Code Search](http://www.google.com/codesearch?q=dsound.h&hl=en&btnG=Search+Code) to locate a copy of the header file. Some users have mentioned that the header contained in Wine might work.
 
@@ -198,40 +195,17 @@ Start mingw32-make on the command line to build the project:
     >mingw32-make.exe
     
 
-## **Notes on compiling fluidsynth with mingw32 under Windows 10 by csw900**.
+### Notes on compiling under Windows 10
 
-### Problem 1.
+#### Problem 1.
 
-pkg-config was not found. I downloaded the .exe file and copied it to my mingw32\bin folder
+pkg-config was not found: Make sure the folder containing the pkg-config.exe is on the PATH env variable or copy the .exe to mingw32\bin folder.
 
-### Problem 2.
+#### Problem 2.
 
-How to install the downloaded dependencies.
+libintl.dll cannot be found (linker calls it intl):
 
-A "belt and braces" approach is needed. Download, unzip and add the complete depencency
-folders into the c:\mingw32\deps\bin folder. Also reconstruct the original directory structure
-in the same folder putting all the executables into the bin folder. Add this folder to
-the PATH so that the executables can be found and executed from the command line.
-
-Make sure that cmake is on the PATH, check it can be executed from the command line.
-
-### Problem 3.
-
-libintl.dll cannot be found. (the linker calls it intl)
-
-Copy libintl.dll into the ONLY directory the linker is looking.
-It does not use the PATH and only looks in the one place. I changed its name so that
-the name did not include the version.
-
-I have no idea how it arrives at this path, but (for me) it is:
-c:/mingw32/lib/gcc/mingw32/6.3.0
-
-### Possible problem 4.
-
-Windows 10 graphic interface does not allow forward slashes i.e. / in the PATH
-and it does appear from other peoples comments that they may be necessary. I got them in
-by using the command
-set PATH=c:/mingw32/deps/bin;%PATH%
+Make sure libintl.dll is in a directory the linker is looking for (e.g.: `c:/mingw32/lib/gcc/mingw32/6.3.0`). It does not use the PATH variable. Make sure the filename of libintl.dll does not include the version.
 
 
 ## Building with Visual Studio on Windows
