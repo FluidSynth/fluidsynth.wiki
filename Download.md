@@ -65,7 +65,7 @@ With [MacPorts](http://www.macports.org/):
 
 # Source Archives
 
-FluidSynth is also relatively easy to build from a source archive (on Unix like systems). Please see [[BuildingWithCMake]] for more detailed instructions of how to build FluidSynth from source. 
+FluidSynth is also relatively easy to be built from a source archive. Please see [[BuildingWithCMake]] for more detailed instructions of how to build FluidSynth from source. 
 
 The [FluidSynth releases](https://github.com/FluidSynth/fluidsynth/releases) page contains released source archives of FluidSynth. 
 
@@ -76,9 +76,9 @@ Unpack the source using a command line shell:
 
 # Git
 
-The FluidSynth git repository can be found at **git://github.com/FluidSynth/fluidsynth** and can be [browsed](https://github.com/FluidSynth/fluidsynth). 
+The latest development version of FluidSynth can be found at our git repository **git://github.com/FluidSynth/fluidsynth** and can be [browsed](https://github.com/FluidSynth/fluidsynth).
 
 Example check out of FluidSynth trunk using the command line Git client: 
     
-    git clone https://github.com/FluidSynth/fluidsynth
+    git clone git://github.com/FluidSynth/fluidsynth
     
