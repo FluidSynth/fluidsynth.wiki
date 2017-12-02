@@ -41,7 +41,7 @@ Execute CMake from the build directory, providing the source directory location 
 The last command (cmake ..) can be modified by adding options. Common modifications include e g: 
 
   * -DLIB_SUFFIX= - make sure we don't put anything in /lib64, this is needed on 64 bit Debian/Ubuntu platforms 
-  * -DCMAKE_INSTALL_PREFIX=/usr - this will overwrite instead of override an existing [FluidSynth] installation 
+  * -DCMAKE_INSTALL_PREFIX=/usr - this will overwrite instead of override an existing FluidSynth installation 
   * -Denable-ladspa=1 - ladspa is disabled by default, this will enable that functionality 
   * -DCMAKE_BUILD_TYPE=debug - if you want to help out and find bugs, this will make it easier to debug (but much worse performance) 
 
@@ -80,7 +80,7 @@ To compile the developer documentation you need [Doxygen](http://www.doxygen.org
 
 ## Building on Linux
 
-If your distribution already has a packaged FluidSynth] sometimes you can grab the build dependencies automatically by running a command such as 
+If your distribution already has a packaged FluidSynth sometimes you can grab the build dependencies automatically by running a command such as 
     
     sudo apt-get build-dep fluidsynth --no-install-recommends
     
