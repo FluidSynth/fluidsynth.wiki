@@ -249,3 +249,48 @@ Start make on the command line to build the project:
     >cd build
     >make.exe
     
+# Cross-Compilation
+
+In order to cross compile fluidsynth make sure you know about [the basics of cross compilation using cmake](https://cmake.org/Wiki/CMake_Cross_Compiling).
+
+
+It is highly recommend to provide cmake with a toolchain file that takes care about basic path handling like where to find the compiler for your target platform. An example toolchain file for compiling for 64 bit Windows using mingw could look like this:
+
+```
+# Cross compile toolchain configuration based on:
+# http://www.cmake.org/Wiki/CMake_Cross_Compiling
+
+# the name of the target operating system
+SET(CMAKE_SYSTEM_NAME Windows)
+
+# 64 bit mingw-w64 - ADJUST THIS TO YOUR NEEDS!
+SET(TOOLCHAIN_PREFIX "x86_64-w64-mingw32")
+
+# compilers to use for C and C++
+FIND_PROGRAM(CMAKE_C_COMPILER NAMES ${TOOLCHAIN_PREFIX}-gcc)
+FIND_PROGRAM(CMAKE_CXX_COMPILER NAMES ${TOOLCHAIN_PREFIX}-g++)
+FIND_PROGRAM(CMAKE_RC_COMPILER NAMES ${TOOLCHAIN_PREFIX}-windres)
+FIND_PROGRAM(PKG_CONFIG_EXECUTABLE ${TOOLCHAIN_PREFIX}-pkg-config)
+
+# path to the target environment
+SET(CMAKE_FIND_ROOT_PATH /usr/${TOOLCHAIN_PREFIX}/sys-root/mingw)
+
+# search for programs in the build host directories
+SET(CMAKE_FIND_ROOT_PATH_MODE_PROGRAM NEVER)
+# for libraries and headers in the target directories
+SET(CMAKE_FIND_ROOT_PATH_MODE_INCLUDE ONLY)
+SET(CMAKE_FIND_ROOT_PATH_MODE_LIBRARY ONLY)
+```
+
+Furthermore fluidsynth's cmake build system heavily relies on using pkg-config. In order to make sure the `pkg-config` executable of the host system finds the correct libraries for the target platform, set the `PKG_CONFIG_LIBDIR` environment variable to the path that contains the `.pc` files for all relevant libraries (i.e. glib, gthread and possibly other dependencies you want to build against).
+
+As usual create a build subdir within fluidsynth's source tree. Invoke cmake and provide the toolchain file by specifying the `-DCMAKE_TOOLCHAIN_FILE` flag. Additionally consider manually disabling any optional build dependencies that you cannot provide for the target platform.
+
+```
+cd fluidsynth/
+mkdir build && cd build
+export PKG_CONFIG_LIBDIR=/usr/x86_64-w64-mingw32/sys-root/mingw/lib/pkgconfig
+cmake -DCMAKE_TOOLCHAIN_FILE=my-fluid-toolchain.cmake -Denable-libsndfile=0 -Denable-dbus=0 -Denable-pulseaudio=0 -Denable-jack=0 ..
+```
+
+If your environment is setup correctly cmake should find the compiler and the glib libraries for the target platform and exit successfully.
