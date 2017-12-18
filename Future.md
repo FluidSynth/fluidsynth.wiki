@@ -8,10 +8,8 @@ This page is dedicated to ideas for inclusion in the FluidSynth 2.0 development 
 
   * Overhaul API to make it more modular and clean (less exposed internals) 
   * Sample streaming support 
-  * MIDI file rendering in non-realtime (as fast as possible) with exact event timing. 
   * Real synchronous stereo and multi-channel audio (voices guaranteed to start at the same time) 
   * Improve voice stealing algorithm 
-  * Audio file output (WAV, AIFF, etc) using libaudiofile 
   * Synthesis verification and test suites. There needs to be an easy way to verify the output and analyze at a sample by sample basis 
   * Add LV2 support 
   * Research bad out of tune sounding audio when using Chorus and/or Reverb and fix it. 
