@@ -159,7 +159,7 @@ Build it, at which point you should get a fluidsynth.exe command shell executabl
 
 # Mac OS X
 
-**Note:** Extracted from the [README-OSX](/apps/trac/fluidsynth/browser/trunk/fluidsynth/README-OSX) supplied by Ebrahim Mayat and distributed with the source code. 
+**Note:** Extracted from the [README-OSX](https://github.com/FluidSynth/fluidsynth/blob/master/README-OSX) supplied by Ebrahim Mayat and distributed with the source code. 
 
 **Requirements**
 
@@ -219,4 +219,4 @@ This should result in
 
 # Solaris / OpenSolaris?
 
-This platform is not officially supported, but it seems like just a small patch is needed for [FluidSynth] 1.0.9 to build correctly on this platform. See [#52](/apps/trac/fluidsynth/ticket/52) for a link to this patch. After the patch is applied, you should rund autogen.sh. 
+This platform is not officially supported, but it seems like just a small patch is needed for [FluidSynth] 1.0.9 to build correctly on this platform. See [#52](https://github.com/FluidSynth/fluidsynth/issues/52) for a link to this patch. After the patch is applied, you should rund autogen.sh. 

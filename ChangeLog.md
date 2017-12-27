@@ -147,7 +147,7 @@ Version 1.1.4 brings:
 ### Enhancements and API additions
 
   * Add playback callback from the MIDI file player for intercepting MIDI data on playback. [Jason Vasquez, plcl, diwic, etc] 
-  * Use glib utility function for shell parsing (ticket [#44](/apps/trac/fluidsynth/ticket/44)) [diwic] 
+  * Use glib utility function for shell parsing (ticket [#44](https://github.com/FluidSynth/fluidsynth/issues/44)) [diwic] 
   * Allow in-memory midi file to be loaded by the midi engine [Matt Giuca] 
   * fluid_synth_all_notes_off and fluid_synth_all_sounds_off can now silence all channels at once, and are now public API functions. [jimmy, diwic] 
   * Allow channels to change state between melodic and drum channels [jimmy] 
@@ -159,7 +159,7 @@ Version 1.1.4 brings:
   * Preliminary support for creating in MacOSX a \"[FluidSynth].framework\" [plcl] 
   * Platform dependent options scoped to only the relevant platform [plcl] 
   * CMake build system fix: unset the variables created by check_pkg_modules() allowing to disable optional features that were formerly enabled [plcl] 
-  * CMake build system fix for ticket [#90](/apps/trac/fluidsynth/ticket/90): install dirs configurable [plcl] 
+  * CMake build system fix for ticket [#90](https://github.com/FluidSynth/fluidsynth/issues/90): install dirs configurable [plcl] 
   * New macro: unset_pkg_config() [plcl] 
   * The unset() command requires CMake 2.6.3 or newer [plcl] 
   * fixed creation of the file \"fluidsynth.pc\", using the new *_INSTALL_DIR variables [plcl] 
@@ -168,7 +168,7 @@ Version 1.1.4 brings:
   * build system fixes for OS/2 [KO Myung-Hun] 
   * Don't enable PortAudio support by default [plcl] 
   * Fix CoreAudio build problem [plcl, reported by Sven Meier] 
-  * fix for ticket [#97](/apps/trac/fluidsynth/ticket/97) : Latest fluid_midi.c fails to build under MSVC 2010 [plcl] 
+  * fix for ticket [#97](https://github.com/FluidSynth/fluidsynth/issues/97) : Latest fluid_midi.c fails to build under MSVC 2010 [plcl] 
   * gcc flags again: -Wno-vla removed because it is not supported by an Apple compiler [plcl] 
   * avoid to output a wrong error message [plcl] 
   * new GCC warning flag, trying to avoid a common MSVC unsupported C language construct [plcl] 
@@ -177,17 +177,17 @@ Version 1.1.4 brings:
 
 ### Bug fixes (misc)
 
-  * Do not use loop noise floor if sample continues in release phase (ticket [#93](/apps/trac/fluidsynth/ticket/93)) [diwic, reported by Graham Goode] 
-  * Prevent the IIR filter from loud pops on quick frequency changes (ticket [#82](/apps/trac/fluidsynth/ticket/82)) [diwic] 
+  * Do not use loop noise floor if sample continues in release phase (ticket [#93](https://github.com/FluidSynth/fluidsynth/issues/93)) [diwic, reported by Graham Goode] 
+  * Prevent the IIR filter from loud pops on quick frequency changes (ticket [#82](https://github.com/FluidSynth/fluidsynth/issues/82)) [diwic] 
   * Fix memory leak causing soundfonts not to be deleted in delete_fluid_synth [diwic, reported by R\u0102\u0160mi Denis-Courmont] 
-  * Fix incorrect samplerate for reverb and chorus (ticket [#89](/apps/trac/fluidsynth/ticket/89)) [jaz001] 
+  * Fix incorrect samplerate for reverb and chorus (ticket [#89](https://github.com/FluidSynth/fluidsynth/issues/89)) [jaz001] 
   * Empty event queue from non-realtime context on startup, prevents timeout [diwic, reported by Krysztof Foltman] 
   * Allow sample rates down to 8 kHz [diwic] 
   * Fix for bug with duplicate sample names in [SoundFont] files [jgreen] 
   * Ignore extra size in [SoundFont] smpl chunk so that [FluidSynth] can load 24 bit [SoundFont] files as 16 bit, rather than rejecting the file. [jgreen] 
   * Better message when substituting presets, and store XG LSB changes even in drum mode. [diwic] 
   * Fix notes slightly off pitch (with floats and short loops) [diwic] 
-  * fix for bug \"Undefined behavior parsing a MIDI file which unexpectedly ends\" (ticket [#92](/apps/trac/fluidsynth/ticket/92)) [plcl, reported by Matt Giuca] 
+  * fix for bug \"Undefined behavior parsing a MIDI file which unexpectedly ends\" (ticket [#92](https://github.com/FluidSynth/fluidsynth/issues/92)) [plcl, reported by Matt Giuca] 
 
 ### Code cleanup / refactoring
 
@@ -240,7 +240,7 @@ Changes from previous version 1.1.0
 ## Bug fixes
 
   * Recommit fix for voice stealing algorithm (David Henningsson) 
-  * Update deltatime on midi file load, ticket [#59](/apps/trac/fluidsynth/ticket/59) (David Henningsson and Josh Green, reported by Hans Petter Selasky) 
+  * Update deltatime on midi file load, ticket [#59](https://github.com/FluidSynth/fluidsynth/issues/59) (David Henningsson and Josh Green, reported by Hans Petter Selasky) 
   * Build fix on OS X 10.4 (David Fang and Ebrahim Mayat) 
   * Fixed most asynchronous assignment/query regressions affecting QSynth (chorus, reverb, polyphony, MIDI CCs and presets) (Josh Green, reports and testing by Rui Nuno Capela) 
   * Reverted queuing of chorus and reverb assignments which fixes real-time performance issues when changing values (Josh Green) 
