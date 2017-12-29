@@ -470,26 +470,36 @@ rev_preset num
     
 
 > Load preset num into the reverb unit 
+> * num:0         roomsize:0.2        damp:0.0         width:0.5         level:0.9
+> * num:1         roomsize:0.4        damp:0.2         width:0.5         level:0.8
+> * num:2         roomsize:0.6        damp:0.4         width:0.5         level:0.7
+> * num:3         roomsize:0.8        damp:0.7         width:0.5         level:0.6
+> * num:4         roomsize:0.8        damp:1.0         width:0.5         level:0.5
+
 
 rev_setroomsize num
     
 
-> Change reverb room size 
+> Change reverb room size (i.e the reverb time) in the range [0 to 1.0] (default: 0.2) 
 
 rev_setdamp num
     
-
-> Change reverb damping 
+> Change reverb damping in the range [0.0 to 1.0] (default: 0.0)
+> * When 0.0, no damping.
+> * Between 0.0 and 1.0, higher frequencies have less reverb time than lower frequencies.
+> * When 1.0, all frequencies are damped even if room size is at maximum value.
 
 rev_setwidth num
     
+> Change reverb width in the range [0.0 to 100.0] (default: 0.5)
 
-> Change reverb width 
+> num value define how much the right channel output is separated of the left channel output.
+> * When 0.0, there is no separation (i.e the output is mono).
+> * When 100.0, the stereo effect is maximum.
 
 rev_setlevel num
     
-
-> Change reverb level 
+> Change reverb output level in the range [0.0 to 1.0] (default: 0.9)
 
 ### CHORUS
 
