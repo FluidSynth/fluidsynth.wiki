@@ -493,7 +493,7 @@ rev_setwidth num
     
 > Change reverb width in the range [0.0 to 100.0] (default: 0.5)
 
-> num value define how much the right channel output is separated of the left channel output.
+> num value defines how much the right channel output is separated of the left channel output.
 > * When 0.0, there is no separation (i.e the output is mono).
 > * When 100.0, the stereo effect is maximum.
 
