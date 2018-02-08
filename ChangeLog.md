@@ -50,6 +50,8 @@ This is mainly considered to be a maintenance release, although it brings a few 
 ### Bug fixes
 * **consistently relicense libfluidsynth under LGPL-2.1+** (also addressing fluid_chorus.c, #165)
 * `fluid_synth_set_channel_type()` was not exported properly
+* introduce visibility control of exported functions (ee54995fabd260f54862cc15c6118fabf8b8b216)
+* Avoid memory allocation on program change
 * fix calculations for modulators (#194)
 * fix SysEx parsing issues (#127, #148, thanks to Erik Ronström and Stas Sergeev)
 * fix mangling with illegal sample loops, causing audible glitches (#171,  #149, thanks to @mawe42)
@@ -74,6 +76,9 @@ This is mainly considered to be a maintenance release, although it brings a few 
 * add vbr quality when encoding with libsndfile
 * re-implement routing reverb and chorus to distinct buffers in `fluid_synth_nwrite_float()` (#135)
 * add IPv6 support to socket API (#124)
+* add default soundfont setting: `synth.default-soundfont`
+* add `synth.lock-memory` setting
+* allow sampledata sharing between different FluidSynth instances (thanks to @kmatheussen)
 
 ### New API calls
 * channel, key, velocity and state getter for `fluid_voice_t`
