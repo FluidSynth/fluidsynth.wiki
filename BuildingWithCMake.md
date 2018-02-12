@@ -1,5 +1,14 @@
 # Building FluidSynth with CMake
 
+* [Common Tips](https://github.com/FluidSynth/fluidsynth/wiki/BuildingWithCMake#common-tips)
+* [Building on Linux](https://github.com/FluidSynth/fluidsynth/wiki/BuildingWithCMake#building-on-linux)
+* [Building with MSYS2 on Windows](https://github.com/FluidSynth/fluidsynth/wiki/BuildingWithCMake#building-with-msys2-on-windows)
+* [Building with Cygwin on Windows](https://github.com/FluidSynth/fluidsynth/wiki/BuildingWithCMake#building-with-cygwin-on-windows)
+* [Building with MinGW on Windows](https://github.com/FluidSynth/fluidsynth/wiki/BuildingWithCMake#building-with-mingw-on-windows)
+* [Building with Visual Studio on Windows](https://github.com/FluidSynth/fluidsynth/wiki/BuildingWithCMake#building-with-visual-studio-on-windows)
+* [Building on OS X](https://github.com/FluidSynth/fluidsynth/wiki/BuildingWithCMake#building-on-os-x)
+* [Cross-Compilation](https://github.com/FluidSynth/fluidsynth/wiki/BuildingWithCMake#cross-compilation)
+
 ## What is CMake?
 
 CMake is a cross platform build system, that can be used to replace the old auto-tools, providing a nice building environment and advanced features. Some of these features are: 
@@ -228,6 +237,13 @@ Run CMake, opening the desktop icon shortcut.
 
 Go to the build directory, and double click the file FluidSynth.sln, and build the solution. 
 
+Note: As of fluidsynth 1.1.10 there also exists a vcpkg package:
+```
+vcpkg install fluidsynth
+```
+
+In order to find fluidsynth in other cmake projects you can use [this cmake module](https://gist.github.com/stekyne/889738d2f75c56c3c16e5f18736bd648).
+
 ## Building on OS X
 
 Get all requirements with [Homebrew](http://mxcl.github.com/homebrew/): 
@@ -249,7 +265,7 @@ Start make on the command line to build the project:
     >cd build
     >make.exe
     
-# Cross-Compilation
+## Cross-Compilation
 
 In order to cross compile fluidsynth make sure you know about [the basics of cross compilation using cmake](https://cmake.org/Wiki/CMake_Cross_Compiling).
 
