@@ -18,6 +18,7 @@
   * [MusE](http://lmuse.sourceforge.net) - Linux Music Editor by Werner Schweer, a multi-track sequencer and audio application. 
   * [MuseScore](http://musescore.org/) - free music composition &amp; notation software. 
   * [PianoBooster ](http://pianobooster.sourceforge.net/) - MIDI File Player that teaches you how to play the piano. 
+  * [pygame](http://www.pygame.org/) - multi media library for the python language. Uses fluidsynth to play midi music, mostly on linux.
   * [Radium](http://users.notam02.no/~kjetism/radium) - music editor inspired by the tracker interface.
   * [QSynth](http://qsynth.sourceforge.net) - Qt front end for FluidSynth brought to you by Rui Capela. 
   * [Quote2Note](http://quote2note.larrylang.net/) - Translates stock quotes into musical notes. 
