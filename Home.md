@@ -6,7 +6,7 @@
 
 **Features**
 
-  * Cross platform support (Linux, Mac OSX and Windows to name a few) 
+  * Cross platform support (Linux, macOS, and Windows, to name a few) 
   * [[SoundFont]] 2 support 
   * Realtime effect modulation using [[SoundFont]] 2.01 modulators 
   * Shared library which can be used in other programs 
