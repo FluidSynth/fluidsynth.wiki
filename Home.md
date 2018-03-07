@@ -6,12 +6,13 @@
 
 **Features**
 
-  * Cross platform support (Linux, macOS, and Windows, to name a few) 
-  * [[SoundFont]] 2 support 
-  * Realtime effect modulation using [[SoundFont]] 2.01 modulators 
-  * Shared library which can be used in other programs 
-  * Built in command line shell 
-  * Playback of MIDI files 
+  * Cross platform support (Linux, macOS and Windows to name a few)
+  * [[SoundFont]] 2 support
+  * [[SoundFont]] 3 support (vorbis-compressed SF2)
+  * Realtime effect modulation using [[SoundFont]] 2.01 modulators
+  * Playback of MIDI files
+  * Shared library which can be used in other programs
+  * Built in command line shell
 
 The [Applications](Applications) page has a growing list of other software which uses FluidSynth. 
 
