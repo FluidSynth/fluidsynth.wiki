@@ -7,7 +7,7 @@
 
 # Requirements
 
-Starting with FluidSynth 1.1.0 the [glib](http://www.gtk.org) library is required (links to GTK+ page which also uses glib). 
+Starting with FluidSynth 1.1.0 the [glib](https://developer.gnome.org/glib/stable/) library is required. 
 
 Building FluidSynth requires your normal list of applications one would find on a system for building software (on Unix this includes gcc, autoconf, automake, etc). Most other externally used software is optional. 
 
@@ -23,45 +23,49 @@ Building FluidSynth requires your normal list of applications one would find on 
   * DirectSound - Sound drivers found on Windows sytems
   * [MidiShare](http://midishare.sourceforge.net) - Cross platform MIDI environment
   * [LASH](http://www.nongnu.org/lash) - LASH Audio Session Handler, session management support for ALSA and Jack applications
-  * [LADSPA](http://www.ladspa.org) - Audio plugin architecture. FluidSynth can use LADSPA plugins (**enabling LADSPA support currently not recommended**)
+  * [LADSPA](http://www.ladspa.org) - Audio plugin architecture (FluidSynth can use LADSPA plugins)
   * Readline - For improved command line editing features in the built in shell
 
 # Distributions
 
-Many distributions have a package already for FluidSynth. 
+Many distributions already have a package for FluidSynth.
 
-  * Gentoo 
-        
-        emerge fluidsynth
-        
+  * Gentoo
+    ```bash
+    emerge fluidsynth
+    ```
 
-  * Ubuntu or Debian 
-        
-        sudo apt-get install fluidsynth
-        
+  * Ubuntu or Debian
+    ```bash
+    sudo apt-get install fluidsynth
+    ```
 
-  * Arch 
-        
-        pacman -S fluidsynth
-        
+  * Arch Linux
+    ```bash
+    pacman -S fluidsynth
+    ```
 
-  * Mac OS X   
-With [Fink](http://www.finkproject.org/): 
-        
+  * OpenSUSE
+    ```bash
+    sudo zypper install fluidsynth
+    ```
+
+  * Mac OS X
+     * With [Fink](http://www.finkproject.org/):
+        ```bash
         fink install fluidsynth
-        
-
-With [Homebrew](http://mxcl.github.com/homebrew/): 
-        
+        ```
+     * With [Homebrew](http://mxcl.github.com/homebrew/):
+        ```bash
         brew install fluidsynth
-        
-
-With [MacPorts](http://www.macports.org/): 
-        
+        ```
+     * With [MacPorts](http://www.macports.org/):
+        ```bash
         sudo port install fluidsynth
+        ```
         
 
-**Please add to this section if you know how to install FluidSynth packages for a distribution not yet listed.**
+**Please contribute to this section if you know how to install FluidSynth packages for a distribution not yet listed.**
 
 # Source Archives
 
