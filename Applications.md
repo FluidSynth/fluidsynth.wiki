@@ -11,6 +11,7 @@
   * [fluidXtra](http://www.schmittmachine.com/fluidXtra.html) - Xtra (Adobe Director plugin) providing FluidSynth and more to Director (MacOSX and Windows), by Antoine Schmitt. 
   * [Gluid](http://herewe.servebeer.com/gluid/) - mini FluidSynth front end for the system tray.
   * [jOrgan](http://jorgan.sourceforge.net/) - java virtual organ utilizing FluidSynth for pipe sound generation.  
+  * [juicysfplugin](https://github.com/Birch-san/juicysfplugin) - macOS AU/VST plugin + standalone app for rendering MIDI input through soundfont. JUCE framework.  
   * [KMid](http://kmid2.sourceforge.net/) - featured KDE4 MIDI/karaoke player. 
   * [LMMS](http://github.com/LMMS) - free and open-source cross-platform digital audio workstation.
   * [MidiEditor](http://midieditor.sourceforge.net/) - midi editor for Linux. 
