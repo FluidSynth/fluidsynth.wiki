@@ -1,3 +1,4 @@
+* [1.1.11](#fluidsynth-1111)
 * [1.1.10](#fluidsynth-1110)
 * [1.1.9](#fluidsynth-119)
 * [1.1.8](#fluidsynth-118)
@@ -11,6 +12,16 @@
 * [1.1.0](#fluidsynth-110---a-more-solid-fluid)
 * [1.0.9](#fluidsynth-109---a-sound-future)
 * [1.0.8](#fluidsynth-108---its-about-funky-time)
+
+# FluidSynth 1.1.11
+
+* fix pkgconfig file for absolute paths (#347, thanks to @krop)
+* add a cmake option for OSS support  (#350, thanks to @Ne01eX)
+* fix broken `enable-midishare` cmake option
+* fix double free in `fluid_midi_router` (#352, thanks to @fulinux) 
+* prevent malicious soundfonts from causing buffer overflows (#354, thanks to @mawe42)
+* avoid SF3 files to be loaded incorrectly (#354, thanks to @mawe42)
+* fix an endless loop in fast file renderer (#367)
 
 # FluidSynth 1.1.10
 
