@@ -24,7 +24,7 @@ Normally, you would not pass a MIDI file to fluidsynth, but instead use another 
 
 For further examples on how to start fluidsynth, see [[ExampleCommandLines]]. 
 
-fluidsynth can also started using QSYNTH, which provides a graphical user interface to the synth.
+fluidsynth can also started using [qsynth](https://qsynth.sourceforge.io/), which provides a graphical user interface to the synth.
 
 ## Getting Help
 
