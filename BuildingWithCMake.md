@@ -1,6 +1,6 @@
 # Building FluidSynth with CMake
 
-* [Common Tips](https://github.com/FluidSynth/fluidsynth/wiki/BuildingWithCMake#common-tips)
+* [Common Tips for compiling from source](https://github.com/FluidSynth/fluidsynth/wiki/BuildingWithCMake/_edit#common-tips-for-compiling-from-source)
 * [Building on Linux](https://github.com/FluidSynth/fluidsynth/wiki/BuildingWithCMake#building-on-linux)
 * [Building with MSYS2 on Windows](https://github.com/FluidSynth/fluidsynth/wiki/BuildingWithCMake#building-with-msys2-on-windows)
 * [Building with Cygwin on Windows](https://github.com/FluidSynth/fluidsynth/wiki/BuildingWithCMake#building-with-cygwin-on-windows)
@@ -32,7 +32,7 @@ You need CMake 3.1.0 or later to build FluidSynth.
 
 Some other libraries can be [optionally included](https://github.com/FluidSynth/fluidsynth/wiki/Download#optional) at build time, providing additional functionality. 
 
-## Common Tips
+## Common Tips for compiling from source
 
 Get the FluidSynth sources [somewhere](Download). 
 
@@ -40,61 +40,65 @@ Execute CMake from the build directory, providing the source directory location 
 
   * From a command line shell: 
         
-        $ pwd
-        fluidsynth-x.y.z
-        $ mkdir build
-        $ cd build
-        $ cmake ..
-        
+```bash
+$ cd fluidsynth-x.y.z/
+$ mkdir build
+$ cd build
+$ cmake ..
+```
 
-The last command (cmake ..) can be modified by adding options. Common modifications include e g: 
+The last command (`cmake ..`) can be modified by adding options. Common modifications include e g: 
 
-  * -DLIB_SUFFIX= - make sure we don't put anything in /lib64, this is needed on 64 bit Debian/Ubuntu platforms 
-  * -DCMAKE_INSTALL_PREFIX=/usr - this will overwrite instead of override an existing FluidSynth installation 
-  * -Denable-ladspa=1 - ladspa is disabled by default, this will enable that functionality 
-  * -DCMAKE_BUILD_TYPE=debug - if you want to help out and find bugs, this will make it easier to debug (but much worse performance) 
+  * `-DLIB_SUFFIX=""` - make sure we don't put anything in /lib64, this is needed on 64 bit Debian/Ubuntu platforms 
+  * `-DCMAKE_INSTALL_PREFIX=/usr` - this will overwrite instead of override an existing FluidSynth installation 
+  * `-Denable-portaudio=1` - portaudio is disabled by default, this will enable that functionality 
+  * `-DCMAKE_BUILD_TYPE=Debug` - if you want to help out and find bugs, this will make it easier to debug (but much worse performance) 
 
-Valid values for boolean (enable-xxxx) options: 1, 0, yes, no, on, off. 
+Valid values for boolean (`enable-xxxx`) options: 1, 0, yes, no, on, off. 
 
   * There are also several alternative CMake front-ends, if you don't want to use the command line interface: 
-    * ncurses based program, for Linux and Unix: ccmake 
-    * GUI, Qt4 based program, multiplatform: cmake-gui 
-    * GUI, Windows native program: CMakeSetup.exe 
+    * ncurses based program, for Linux and Unix: `ccmake`
+    * GUI, Qt4 based program, multiplatform: `cmake-gui`
+    * GUI, Windows native program: `CMakeSetup.exe`
 
-Here is a screenshot of cmake-gui configuring FluidSynth for Visual Studio 9 2008. You need to tell the program where is the source code and where you want the build directory. The program will prompt you which generator to run, you fill some options, and press two buttons: 
-
-  * Configure: checks the libraries corresponding to your selections. You can press this button several times after changing options (minimum twice), until you get your best configuration results. 
-  * Generate: once the configuration is successful and you are satisfied, it creates the project files. 
-
-Finally, execute the build command. If you generated a project file, use your IDE to build it. If you used the Makefiles generator (the default in Linux and other Unix systems) then execute make, gmake or mingw32-make. 
+Finally, **execute the build command**. If you used the Makefiles generator (the default in Linux and other Unix systems) then execute `make`, `gmake` or `mingw32-make`. If you generated a project file, e.g. a MSVS solution, use your IDE to build it.
 
 There are many targets available. To see a complete list of them, type: 
-    
-    $ make help
-    
+
+```bash
+$ make help
+```
 
 The build process usually hides the compiler command lines, to show them: 
-    
-    $ make VERBOSE=1
-    
 
-There is a \"clean\" target, but not a \"distclean\" one. You should use a build directory different to the source tree. In this case, the \"distclean\" target would be equivalent to simply removing the build directory. 
+```bash
+$ make VERBOSE=1
+```
+
+There is a `clean` target, but not a `distclean` one. You should use a build directory different to the source tree. In this case, the `distclean` target would be equivalent to simply removing the build directory. 
 
 To compile the developer documentation you need [Doxygen](http://www.doxygen.org) installed. Use this command from the root build directory: 
-    
-    $ make doxygen
-    
+
+```bash
+$ make doxygen
+```
 
 ## Building on Linux
 
-If your distribution already has a packaged FluidSynth sometimes you can grab the build dependencies automatically by running a command such as 
-    
-    sudo apt-get build-dep fluidsynth --no-install-recommends
-    
+If your distribution already has a packaged FluidSynth, you may simply install it using the package manager, [as described here](https://github.com/FluidSynth/fluidsynth/wiki/Download#distributions). You can also grab the build dependencies automatically by running a command such as 
 
-(This would work under Debian/Ubuntu) 
+```bash
+sudo apt-get build-dep fluidsynth --no-install-recommends
+```
 
-  * Note that after (un)installation (with \"sudo make install\" or \"sudo make uninstall\") you might need to run \"sudo ldconfig\" or you'll end up with a new executable calling the old library! 
+which should under Debian/Ubuntu. To build from source please follow the [common tips](https://github.com/FluidSynth/fluidsynth/wiki/BuildingWithCMake/_edit#common-tips-for-compiling-from-source).
+
+### Note
+After (un)installation (with `sudo make install` or `sudo make uninstall`) you might need update the dynamic linker cache by running `sudo ldconfig` or you'll end up with a new executable calling the old library! You are experiencing some `error while loading shared libraries: libfluidsynth.so`? Update the linker cache as well! No root permission? Set the `LD_LIBRARY_PATH` environment variable to include the path where you've installed libfluidsynth.so, like
+
+```bash
+export LD_LIBRARY_PATH=/usr/local/lib:$LD_LIBRARY_PATH
+```
 
 
 ## Building with MSYS2 on Windows
@@ -111,9 +115,11 @@ This is probably the easiest and most straightforward method.
 4. Run `pacman -Syyu` and update again. This time it should pull more packages.
 5. Once done, install all the dependencied needed by FluidSynth by running:
 
-`pacman -S make mingw-w64-x86_64-pkg-config mingw-w64-x86_64-gcc mingw-w64-x86_64-cmake glib2-devel mingw-w64-x86_64-glib2 mingw-w64-x86_64-libsndfile`
+```Batchfile
+pacman -S make mingw-w64-x86_64-pkg-config mingw-w64-x86_64-gcc mingw-w64-x86_64-cmake glib2-devel mingw-w64-x86_64-glib2 mingw-w64-x86_64-libsndfile
+```
 
-**This is just an example for 64 bit systems. If you are running the 32 bit version, replace x86_64 by i686.**
+**This is just an example for 64 bit systems. If you are running the 32 bit version, replace `x86_64` by `i686`.**
 
 ### Building
 1. Grab FluidSynths latest release tarball, as described [here](https://github.com/FluidSynth/fluidsynth/wiki/Download#source-archives).
@@ -157,15 +163,17 @@ If you want to use MinGW and set environment variables manually, please download
   * [gettext-runtime-0.18](http://ftp.gnome.org/pub/gnome/binaries/win32/dependencies/gettext-runtime_0.18.1.1-2_win32.zip)
 
 Unpack all required ZIPs (see above) to the same directory, a name without spaces, for instance **C:\\freesw**. Add **C:\\freesw\\bin** to the system PATH by executing `set PATH=C:\freesw\bin;%PATH%`. To verify: Start button -&gt; Command Prompt 
-    
-    C:\\> pkg-config --list-all
-    gio-2.0               GIO - glib I/O library
-    gmodule-2.0           GModule - Dynamic module loader for GLib
-    glib-2.0              GLib - C Utility Library
-    gmodule-no-export-2.0 GModule - Dynamic module loader for GLib
-    gthread-2.0           GThread - Thread support for GLib
-    gobject-2.0           GObject - GLib Type, Object, Parameter and Signal Library
-    
+
+```Batchfile
+C:\\> pkg-config --list-all
+gio-2.0               GIO - glib I/O library
+gmodule-2.0           GModule - Dynamic module loader for GLib
+glib-2.0              GLib - C Utility Library
+gmodule-no-export-2.0 GModule - Dynamic module loader for GLib
+gthread-2.0           GThread - Thread support for GLib
+gobject-2.0           GObject - GLib Type, Object, Parameter and Signal Library
+```
+
 For instance, this is the layout of the directory with the dependencies installed: 
     
     C:\freesw\
@@ -224,7 +232,7 @@ Make sure libintl.dll is in a directory the linker is looking for (e.g.: `c:/min
 You can get Visual Studio Express Community 2017, from [Microsoft](https://www.visualstudio.com/de/vs/visual-studio-express/). _Note: the Community 2017 edition supports many languages, but only C/C++ is needed. You don't need special options, just the defaults._
 
 You can install glib using the [vcpkg](https://docs.microsoft.com/en-us/cpp/vcpkg) tool:
-```
+```Batchfile
 vcpkg install glib
 ```
 
@@ -238,7 +246,7 @@ Run CMake, opening the desktop icon shortcut.
 Go to the build directory, and double click the file FluidSynth.sln, and build the solution. 
 
 Note: As of fluidsynth 1.1.10 there also exists a vcpkg package:
-```
+```Batchfile
 vcpkg install fluidsynth
 ```
 
@@ -272,7 +280,7 @@ In order to cross compile fluidsynth make sure you know about [the basics of cro
 
 It is highly recommend to provide cmake with a toolchain file that takes care about basic path handling like where to find the compiler for your target platform. An example toolchain file for compiling for 64 bit Windows using mingw could look like this:
 
-```
+```cmake
 # Cross compile toolchain configuration based on:
 # http://www.cmake.org/Wiki/CMake_Cross_Compiling
 
@@ -302,7 +310,7 @@ Furthermore fluidsynth's cmake build system heavily relies on using pkg-config. 
 
 As usual create a build subdir within fluidsynth's source tree. Invoke cmake and provide the toolchain file by specifying the `-DCMAKE_TOOLCHAIN_FILE` flag. Additionally consider manually disabling any optional build dependencies that you cannot provide for the target platform.
 
-```
+```bash
 cd fluidsynth/
 mkdir build && cd build
 export PKG_CONFIG_LIBDIR=/usr/x86_64-w64-mingw32/sys-root/mingw/lib/pkgconfig
