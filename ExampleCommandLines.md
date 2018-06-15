@@ -10,7 +10,7 @@ This page gives examples of how to start fluidsynth from the command line with d
 fluidsynth -a jack -j -m jack /path/to/some/soundfont.sf2
 ```
 
-Starts a new instance of fluidsynth that uses jack as audio and midi driver. The parameter `-j` attempts to automatically connects fluidsynths output to system loudspeakers. Otherwise this must be done manually.
+Starts a new instance of fluidsynth that uses jack as audio and midi driver. If jackd is not already running, it should be started automatically. The parameter `-j` attempts to automatically connects fluidsynths output to system loudspeakers. Otherwise this must be done manually.
 
 ## fluidsynth on macOSX
 
