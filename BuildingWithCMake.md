@@ -266,20 +266,17 @@ Get all requirements with [Homebrew](http://mxcl.github.com/homebrew/):
     
     brew install fluidsynth pkg-config
     
+Alternatively install libgnugetopt, readline5, libflac8-dev, libsndfile1-dev, glib2-dev, dbus1.3-dev and cmake manually.
 
 Install XCode, \"DevSDK.pkg\" and \"CoreAudioSDK.pkg\" packages from your OS X install media. 
 
-Run CMake from your Applications: 
+Run CMake and start the build as described in section [Common Tips for compiling from source](https://github.com/FluidSynth/fluidsynth/wiki/BuildingWithCMake/_edit#common-tips-for-compiling-from-source).
 
-  * Select \"Unix Makefiles\". 
-  * Select the directory containing FluidSynth sources, and another directory for building (e.g. **./build**). 
+After a successful build you may optionally install the compiled binaries as superuser:
 
-Start make on the command line to build the project: 
-    
-    >cd
-    fluidsynth-x.y.z
-    >cd build
-    >make.exe
+```
+make install
+```
     
 ## Cross-Compilation
 
