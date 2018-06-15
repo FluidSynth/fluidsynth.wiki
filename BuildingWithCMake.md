@@ -1,13 +1,13 @@
 # Building FluidSynth with CMake
 
-* [Common Tips for compiling from source](https://github.com/FluidSynth/fluidsynth/wiki/BuildingWithCMake/_edit#common-tips-for-compiling-from-source)
-* [Building on Linux](https://github.com/FluidSynth/fluidsynth/wiki/BuildingWithCMake#building-on-linux)
-* [Building with MSYS2 on Windows](https://github.com/FluidSynth/fluidsynth/wiki/BuildingWithCMake#building-with-msys2-on-windows)
-* [Building with Cygwin on Windows](https://github.com/FluidSynth/fluidsynth/wiki/BuildingWithCMake#building-with-cygwin-on-windows)
-* [Building with MinGW on Windows](https://github.com/FluidSynth/fluidsynth/wiki/BuildingWithCMake#building-with-mingw-on-windows)
-* [Building with Visual Studio on Windows](https://github.com/FluidSynth/fluidsynth/wiki/BuildingWithCMake#building-with-visual-studio-on-windows)
-* [Building on OS X](https://github.com/FluidSynth/fluidsynth/wiki/BuildingWithCMake#building-on-os-x)
-* [Cross-Compilation](https://github.com/FluidSynth/fluidsynth/wiki/BuildingWithCMake#cross-compilation)
+* [Common Tips for compiling from source](#common-tips-for-compiling-from-source)
+* [Building on Linux](#building-on-linux)
+* [Building with MSYS2 on Windows](#building-with-msys2-on-windows)
+* [Building with Cygwin on Windows](#building-with-cygwin-on-windows)
+* [Building with MinGW on Windows](#building-with-mingw-on-windows)
+* [Building with Visual Studio on Windows](#building-with-visual-studio-on-windows)
+* [Building on OS X](#building-on-os-x)
+* [Cross-Compilation](#cross-compilation)
 
 ## What is CMake?
 
@@ -99,7 +99,7 @@ If your distribution already has a packaged FluidSynth, you may simply install i
 sudo apt-get build-dep fluidsynth --no-install-recommends
 ```
 
-which should under Debian/Ubuntu. To build from source please follow the [common tips](https://github.com/FluidSynth/fluidsynth/wiki/BuildingWithCMake/_edit#common-tips-for-compiling-from-source).
+which should under Debian/Ubuntu. To build from source please follow the [common tips](#common-tips-for-compiling-from-source).
 
 ### Note
 After (un)installation (with `sudo make install` or `sudo make uninstall`) you might need update the dynamic linker cache by running `sudo ldconfig` or you'll end up with a new executable calling the old library! You are experiencing some `error while loading shared libraries: libfluidsynth.so`? Update the linker cache as well! No root permission? Set the `LD_LIBRARY_PATH` environment variable to include the path where you've installed libfluidsynth.so, like
@@ -270,7 +270,7 @@ Alternatively install libgnugetopt, readline5, libflac8-dev, libsndfile1-dev, gl
 
 Install XCode, \"DevSDK.pkg\" and \"CoreAudioSDK.pkg\" packages from your OS X install media. 
 
-Run CMake and start the build as described in section [Common Tips for compiling from source](https://github.com/FluidSynth/fluidsynth/wiki/BuildingWithCMake/_edit#common-tips-for-compiling-from-source).
+Run CMake and start the build as described in section [Common Tips for compiling from source](#common-tips-for-compiling-from-source).
 
 After a successful build you may optionally install the compiled binaries as superuser:
 
