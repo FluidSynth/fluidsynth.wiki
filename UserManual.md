@@ -1,6 +1,6 @@
 # User Manual
 
-This document has the same layout as the manpage, but it contains links to other pages for more information: [[FluidFeatures]] and [[FluidSettings]]. 
+This document has the same layout as the manpage, but it contains links to other pages for more information: [[FluidFeatures]] and [[FluidSettings]]. It may however be not as up to date as the manpage shipped with fluidsynth.
 
 ## NAME
 
