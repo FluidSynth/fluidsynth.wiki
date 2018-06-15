@@ -83,6 +83,14 @@ To compile the developer documentation you need [Doxygen](http://www.doxygen.org
 $ make doxygen
 ```
 
+### If something fails
+
+If there is an error message while executing CMake, this probably means that a required package is missing in your system. You should install the missing component and run CMake again.
+
+If there is an error when executing the build process, after running a flawless CMake configuration process, this means that there may be an error in the source code, or in the build system, or something incompatible in 3rd party libraries.
+
+You can provide feedback and ask for help, by sending a report containing your problem(s) to the FluidSynth development mailing list: http://lists.nongnu.org/mailman/listinfo/fluid-dev
+
 ## Building on Linux
 
 If your distribution already has a packaged FluidSynth, you may simply install it using the package manager, [as described here](https://github.com/FluidSynth/fluidsynth/wiki/Download#distributions). You can also grab the build dependencies automatically by running a command such as 
