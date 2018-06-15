@@ -10,10 +10,10 @@ To be completed.
 
 ## fluidsynth on NetBooks and low performance computers
 
-First you need to reduce the CPU usage which helps reduce the chances of data under-run which causes the audio cut out. This can be done by turning off the Reverb and Chorus with the flags '-C0 -R0' and also by halving the sample rate with the flag '-r22050'. Changing the sample rate does not work with the alsa hw layer so use the plug layer instead. For example this command line works quite well on a eeePC 901 NetBook . 
+First you need to reduce the CPU usage which helps reduce the chances of data under-run which causes the audio cut out. This can be done by turning off the Reverb and Chorus with the flags '-C0 -R0' and also by halving the sample rate with the flag '-r22050'. Changing the sample rate does not work with the alsa hw layer so use the plug layer instead. For example this command line works quite well on a eeePC 901 NetBook. And consider reducing the polyphony count (i.e. number of voices that can be played in parallel) in order to relax memory requirements of fluidsynth.
     
     
-    fluidsynth -C0 -R0 -r22050 -l -a alsa -o audio.alsa.device=plughw:0
+    fluidsynth -C0 -R0 -r22050 -l -a alsa -o audio.alsa.device=plughw:0 -o synth.polyphony=64
     
     
 
