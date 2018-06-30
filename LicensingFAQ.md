@@ -25,7 +25,7 @@ A: The VST and ASIO headers are incompatible with LGPL as they forbid redistribu
 
 **Q: Can I use FluidSynth to make commercial music?**
 
-A: Yes, definitely! FluidSynth can not claim anything when it comes to the sound output. Just check the license conditions on the **input** to FluidSynth - i e the midi input and the soundfonts. 
+A: Yes, definitely! FluidSynth can not claim anything when it comes to the sound output. Just make sure to check the license conditions on the **input** to FluidSynth - i. e. the midi input and the soundfonts. 
 
 
 ## iOS and the App Store
