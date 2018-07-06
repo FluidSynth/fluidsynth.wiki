@@ -131,10 +131,11 @@ pacman -S make mingw-w64-x86_64-pkg-config mingw-w64-x86_64-gcc mingw-w64-x86_64
 
 ### Building
 1. Grab FluidSynths latest release tarball, as described [here](https://github.com/FluidSynth/fluidsynth/wiki/Download#source-archives).
-2. Navigate into the source folder and create a new folder, we'll call it 'build'.
-3. Navigate into that folder and run cmake on the previous directory, specifying the Makefile type
+1. Unpack the tarball and navigate into the folder containing the extracted files.
+1. Create a new folder, we'll call it `build`.
+1. Navigate into that folder and run cmake on the previous directory, specifying the Makefile type
 `cmake -G "MSYS Makefiles" ..`
-4. You're set. Run `make` to build.
+1. You're set. Run `make` to build.
 
 ## Building with Cygwin on Windows
 This method provides a full UNIX-like environment. _You might run into weird issues with compiled code, such as FluidSynth trying to load Linux audio drivers, or not being able to run FluidSynth without the specific Cygwin DLLs!_
