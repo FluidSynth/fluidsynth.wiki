@@ -118,10 +118,10 @@ This is probably the easiest and most straightforward method.
 
 ### Environment setup
 1. Install MSYS2 in your preferred location and launch it.
-2. Run `pacman -Syyu`. Let it update, close the window when requested
-3. Launch MSYS2 again, either from the mingw32 (32 bit) or mingw64 (64 bit) shell. Choose based on your machine architecture.
-4. Run `pacman -Syyu` and update again. This time it should pull more packages.
-5. Once done, install all the dependencied needed by FluidSynth by running:
+1. Run `pacman -Syyu`. Let it update, close the window when requested
+1. Launch MSYS2 again, either from the mingw32 (32 bit) or mingw64 (64 bit) shell. Choose based on your machine architecture.
+1. Run `pacman -Syyu` and update again. This time it should pull more packages.
+1. Once done, install all the dependencied needed by FluidSynth by running:
 
 ```Batchfile
 pacman -S make mingw-w64-x86_64-pkg-config mingw-w64-x86_64-gcc mingw-w64-x86_64-cmake glib2-devel mingw-w64-x86_64-glib2 mingw-w64-x86_64-libsndfile
@@ -133,9 +133,11 @@ pacman -S make mingw-w64-x86_64-pkg-config mingw-w64-x86_64-gcc mingw-w64-x86_64
 1. Grab FluidSynths latest release tarball, as described [here](https://github.com/FluidSynth/fluidsynth/wiki/Download#source-archives).
 1. Unpack the tarball and navigate into the folder containing the extracted files.
 1. Create a new folder, we'll call it `build`.
-1. Navigate into that folder and run cmake on the previous directory, specifying the Makefile type
-`cmake -G "MSYS Makefiles" ..`
-1. You're set. Run `make` to build.
+1. In the MSYS2 shell, navigate into that folder
+1. Run cmake on the previous directory, specifying the Makefile type: `cmake -G "MSYS Makefiles" ..`
+1. Run `make` to start compilation.
+
+**Note:** Make sure to execute `fluidsynth` in the MSYS2 shell as well. It wont work form the `cmd.exe` (out-of-the-box).
 
 ## Building with Cygwin on Windows
 This method provides a full UNIX-like environment. _You might run into weird issues with compiled code, such as FluidSynth trying to load Linux audio drivers, or not being able to run FluidSynth without the specific Cygwin DLLs!_
