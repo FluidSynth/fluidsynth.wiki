@@ -80,7 +80,7 @@ Unpack the source using a command line shell:
 
 # Git
 
-The latest development version of FluidSynth can be found at our git repository **git://github.com/FluidSynth/fluidsynth** and can be [browsed](https://github.com/FluidSynth/fluidsynth).
+The latest development version of FluidSynth can be found at our git repository **git://github.com/FluidSynth/fluidsynth** and can be [browsed](https://github.com/FluidSynth/fluidsynth). Unless you are a developer, you should always prefer officially released versions of FluidSynth. Development version are highly unstable and not recommend for production use.
 
 Example check out of FluidSynth trunk using the command line Git client: 
     
