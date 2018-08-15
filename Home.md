@@ -36,9 +36,7 @@ The source code for FluidSynth is distributed under the terms of the [GNU Lesser
 
 **MAILING LISTS**
 
-Currently there is only one email list for all discussions related to FluidSynth (developers and users). 
-
-Pretty low traffic at the moment. 
+For all questions, support requests and development related discussions regarding FluidSynth, please post to our one and only mailing list (developers and users):
 
 [fluid-dev mailing list](http://lists.nongnu.org/mailman/listinfo/fluid-dev)
 

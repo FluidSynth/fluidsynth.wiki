@@ -1,10 +1,10 @@
 # Low latency tips
 
-There are several [FluidSynth] options which affect audio latency. Many of these depend on what audio driver is being used. Additionally the operating system being used, how it is setup and what audio card you have will limit the lowest artifact free latency that can be achieved. 
+There are several FluidSynth options which affect audio latency. Many of these depend on what audio driver is being used. Additionally the operating system being used, how it is setup and what audio card you have will limit the lowest artifact free latency that can be achieved. 
 
 ## Specifying the audio driver
 
-To specify the audio driver which [FluidSynth] will use, supply the -a DRIVER option, for example: 
+To specify the audio driver which FluidSynth will use, supply the -a DRIVER option, for example: 
     
     
     fluidsynth -a alsa
@@ -13,17 +13,17 @@ To specify the audio driver which [FluidSynth] will use, supply the -a DRIVER op
 
 ## Audio buffer size and count
 
-These options are used for the majority of audio drivers that [FluidSynth] supports. An exception is that the Jack driver does not use the audio buffer size or count options. 
+These options are used for the majority of audio drivers that FluidSynth supports. An exception is that the Jack driver does not use the audio buffer size or count options. 
 
-Command line switches and equivalent [FluidSynth] settings (in parenthesis): 
+Command line switches and equivalent FluidSynth settings (in parenthesis): 
 
   * -r=RATE (synth.sample-rate): Sample rate 
   * -c=NUM (audio.periods): Set the number of audio buffers 
   * -z=SIZE (audio.period-size): Set audio buffer size 
 
-The sample rate sets the native sample rate that [FluidSynth] synthesizes to. Typical values include 44100 and 48000. 
+The sample rate sets the native sample rate that FluidSynth synthesizes to. Typical values include 44100 and 48000. 
 
-**Note:** Currently the actual sample rate being used by the audio driver may differ, in which case the synth will be out of tune. Will be fixed in a future version of [FluidSynth]. Ensure that the internal [FluidSynth] sample rate matches that of your driver for proper operation. 
+**Note:** Currently the actual sample rate being used by the audio driver may differ, in which case the synth will be out of tune. Will be fixed in a future version of FluidSynth. Ensure that the internal FluidSynth sample rate matches that of your driver for proper operation. 
 
 The audio buffer count and size sets the values of these parameters used by the audio driver. Total latency in samples is NUM * SIZE. To calculate latency in seconds use NUM * SIZE / RATE. For example: 2 * 256 / 48000 = ~10ms latency. Suggested values for NUM is 2 or 3. Suggested values for SIZE include: 64, 128, 256, 512, 1024. Non power of 2 values can also be used and sound cards have different limits on this value. 
 
@@ -40,7 +40,7 @@ To use the hardware layer, specify the ALSA audio device in the form \"hw:N\" wh
     
     
 
-If [FluidSynth] fails to initialize your sound card, you may need to specify a different sample rate (some sound cards only operate at fixed rates). Use the -o synth.sample-rate=RATE or -r=RATE command line options. Playing with the audio buffer size and count may also be required. If your sound card does not support 16 bit audio (for example it is fixed to 24 bit), then you will need to use the plughw layer as [FluidSynth] currently does not support 24 bit directly. 
+If FluidSynth fails to initialize your sound card, you may need to specify a different sample rate (some sound cards only operate at fixed rates). Use the -o synth.sample-rate=RATE or -r=RATE command line options. Playing with the audio buffer size and count may also be required. If your sound card does not support 16 bit audio (for example it is fixed to 24 bit), then you will need to use the plughw layer as FluidSynth currently does not support 24 bit directly. 
 
 To use the plug hardware layer, specify the ALSA audio device in the form \"plughw:N\" where N is the card number. For example: 
     
