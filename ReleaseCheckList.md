@@ -12,22 +12,7 @@
   * `find . -type f -exec sed -i 's/@NEXT_RELEASE@/REAL_VERSION/g' {} +` with REAL_VERSION=x.y.z
 ## Actual release
 
-  * Do a clean checkout from SVN and make a tag 
-    
-    svn co https://fluidsynth.svn.sourceforge.net/svnroot/fluidsynth fluidsynth 
-    svn copy https://fluidsynth.svn.sourceforge.net/svnroot/fluidsynth/trunk https://fluidsynth.svn.sourceforge.net/svnroot/fluidsynth/tags/Vx_y_z -m \"Tagging x.y.z release\"
-    
-
-  * Build the tarball: 
-    
-    cd fluidsynth/trunk/fluidsynth
-    ./autogen.sh
-    mkdir build
-    cd build
-    cmake ..
-    make tarball-autotools
-    
-
+  * Do a clean checkout from git and make a lightweight tag 
   * Upload tarball to SourceForge?
 
 ## Announce the release
@@ -35,5 +20,3 @@
   * fluidsynth.org 
   * fluid-dev 
   * LAA list - <http://lists.linuxaudio.org/pipermail/linux-audio-announce>
-  * freshmeat.net - <http://freshmeat.net/projects/fluid>
-  * Update <http://wiki.linuxaudio.org/apps/categories/fluidsynth>
