@@ -4,4 +4,6 @@ FluidSynth provides numerous options that allow tweaking various aspects of the 
 fluidsynth -o audio.driver=alsa -o audio.alsa.device=plughw:0
 ```
 
-For FluidSynth 1.1.x these settings were documented in the API reference at http://www.fluidsynth.org/api/ as well as in FluidSynths man page. Prospectively the FluidSettings are documented in an xml file ([developed here](https://github.com/FluidSynth/fluidsynth/blob/master/doc/fluidsettings.xml)) and can be found at http://www.fluidsynth.org/api-unstable/fluidsettings.xml 
+Starting with **FluidSynth 2.0**, the FluidSettings are documented in an xml file found at http://www.fluidsynth.org/api/fluidsettings.xml  ([and developed here](https://github.com/FluidSynth/fluidsynth/blob/master/doc/fluidsettings.xml)).
+
+For FluidSynth 1.1.x these settings were documented directly in the API reference at http://www.fluidsynth.org/api/ as well as in FluidSynths man page. 
