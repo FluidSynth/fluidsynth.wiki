@@ -204,7 +204,7 @@ For instance, this is the layout of the directory with the dependencies installe
     (...)
     
 
-CMake 3.9.6 is available from [CMake](http://www.cmake.org/cmake/resources/software.html) official site. Let the installer to add CMake to the system PATH environment variable, and create a desktop shortcut icon.
+When installing CMake, make sure to let the installer add CMake to the system PATH environment variable, and create a desktop shortcut icon.
 
 Obtain **dsound.h** and copy it to **C:\\freesw\\include**. Either install the Microsoft [DirectX SDK](http://msdn.microsoft.com/en-us/directx/default.aspx) or alternatively try [Google Code Search](http://www.google.com/codesearch?q=dsound.h&hl=en&btnG=Search+Code) to locate a copy of the header file. Some users have mentioned that the header contained in Wine might work.
 
@@ -240,6 +240,8 @@ Make sure libintl.dll is in a directory the linker is looking for (e.g.: `c:/min
 
 ## Building with Visual Studio on Windows
 
+This approach requires to use Visual Studio 2015 Update 3 or later versions. In case you are forced to use an older version of Visual Studio, follow the preparations of the [MinGW approach](#building-with-mingw-on-windows) and refer to our [CI build script for Windows](https://github.com/FluidSynth/fluidsynth/blob/eb132d8196f11f2a84a44ce6076ad8e8b8c75e32/.appveyor.yml#L72-L76) for correct CMake invocation.
+
 You can get Visual Studio Express Community 2017, from [Microsoft](https://www.visualstudio.com/de/vs/visual-studio-express/). _Note: the Community 2017 edition supports many languages, but only C/C++ is needed. You don't need special options, just the defaults._
 
 You can install glib using the [vcpkg](https://docs.microsoft.com/en-us/cpp/vcpkg) tool:
@@ -260,8 +262,6 @@ Note: As of fluidsynth 1.1.10 there also exists a vcpkg package:
 ```Batchfile
 vcpkg install fluidsynth
 ```
-
-In order to find fluidsynth in other cmake projects you can use [this cmake module](https://gist.github.com/stekyne/889738d2f75c56c3c16e5f18736bd648).
 
 ## Building on OS X
 
