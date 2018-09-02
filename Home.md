@@ -50,4 +50,4 @@ For all questions, support requests and development related discussions regardin
   * Element Green - element [at] elementsofsound [dot] org
   * Pedro Lopez-Cabanillas - plcl [at] users [dot] sf [dot] net
 
-See [AUTHORS](https://github.com/FluidSynth/fluidsynth/blob/master/fluidsynth/AUTHORS) file for a list of the many other individuals who have contributed to FluidSynth.
+See [AUTHORS](https://github.com/FluidSynth/fluidsynth/blob/master/AUTHORS) file for a list of the many other individuals who have contributed to FluidSynth.
