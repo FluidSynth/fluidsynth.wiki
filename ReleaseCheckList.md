@@ -2,8 +2,8 @@
 
   * Write up a changelog in the wiki
   * Check copyright year in fluidsynth.c
-  * Update the version in the configure.ac / CMakeLists.txt to reflect the new version
-  * Also update the library versions in configure.ac / CMakeLists.txt as per the embedded documentation (i.e., if there is any new C API and what not) (`LIB_VERSION_AGE` and `LIB_VERSION_REVISION`).
+  * Update the version in the CMakeLists.txt to reflect the new version
+  * Also update the library versions in CMakeLists.txt as per the embedded documentation (i.e., if there is any new C API and what not) (`LIB_VERSION_AGE` and `LIB_VERSION_REVISION`).
   * If there are any new API features or settings, they should be documented in the developers reference document.
   * Make sure changelog of [API doc](http://www.fluidsynth.org/api) is up-to-date
   * Make sure version of API doc is correct
