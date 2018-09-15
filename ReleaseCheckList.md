@@ -9,6 +9,7 @@
   * Make sure version of API doc is correct
   * Update man page with any new command line or settings options
   * Generate new Doxyfile
+  * `git merge recent-docs` (into master)
   * `find . -type f -exec sed -i 's/@NEXT_RELEASE@/REAL_VERSION/g' {} +` with REAL_VERSION=x.y.z
 ## Actual release
 
