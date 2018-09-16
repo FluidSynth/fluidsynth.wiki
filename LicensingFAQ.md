@@ -47,5 +47,6 @@ The following FluidSynth copyright holders have agreed not to actively raise com
   * Antoine Schmitt 
   * Jason Vasquez 
   * Tom Moebert
+  * Marcus Weseloh
 
 However, FluidSynth has a lot of copyright holders, so the above is NOT a guarantee that no complaints will be raised against Apple for distributing FluidSynth. 
