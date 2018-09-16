@@ -28,7 +28,7 @@
   * [ScummVM](http://www.scummvm.org/) - program which allows you to run certain classic graphical point-and-click adventure games. 
   * [SoundFont-Midi-Player](https://play.google.com/store/apps/details?id=org.greh.soundfontmidiplayer) - Android MIDI player app with fast switching of SoundFont files. 
   * [Swami](http://swami.sourceforge.net) - collection of software projects for editing and sharing instruments by Josh Green (also the current maintainer of FluidSynth). 
-  * [The Miditzer](http://www.VirtualOrgan.com) - computer program for PC's that lets you recreate a Wurlitzer Style 216 theater organ. 
+  * [The Miditzer](https://miditzer.org/) - computer program for PC's that lets you recreate a Wurlitzer Style 216 theater organ. 
   * [TuxGuitar](http://www.tuxguitar.com.ar/) - multi-track guitar tablature editor and player that supports many tablature file formats. 
   * [VLC](http://www.videolan.org/) - highly portable multimedia player for various audio and video formats. 
   * [VMPK &amp; FluidSynth](http://store.ovi.com/content/210572) - virtual MIDI Piano Keyboard with FluidSynth for MeeGo Harmattan devices (Nokia N9 and N950). 
