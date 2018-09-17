@@ -16,6 +16,7 @@
   * [KMid](http://kmid2.sourceforge.net/) - featured KDE4 MIDI/karaoke player. 
   * [LMMS](http://github.com/LMMS) - free and open-source cross-platform digital audio workstation.
   * [MidiEditor](http://midieditor.sourceforge.net/) - midi editor for Linux. 
+  * [MidiGurdy](http://github.com/midigurdy/) - Electronic musical instrument (hurdy-gurdy) using FluidSynth as internal synthesizer
   * [MonAMI](http://monami.sourceforge.net/) - universal sensor framework, with a FluidSynth reporting plugin. 
   * [MusE](http://lmuse.sourceforge.net) - Linux Music Editor by Werner Schweer, a multi-track sequencer and audio application. 
   * [MuseScore](http://musescore.org/) - free music composition &amp; notation software. 
