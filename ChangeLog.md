@@ -1,3 +1,4 @@
+* [2.0.1](#fluidsynth-201)
 * [2.0.0](#fluidsynth-200)
 * [1.1.11](#fluidsynth-1111)
 * [1.1.10](#fluidsynth-1110)
@@ -13,6 +14,16 @@
 * [1.1.0](#fluidsynth-110---a-more-solid-fluid)
 * [1.0.9](#fluidsynth-109---a-sound-future)
 * [1.0.8](#fluidsynth-108---its-about-funky-time)
+
+# FluidSynth 2.0.1
+
+* implement auto-conntect for CoreMidi  (#427, thanks to @ColinKinloch)
+* fix a build issue with cmake < 3.3
+* fix a crash when creating multiple jack drivers (#434, thanks to @rncbc)
+* various fixes to dsound driver (#435, thanks to @carlo-bramini)
+* fix multiple potential NULL dereferences (#437)
+* fix two memory leaks in the soundfont loader (#437)
+* correct upper threshold of `synth.chorus.depth`
 
 # FluidSynth 2.0.0
 
