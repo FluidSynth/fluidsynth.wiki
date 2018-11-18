@@ -1,3 +1,4 @@
+* [2.0.2](#fluidsynth-202)
 * [2.0.1](#fluidsynth-201)
 * [2.0.0](#fluidsynth-200)
 * [1.1.11](#fluidsynth-1111)
@@ -14,6 +15,18 @@
 * [1.1.0](#fluidsynth-110---a-more-solid-fluid)
 * [1.0.9](#fluidsynth-109---a-sound-future)
 * [1.0.8](#fluidsynth-108---its-about-funky-time)
+
+# FluidSynth 2.0.2
+
+* fix building fluidsynth without any audio drivers  (#447)
+* fix a possibly misaligned memory access in the soundfont loader (#457)
+* fix a memory leak in the pulse audio driver (#458)
+* fix a NULL deref in the coreaudio driver (#458)
+* use cmake to query for DSound and WinMidi support (#449, thanks to @carlo-bramini)
+* remove an unintended MFC dependency header (#449, thanks to @carlo-bramini)
+* include Windows DLL version info for MinGW builds (#449, thanks to @carlo-bramini)
+* implement `midi.autoconnect` for jack (#450, thanks to @ColinKinloch)
+* add a cmake option to disable multi-threading (#463, thanks to @carlo-bramini)
 
 # FluidSynth 2.0.1
 
