@@ -597,32 +597,31 @@ Configures the modulation wheel to act as sustain pedal (transforms CC 1 to CC 6
 
 ### LADSPA
 
-LADSPA must be enabled for these commands to work (-o synth.ladspa.active=1) 
+LADSPA must be enabled for these commands to work (-o synth.ladspa.active=1). Please also see the [LADSPA documentation](https://github.com/FluidSynth/fluidsynth/blob/master/doc/ladspa.md) for more details on how to use these commands.
 
-ladspa_clear
-    
+ladspa_effect
+> Create a new effect from a LADSPA plugin
 
-> Resets LADSPA effect unit to bypass state 
+ladspa_link
+> Connect an effect port to a host port or buffer
 
-ladspa_add lib plugin n1 &lt;\\- p1 n2 -&gt; p2 \u2026
-    
+ladspa_buffer
+> Create a LADSPA buffer
 
-> Loads and connects LADSPA plugin 
+ladspa_set
+> Set the value of an effect control port
+
+ladspa_check
+> Check LADSPA configuration
 
 ladspa_start
-    
+> Start LADSPA effects
 
-> Starts LADSPA effect unit 
+ladspa_stop
+> Stop LADSPA effect unit
 
-ladspa_declnode node value
-    
-
-> Declares control node `node' with value 'value' 
-
-ladspa_setnode node value
-    
-
-> Assigns 'value' to 'node' 
+ladspa_reset
+> Stop and reset LADSPA effects
 
 ## AUTHORS
 
