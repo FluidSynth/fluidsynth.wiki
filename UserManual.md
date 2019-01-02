@@ -77,7 +77,7 @@ fluidsynth accepts the following options:
 -i, --no-shell
     
 
-> Don\u2019t read commands from the shell [default = yes] 
+> Don't read commands from the shell [default = yes] 
 
 -j, --connect-jack-outputs
     
@@ -97,7 +97,7 @@ fluidsynth accepts the following options:
 -l, --disable-lash
     
 
-> Don\u2019t connect to LASH server 
+> Don't connect to LASH server 
 
 -m, --midi-driver=[label]
     
@@ -107,7 +107,7 @@ fluidsynth accepts the following options:
 -n, --no-midi-in
     
 
-> Don\u2019t create a midi driver to read MIDI input events [default = yes] 
+> Don't create a midi driver to read MIDI input events [default = yes] 
 
 -O, --audio-file-format
     
@@ -548,7 +548,7 @@ router_begin [note|cc|prog|pbend|cpress|kpress]
 router_chan min max mul add
     
 
-> Limits the rule for events on min &lt;= chan &lt;= max. If the channel falls into the window, it is multiplied by \u2019mul\u2019, then 'add' is added. 
+> Limits the rule for events on min &lt;= chan &lt;= max. If the channel falls into the window, it is multiplied by 'mul', then 'add' is added. 
 
 router_par1 min max mul add
     
