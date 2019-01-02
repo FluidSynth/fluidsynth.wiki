@@ -1,3 +1,4 @@
+* [2.0.3](#fluidsynth-203)
 * [2.0.2](#fluidsynth-202)
 * [2.0.1](#fluidsynth-201)
 * [2.0.0](#fluidsynth-200)
@@ -15,6 +16,15 @@
 * [1.1.0](#fluidsynth-110---a-more-solid-fluid)
 * [1.0.9](#fluidsynth-109---a-sound-future)
 * [1.0.8](#fluidsynth-108---its-about-funky-time)
+
+# FluidSynth 2.0.3
+
+* fix handle leak in winmidi driver (#469, thanks to @carlo-bramini)
+* fix build failures when cross compiling (#484)
+* fix a bug when calculating the lower boundary of attenuation (#487, thanks to @jjceresa)
+* fix a double free in `fluid_sample_set_sound_data()`
+* silence a warning when loading soundfonts from memory (#485, thanks to @mawe42)
+* minor performance improvements (#461, #471, #482, #486, thanks to @carlo-bramini and @jjceresa)
 
 # FluidSynth 2.0.2
 
