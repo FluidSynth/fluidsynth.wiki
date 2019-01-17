@@ -1,5 +1,9 @@
 # Supported Platforms
 
+<a href="https://repology.org/metapackage/fluidsynth/versions">
+    <img src="https://repology.org/badge/vertical-allrepos/fluidsynth.svg" alt="Packaging status" align="right">
+</a>
+
   * FluidSynth is developed on **Linux** and thus Linux usually has the most up to date support. 
   * It is also regularly tested on **Mac OSX** and there is a [README-OSX](https://github.com/FluidSynth/fluidsynth/blob/master/README-OSX) accompanying the source code which describes installing on this platform. 
   * FluidSynth can also run on **Windows**, and building is supported with either MinGW or MSVC. 
@@ -28,7 +32,7 @@ Building FluidSynth requires your normal list of applications one would find on 
 
 # Distributions
 
-Many distributions already have a package for FluidSynth.
+Many operating systems already provide a package for FluidSynth. See the graphic to right for the currently available packages for various Linux distributions, MacOS Ports and BSD derivatives.
 
   * Gentoo
     ```bash
