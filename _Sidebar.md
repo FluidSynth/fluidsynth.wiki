@@ -1,15 +1,15 @@
-* ### [FluidSynth](Home)
+### [FluidSynth](Home)
   * [About SoundFont](SoundFont)
   * [Applications using FluidSynth](Applications)
   * [Music made with FluidSynth](MadeWithFluidSynth)
   * [[LicensingFAQ]]
 
-* ### Get FluidSynth
+### Get FluidSynth
   * [[Download]]
   * [Build from source](BuildingWithCMake)
   * [Build for Android](BuildingForAndroid)
 
-* ### Documentation
+### Documentation
   * #### For users
     * [[GettingStarted]]
     * [[ExampleCommandLines]]
