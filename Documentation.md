@@ -1,4 +1,4 @@
-Documentation in progress, feel free to contribute. 
+Feel free to contribute or let us know if something is missing or unclear.
 
 ## Users
 
