@@ -1,0 +1,28 @@
+* ### [FluidSynth](Home)
+  * [About SoundFont](SoundFont)
+  * [Applications using FluidSynth](Applications)
+  * [Music made with FluidSynth](MadeWithFluidSynth)
+  * [[LicensingFAQ]]
+
+* ### Get FluidSynth
+  * [[Download]]
+  * [Build from source](BuildingWithCMake)
+  * [Build for Android](BuildingForAndroid)
+
+* ### Documentation
+  * #### For users
+    * [[GettingStarted]]
+    * [[ExampleCommandLines]]
+    * [[UserManual]]
+    * [[FluidSettings]]
+    * [[FluidFeatures]]
+    * [[LowLatency]]
+
+  * #### For Developers
+    * [[ChangeLog]]
+    * [FluidSynth 2.0 API](http://www.fluidsynth.org/api/)
+    * [FluidSynth legacy 1.x API](http://www.fluidsynth.org/api-1.x/)
+    * [[NotesForPackagers]]
+    * [LADSPA Interface Documentation](https://github.com/FluidSynth/fluidsynth/blob/master/doc/ladspa.md)
+    * [[Future]]
+    * [[ReleaseCheckList]]
