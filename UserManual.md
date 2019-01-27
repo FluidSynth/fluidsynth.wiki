@@ -1,6 +1,6 @@
 # User Manual
 
-This document has the same layout as the manpage, but it contains links to other pages for more information: [[FluidFeatures]] and [[FluidSettings]]. It may however be not as up to date as the manpage shipped with fluidsynth.
+This document has the same layout as the manpage, but it contains links to other pages for more information: [[FluidFeatures]] and [[FluidSettings]]. It may however be not as up to date as the manpage shipped with FluidSynth.
 
 ## NAME
 
@@ -14,20 +14,24 @@ fluidsynth [options] [ [[SoundFonts|SoundFont]] ] [ midifiles ]
 
 FluidSynth is a real-time MIDI synthesizer based on the [[SoundFont]]&reg; 2 specifications. It can be used to render MIDI input or MIDI files to audio. The MIDI events are read from a MIDI device. The sound is rendered in real-time to the sound output device. See [[FluidFeatures]] for a comprehensive list of features implemented and working. 
 
-The easiest way to start the synthesizer is to give it a [[SoundFont]] on the command line: `fluidsynth output.sf2`. fluidsynth will load the [[SoundFont]] and read MIDI events from the default MIDI device using the default MIDI driver. Once FluidSynth is running, it reads commands from stdin. There are commands to send MIDI events manually, to load or unload [[SoundFonts|SoundFont]], and so forth. All the available commands are discussed below. 
+The easiest way to start the synthesizer is to give it a [[SoundFont]] on the command line: `fluidsynth output.sf2`. FluidSynth will load the [[SoundFont]] and read MIDI events from the default MIDI device using the default MIDI driver. Once FluidSynth is running, it reads commands from stdin. There are commands to send MIDI events manually, to load or unload [[SoundFonts|SoundFont]], and so forth. Available commands are [discussed below](#shell-commands). 
 
-FluidSynth can also be used to play a list of MIDI files. Simply run FluidSynth with the [[SoundFont]] and the list of MIDI files to play. In this case you might not want to open the MIDI device to read external events. Use the -n option to deactivate MIDI input. If you also want to deactivate the use of the shell, start FluidSynth with the -i option: `fluidsynth -ni soundfont.sf2 midifile1.mid midifile2.mid`. 
+FluidSynth can also be used to play a list of MIDI files. Simply run FluidSynth with the [[SoundFont]] and the list of MIDI files to play. In this case you might not want to open the MIDI device to read external events. Use the `-n` option to deactivate MIDI input. You may also want to deactivate the shell causing FluidSynth to quit as soon as all MIDI files have been played. Start FluidSynth with the `-i` option to do so:
 
-Run fluidsynth with the --help option to check for changes in the list of options. 
+```shell
+fluidsynth -ni soundfont.sf2 midifile1.mid midifile2.mid
+``` 
+
+Run FluidSynth with the --help option to check for changes in the list of options. 
 
 ## OPTIONS
 
-fluidsynth accepts the following options: 
+FluidSynth accepts the following options (call FluidSynth with the --help option to get most up-to-date information): 
 
 -a, --audio-driver=[label]
     
 
-> The audio driver to use. \"\\\\-a help\" to list valid options 
+> The audio driver to use. \"-a help\" to list valid options 
 
 -C, --chorus
     
@@ -117,7 +121,7 @@ fluidsynth accepts the following options:
 -o
     
 
-> Define a setting, -o name=value (\"-o help\" to dump current values). See [FluidSettings] for details 
+> Define a setting, -o name=value (\"-o help\" to dump current values). See [[FluidSettings]] for details 
 
 -p, --portname=[label]
     
@@ -137,7 +141,7 @@ fluidsynth accepts the following options:
 -s, --server
     
 
-> Start [FluidSynth] as a server process 
+> Start FluidSynth as a server process 
 
 -V, --version
     
@@ -166,210 +170,11 @@ fluidsynth accepts the following options:
 
 ## SETTINGS
 
-All settings are non-realtime (have no effect if set after startup), except for those indicated as realtime. 
-
-### SYNTHESIZER
-
-synth.audio-channels INT [min=1, max=128, def=1]
-     Number of audio channels (DOCME!). 
-
-synth.audio-groups INT [min=1, max=128, def=1]
-     Number of audio groups (DOCME!). 
-
-synth.chorus.active BOOL [def=True]
-     Chorus effect enable toggle. 
-
-synth.cpu-cores INT [min=1, max=256, def=1]
-     Number of CPU cores to use for multi-core support. 
-
-synth.device-id INT [min=0, max=126, def=0] REALTIME
-     Device ID to use for accepting incoming SYSEX messages. 
-
-synth.dump BOOL [def=False]
-     No effect currently. 
-
-synth.effects-channels INT [min=2, max=2, def=2]
-     No effect currently. 
-
-synth.gain FLOAT [min=0.000, max=10.000, def=0.200] REALTIME
-     Master synthesizer gain. 
-
-synth.ladspa.active BOOL [def=False]
-     LADSPA subsystem enable toggle. 
-
-synth.midi-channels INT [min=16, max=256, def=16]
-     Total MIDI channel count (must be multiple of 16). 
-
-synth.midi-bank-select STR [def='gs' vals:'gm', 'gs', 'xg', 'mma']
-     MIDI Bank Select message style. 
-
-synth.min-note-length INT [min=0, max=65535, def=10]
-     Minimum duration for note events (work around for very short percussion notes). 
-
-synth.overflow.age FLOAT [min=-10000, max=10000, def=1000]
-     Weighting (on overflow) for a voice's duration. 
-
-synth.overflow.percussion FLOAT [min=-10000, max=10000, def=4000]
-     Weighting (on overflow) for a voice being on the drum channel. 
-
-synth.overflow.released FLOAT [min=-10000, max=10000, def=-2000]
-     Weighting (on overflow) for a voice that has been released, i.e., note off and no sustain pedal. 
-
-synth.overflow.sustained FLOAT [min=-10000, max=10000, def=-1000]
-     Weighting (on overflow) for a voice that has been sustained, i.e., note off, but sustain pedal held down. 
-
-synth.overflow.volume FLOAT [min=-10000, max=10000, def=500]
-     Weighting (on overflow) for a voice's volume. 
-
-synth.parallel-render BOOL [def=True]
-     Enables low-latency audio rendering response, even if synth is otherwise busy. Should always to be true for usage by fluidsynth executable. 
-
-synth.polyphony INT [min=1, max=65535, def=256] REALTIME
-     Voice polyphony count (number of simultaneous voices allowed). 
-
-synth.reverb.active BOOL [def=True]
-     Reverb effect enable toggle. 
-
-synth.sample-rate FLOAT [min=22050.000, max=96000.000, def=44100.000]
-     Synthesizer sample rate. 
-
-synth.threadsafe-api BOOL [def=True]
-     Serializes access to the synth API. Must always to be true for usage by fluidsynth executable. 
-
-synth.verbose BOOL [def=False]
-     Print received MIDI events to stdout. 
-
-### GENERAL AUDIO
-
-audio.driver STR
-     Audio driver to use. Default and valid options depend on available drivers. 
-
-audio.input-channels INT [min=0, max=2, def=0]
-     Not used currently? (DOCME). 
-
-audio.output-channels INT [min=2, max=32, def=2]
-     DOCME 
-
-audio.period-size INT [min=64, max=8192, def=64]
-     Period size for audio buffers. Used by many audio drivers. 
-
-audio.periods INT [min=2, max=64, def=16]
-     Count of audio buffers. Used by many audio drivers. 
-
-audio.realtime-prio INT [min=0, max=99, def=60]
-     Realtime priority to assign to audio thread or 0 to disable high priority scheduling. Only used by some audio drivers (currently 'alsa' and 'oss'). 
-
-audio.sample-format STR [def='16bits' vals:'16bits','float']
-     Audio output format, to select format for those drivers which support 16 bit or floating point. 
-
-### AUDIO DRIVER SPECIFIC
-
-audio.alsa.device STR [def='default']
-     ALSA audio driver output device. 
-
-audio.coreaudio.device STR [def='default']
-     CoreAudio? driver output device. Valid options depend on system. 
-
-audio.dart.device STR [def='default']
-     OS/2 Dart audio driver device. 
-
-audio.dsound.device STR [def='default']
-     Device to use for DirectSound? driver. Valid options depend on system. 
-
-audio.file.endian STR [def='auto' vals:'auto','big','cpu','little']
-     File renderer or file driver byte order selection. 'auto' selects the default for the selected file type. 'cpu' uses the CPU byte order. Limited to 'cpu' if no libsndfile support. 
-
-audio.file.format STR [def='s16' vals:'double','float','s16','s24','s32','s8','u8']
-     File renderer or file driver audio format. Limited to 's16' if no libsndfile support. 
-
-audio.file.name STR [def='fluidsynth.wav']
-     Output file name for file renderer or file driver. 
-
-audio.file.type STR [def='auto' vals:'aiff','au','auto','flac','oga','raw','wav']
-     Output file type for file renderer or file driver. 'auto' attempts to determine type from file extension in audio.file.name. Limited to 'raw' if no libsndfile support. Actual options will vary depending on libsndfile library. 
-
-audio.jack.autoconnect BOOL [def=False]
-     If enabled, then [FluidSynth] is automatically connected to Jack system audio output ports. 
-
-audio.jack.id STR [def='fluidsynth']
-     Client ID to use when connecting to Jack. 
-
-audio.jack.multi BOOL [def=False]
-     TRUE to enable multi-channel output. 
-
-audio.jack.server STR [def=_]_
-     Jack server name. Blank for default. 
-
-audio.oss.device STR [def='/dev/dsp']
-     OSS driver output device. 
-
-audio.portaudio.device STR [def='[PortAudio](PortAudio) Default']
-     [PortAudio] driver output device. Available options depends on system. 
-
-audio.pulseaudio.adjust-latency BOOL [def=True]
-     Increases the latency dynamically if PulseAudio? suggests so. 
-
-audio.pulseaudio.device STR [def='default']
-     PulseAudio? driver output device. 
-
-audio.pulseaudio.media-role STR [def='music']
-     PulseAudio? media role information. 
-
-audio.pulseaudio.server STR [def='default']
-     PulseAudio? driver server. 
-
-### GENERAL MIDI
-
-midi.driver STR
-     MIDI driver to use. Default and valid options depend on available drivers. 
-
-midi.realtime-prio INT [min=0, max=99, def=50]
-     Realtime priority to assign to MIDI thread or 0 to disable high priority scheduling. Only used by some MIDI drivers (currently 'alsa_seq', 'alsa_raw' and 'oss'). 
-
-### MIDI DRIVER SPECIFIC
-
-midi.alsa.device STR [def='default']
-     ALSA raw MIDI driver device. 
-
-midi.alsa_seq.device STR [def='default']
-     ALSA sequencer MIDI driver device. 
-
-midi.alsa_seq.id STR [def='pid']
-     ALSA sequencer client ID. 'pid' will use process ID as part of the client name. 
-
-midi.coremidi.id STR [def='pid']
-     Client ID to use for CoreMIDI driver. 'pid' will use process ID as port of the client name. 
-
-midi.jack.id STR [def='fluidsynth-midi']
-     Jack MIDI driver client ID. 
-
-midi.jack.server STR [def=_]_
-     Jack MIDI driver server. Blank to use default. 
-
-midi.oss.device STR [def='/dev/midi']
-     OSS MIDI driver device. 
-
-midi.portname STR [def=_]_
-     Port name used for CoreAudio? and ALSA sequencer drivers. 
-
-midi.winmidi.device STR [def='default']
-     Device for Windows MIDI driver. 
-
-### MISCELLANEOUS
-
-player.reset-synth BOOL [def=True]
-     TRUE to reset synthesizer MIDI state between MIDI songs. 
-
-player.timing-source STR [def='sample' vals:'sample','system']
-     Selects timing source for MIDI sequencer. 'system' uses the system timer. 'sample' uses the sample clock (amount of audio output, events synchronized with audio). 
-
-shell.port INT [min=1, max=65535, def=9800]
-     Shell command server TCP/IP port number to use. 
-
-shell.prompt STR [def=_]_
-     Shell prompt string. 
+All the settings that can be passed with the `-o` flag to FluidSynth are known as [[FluidSettings]]. Refer to the wiki page for more details.
 
 ## SHELL COMMANDS
+
+When starting FluidSynth an interactive shell opens. This section describes most common commands.
 
 ### GENERAL
 
@@ -393,22 +198,22 @@ quit
 load filename
     
 
-> Load a [SoundFont]
+> Load a [[SoundFont]]
 
 unload number
     
 
-> Unload a [SoundFont]. The number is the index of the [SoundFont] on the stack. 
+> Unload a [[SoundFont]]. The number is the index of the [[SoundFont]] on the stack. 
 
 fonts
     
 
-> Lists the current [SoundFonts](SoundFont) on the stack 
+> Lists the current [[SoundFonts]] on the stack 
 
 inst number
     
 
-> Print out the available instruments for the [SoundFont]. 
+> Print out the available instruments for the [[SoundFont]]. 
 
 ### MIDI MESSAGES
 
@@ -640,7 +445,7 @@ Joshua \"Element\" Green
 Stephane Letz  
 
 
-Please check the AUTHORS and THANKS files for all credits 
+Please check the [AUTHORS](https://github.com/FluidSynth/fluidsynth/blob/master/AUTHORS) and [THANKS](https://github.com/FluidSynth/fluidsynth/blob/master/THANKS) files for all credits 
 
 ## DISCLAIMER
 
