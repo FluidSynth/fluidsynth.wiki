@@ -157,7 +157,7 @@ Install [Cygwin](https://www.cygwin.com/) following the setup, and selecting _at
 4. You're set. Run `make` to build.
 
 ## Building with MinGW on Windows
-If you want to use MinGW and set environment variables manually, please download glib and dependencies from [gtk.org](http://ftp.gnome.org/pub/gnome/binaries/): 
+If you want to use MinGW you need to setup a build environment containing the glib binaries and its dependencies. For simplicity, you can download prebuilt binaries from [gtk.org](http://ftp.gnome.org/pub/gnome/binaries/):
 
 64-bit Windows:
   * [glib-2.26](http://ftp.gnome.org/pub/gnome/binaries/win64/glib/2.26/glib_2.26.1-1_win64.zip)
@@ -204,7 +204,7 @@ For instance, this is the layout of the directory with the dependencies installe
     (...)
     
 
-When installing CMake, make sure to let the installer add CMake to the system PATH environment variable, and create a desktop shortcut icon.
+When installing CMake, make sure to let the installer add CMake to the system `PATH` environment variable, and create a desktop shortcut icon.
 
 Obtain **dsound.h** and copy it to **C:\\freesw\\include**. Either install the Microsoft [DirectX SDK](http://msdn.microsoft.com/en-us/directx/default.aspx) or alternatively try [Google Code Search](http://www.google.com/codesearch?q=dsound.h&hl=en&btnG=Search+Code) to locate a copy of the header file. Some users have mentioned that the header contained in Wine might work.
 
@@ -244,14 +244,14 @@ This approach requires to use Visual Studio 2015 Update 3 or later versions. In 
 
 You can get Visual Studio Express Community 2017, from [Microsoft](https://www.visualstudio.com/de/vs/visual-studio-express/). _Note: the Community 2017 edition supports many languages, but only C/C++ is needed. You don't need special options, just the defaults._
 
-You can install glib using the [vcpkg](https://docs.microsoft.com/en-us/cpp/vcpkg) tool:
+Prepare your build environment with all prerequisites as described in [Building with MinGW](#building-with-mingw-on-windows). Alternatively you can install glib using the [vcpkg](https://docs.microsoft.com/en-us/cpp/vcpkg) tool:
 ```Batchfile
 vcpkg install glib
 ```
 
 Run CMake, opening the desktop icon shortcut. 
 
-  * Select \"Visual Studio 2017\". 
+  * Select the appropriate version of Visual Studio you are going to use.
   * Select the directory containing FluidSynth sources, and another directory for building.
   * Click \"Configure\"
   * Press \"Generate\"
