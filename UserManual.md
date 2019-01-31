@@ -143,11 +143,6 @@ FluidSynth accepts the following options (call FluidSynth with the --help option
 
 > Start FluidSynth as a server process 
 
--V, --version
-    
-
-> Show version of program 
-
 -T, --audio-file-type
     
 
