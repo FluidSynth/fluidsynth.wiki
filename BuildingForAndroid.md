@@ -40,7 +40,7 @@ https://lists.nongnu.org/mailman/listinfo/fluid-dev
 * Open `fluid-android-prepare.sh` and study it
 * Adjust the `$DEV` and `$NDK` variables to your needs
 * Adjust the target architecture and `$ANDROID_API` to your needs
-* Open a shell, source the `fluid-android-prepare.sh`, make a folder
+* Open the `bash` shell, source the `fluid-android-prepare.sh`, make a folder
 ```
 source fluid-android-prepare.sh
 mkdir $DEV
