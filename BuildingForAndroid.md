@@ -31,6 +31,17 @@ https://lists.nongnu.org/mailman/listinfo/fluid-dev
 * has been successfully tested for Android NDK r17b and r17c.
 * exemplary compiles for `arm-eabi`.
 
+#### Android NDK
+
+The NDK has a few prerequisites itself. Unfortunately, they don't seem to be documented. E.g. the `clang60` compiler shipped with the NDK may require `libtinfo.so.5` to be installed on your host system. So, make sure `libncurses5` is installed.
+Keep an eye open for errors like
+
+```
+android-ndk-toolchain/bin/clang60: error while loading shared libraries: libtinfo.so.5: cannot open shared object file: No such file or directory
+```
+
+to capture even more missing dependencies that the NDK requires and make sure they are installed on your host system.
+
 ## Getting started
 
 * Read the preface above!
@@ -61,4 +72,4 @@ Study the output of autotools. Keep an eye open for any warnings that might come
 
 ## If compilation of fluidsynth fails
 
-Ask for help at our mailing list. Provide as much information as possible! (Commands, logs, etc.) If you have already identified a bug in fluidsynth's build system or elsewhere, feel free to open a ticket directly here at GitHub.
+Ask for help at our mailing list. Provide as much information as possible! (Commands, log files, etc.) If you have already identified a bug in fluidsynth's build system or elsewhere, feel free to open a ticket directly here at GitHub.
