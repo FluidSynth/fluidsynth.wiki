@@ -28,7 +28,7 @@ https://lists.nongnu.org/mailman/listinfo/fluid-dev
 * recommends that you are a C/C++ programmer (so that you are able to understand and fix compilation errors).
 * uses the [Standalone Toolchain approach of the Android NDK](https://developer.android.com/ndk/guides/standalone_toolchain).
 * uses clang for compilation as shipped by the Android NDK.
-* was designed for Android NDK r17b.
+* has been successfully tested for Android NDK r17b and r17c.
 * exemplary compiles for `arm-eabi`.
 
 ## Getting started
