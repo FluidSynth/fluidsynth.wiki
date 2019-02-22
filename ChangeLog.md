@@ -1,3 +1,4 @@
+* [2.0.4](#fluidsynth-204)
 * [2.0.3](#fluidsynth-203)
 * [2.0.2](#fluidsynth-202)
 * [2.0.1](#fluidsynth-201)
@@ -16,6 +17,16 @@
 * [1.1.0](#fluidsynth-110---a-more-solid-fluid)
 * [1.0.9](#fluidsynth-109---a-sound-future)
 * [1.0.8](#fluidsynth-108---its-about-funky-time)
+
+# FluidSynth 2.0.4
+
+* introduce verbose error reporting for `fluid_settings_*` functions 
+* avoid undefined behavior when `fopen()` directories
+* improve compatibility with FreeBSD and DragonFlyBSD (#508, thanks to @t6)
+* fix build when cross compiling (#501)
+* fix build on MacOSX 10.4 (#513)
+* fix build when compiling with MinGW
+* enable network support on Mac by default (#513)
 
 # FluidSynth 2.0.3
 
