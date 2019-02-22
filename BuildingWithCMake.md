@@ -30,7 +30,24 @@ You need CMake 3.1.0 or later to build FluidSynth. However we recommend to use C
   * [pkg-config](http://pkg-config.freedesktop.org/wiki/) tool. 
   * [glib and gthread](http://www.gtk.org) libraries. 
 
-Some other libraries can be [optionally included](https://github.com/FluidSynth/fluidsynth/wiki/Download#optional) at build time, providing additional functionality. 
+
+<details><summary>Some other libraries can be <strong>optionally</strong> included at build time, providing additional functionality. Click here to view them.</summary><br />
+
+  * [libsndfile](http://www.mega-nerd.com/libsndfile/) - For rendering MIDI to audio files of different formats. 
+  * [JACK](http://jackaudio.org) - Jack Audio Connection Kit, inter-application audio routing found on Linux and Mac OS X
+  * [ALSA](http://www.alsa-project.org) - Modern audio system found on Linux. FluidSynth supports audio output and the ALSA MIDI sequencer
+  * [OSS](http://www.opensound.com) - Open Sound System (the older Unix sound system) 
+  * [PortAudio](http://www.portaudio.com) - Free, cross-platform, audio I/O library
+  * [PulseAudio](http://www.pulseaudio.org) - Linux sound server
+  * CoreAudio - Audio system found on Mac OS X
+  * DirectSound - Sound drivers found on Windows sytems
+  * [MidiShare](http://midishare.sourceforge.net) - Cross platform MIDI environment
+  * [LASH](http://www.nongnu.org/lash) - LASH Audio Session Handler, session management support for ALSA and Jack applications
+  * [LADSPA](http://www.ladspa.org) - Audio plugin architecture (FluidSynth can use LADSPA plugins)
+  * Readline - For improved command line editing features in the built in shell
+
+</details>
+
 
 ## Common Tips for compiling from source
 
