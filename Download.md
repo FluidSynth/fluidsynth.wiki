@@ -10,27 +10,6 @@
   * FluidSynth may be run on **FreeBSD** and its derivatives.
   * We have had successful reports on FluidSynth running on **Solaris** and **OS/2**, but this is not officially supported. It's likely that it will also work on other platforms (most noteably Unix like operating systems). 
 
-# Requirements
-
-Starting with FluidSynth 1.1.0 the [glib](https://developer.gnome.org/glib/stable/) library is required. 
-
-Building FluidSynth requires your normal list of applications one would find on a system for building software (on Unix this includes gcc, autoconf, automake, etc). Most other externally used software is optional. 
-
-### Optional
-
-  * [libsndfile](http://www.mega-nerd.com/libsndfile/) - For rendering MIDI to audio files of different formats. 
-  * [JACK](http://jackaudio.org) - Jack Audio Connection Kit, inter-application audio routing found on Linux and Mac OS X
-  * [ALSA](http://www.alsa-project.org) - Modern audio system found on Linux. FluidSynth supports audio output and the ALSA MIDI sequencer
-  * [OSS](http://www.opensound.com) - Open Sound System (the older Unix sound system) 
-  * [PortAudio](http://www.portaudio.com) - Free, cross-platform, audio I/O library
-  * [PulseAudio](http://www.pulseaudio.org) - Linux sound server
-  * CoreAudio - Audio system found on Mac OS X
-  * DirectSound - Sound drivers found on Windows sytems
-  * [MidiShare](http://midishare.sourceforge.net) - Cross platform MIDI environment
-  * [LASH](http://www.nongnu.org/lash) - LASH Audio Session Handler, session management support for ALSA and Jack applications
-  * [LADSPA](http://www.ladspa.org) - Audio plugin architecture (FluidSynth can use LADSPA plugins)
-  * Readline - For improved command line editing features in the built in shell
-
 # Distributions
 
 Many operating systems already provide a package for FluidSynth. See the graphic to right for the currently available packages for various Linux distributions, MacOS Ports and BSD derivatives.
