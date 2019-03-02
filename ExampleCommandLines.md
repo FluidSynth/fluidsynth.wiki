@@ -4,6 +4,14 @@
 
 This page gives examples of how to start fluidsynth from the command line with different configurations. Please feel free to add the configuration that works best for you. 
 
+## fluidsynth with PulseAudio
+
+```shell
+fluidsynth -a pulseaudio -m alsa_seq -o midi.autoconnect=1 -g 1 /path/to/some/soundfont.sf2
+```
+
+Starts a new fluidsynth instance using ALSA MIDI interface and PulseAudio as output automatically connecting to any MIDI devices that are plugged in. This should work on all modern Linux desktops without any further configuration or prior setup needed. For a quick start use a sound font from [here](https://www.flstudiomusic.com/2010/02/25-piano-soundfonts.html) . Adjust the -g parameter (gain) to control default volume.
+
 ## fluidsynth with JACK
 
 ```shell
