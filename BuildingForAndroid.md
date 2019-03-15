@@ -64,7 +64,7 @@ mkdir $DEV
 bash fluid-android-compile.sh
 ```
 
-That's it. All dependencies are downloaded and compiled one after another. No errors should occur. Once done you should end up with a directory `$PREFIX` containing all binaries needed to run fluidsynth on Android (about 100 MiB on arm-eabi).
+That's it. All dependencies are downloaded and compiled one after another. No errors should occur. Once done you should end up with a directory `$PREFIX` containing all binaries needed to run fluidsynth on Android (about 100 MiB on arm-eabi) that you can integrate into your favorite environment or IDE (cf. "using prebuilt on Android").
 
 ## If compilation of dependencies fails
 
