@@ -1,3 +1,4 @@
+* [2.0.5](#fluidsynth-205)
 * [2.0.4](#fluidsynth-204)
 * [2.0.3](#fluidsynth-203)
 * [2.0.2](#fluidsynth-202)
@@ -17,6 +18,15 @@
 * [1.1.0](#fluidsynth-110---a-more-solid-fluid)
 * [1.0.9](#fluidsynth-109---a-sound-future)
 * [1.0.8](#fluidsynth-108---its-about-funky-time)
+
+# FluidSynth 2.0.5
+
+* the MIDI player erroneously assumed a default tempo of 125 BPM rather than 120 BPM (#519)
+* improve integration of systemd (#516, thanks to @fleger)
+* fix a buffering bug in `fluid_synth_process()` (#527, thanks to @swesterfeld)
+* fix a major memory leak when unloading SF3 files (#528, thanks to @mawe42)
+* fix multiple NULL dereferences and memory leaks in jack driver
+* fix a memory leak when creating threads
 
 # FluidSynth 2.0.4
 
