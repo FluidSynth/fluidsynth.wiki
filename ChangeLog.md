@@ -25,7 +25,7 @@
 * improve integration of systemd (#516, thanks to @fleger)
 * fix a buffering bug in `fluid_synth_process()` (#527, thanks to @swesterfeld)
 * fix a major memory leak when unloading SF3 files (#528, thanks to @mawe42)
-* fix multiple NULL dereferences and memory leaks in jack driver
+* fix several NULL dereferences and memory leaks in jack driver
 * fix a memory leak when creating threads
 
 # FluidSynth 2.0.4
