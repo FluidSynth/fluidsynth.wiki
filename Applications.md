@@ -1,5 +1,6 @@
 ### List of applications using FluidSynth
 
+  * [Audacious](https://audacious-media-player.org/) -Audacious is an open source audio player for Linux, BSD derivatives and Microsoft Windows. 
   * [aisings.com](http://aisings.com) - automatic AI based music generation site that pulls influence from example music.
   * [ANMP](https://www.github.com/derselbst/ANMP) - multi-channel, loop-able video game music player for audiophiles and nerds
   * [Denemo](http://www.denemo.org) - front end for [LilyPond](http:///www.lilypond.org) music typesetter. 
