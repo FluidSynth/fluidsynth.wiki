@@ -25,18 +25,20 @@ You need CMake 3.1.0 or later to build FluidSynth. However we recommend to use C
 
 ## Requirements
 
-  * A C compiler. [GCC](http://gcc.gnu.org/) is the primary compiler, including the [MinGW](http://mingw.org) port for Windows, and the [Apple port](http://developer.apple.com/tools/gcc_overview.html) for Mac OSX. MS Visual C is also supported. 
-  * make, gmake, nmake, or an IDE as [MS VisualStudio Express](http://www.microsoft.com/express/), [Eclipse CDT](http://www.eclipse.org/cdt/), [Xcode](http://developer.apple.com/tools/xcode/) and others. 
-  * [pkg-config](http://pkg-config.freedesktop.org/wiki/) tool. 
-  * [glib and gthread](http://www.gtk.org) libraries. 
+A minimal build of fluidsynth has the following requirements:
+
+  * A C compiler. [GCC](http://gcc.gnu.org/) is the primary compiler, including the [MinGW](http://mingw.org) port for Windows, and the [Apple port](http://developer.apple.com/tools/gcc_overview.html) for Mac OSX. MS Visual C is also supported. Technically, _any_ C90 compliant compiler should work.
+  * make, gmake, nmake, or an IDE as [MS VisualStudio Express](http://www.microsoft.com/express/), [Eclipse CDT](http://www.eclipse.org/cdt/), [Xcode](http://developer.apple.com/tools/xcode/) and others.
+  * [pkg-config](http://pkg-config.freedesktop.org/wiki/) tool.
+  * [glib and gthread](http://www.gtk.org) libraries.
 
 
 <details><summary>Some other libraries can be <strong>optionally</strong> included at build time, providing additional functionality. Click here to view them.</summary><br />
 
-  * [libsndfile](http://www.mega-nerd.com/libsndfile/) - For rendering MIDI to audio files of different formats. 
+  * [libsndfile](http://www.mega-nerd.com/libsndfile/) - For rendering MIDI to audio files of different formats. Otherwise only rendering to RAW PCM files is supported.
   * [JACK](http://jackaudio.org) - Jack Audio Connection Kit, inter-application audio routing found on Linux and Mac OS X
   * [ALSA](http://www.alsa-project.org) - Modern audio system found on Linux. FluidSynth supports audio output and the ALSA MIDI sequencer
-  * [OSS](http://www.opensound.com) - Open Sound System (the older Unix sound system) 
+  * [OSS](http://www.opensound.com) - Open Sound System (the older Unix sound system)
   * [PortAudio](http://www.portaudio.com) - Free, cross-platform, audio I/O library
   * [PulseAudio](http://www.pulseaudio.org) - Linux sound server
   * CoreAudio - Audio system found on Mac OS X
