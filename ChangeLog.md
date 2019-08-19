@@ -220,7 +220,7 @@ This is mainly considered to be a maintenance release, although it brings a few 
 * tempo, bpm, total length and currentBeat getter for `fluid_player` (#190, thanks to @quiasmo)
 
 # FluidSynth 1.1.6
-## Fixes and changes
+### Fixes and changes
 
 * Handle MIDI End of track events, ticket #100 (Matt Giuca)
 * Prevent broken rendering after an voice overflow, ticket #99  (diwic)
@@ -229,7 +229,7 @@ This is mainly considered to be a maintenance release, although it brings a few 
 * Mac OS X Lion: Fix build failure, ticket #104  (twobits)
 * Linux: Prevent libdbus crash (diwic)
 
-## Test results from the FluidSynth tester program
+### Test results from the FluidSynth tester program
 
 **Tester**
 **Test Case**
@@ -291,7 +291,7 @@ The following bugs are fixed:
   * Update Free Software Foundation address (reported by ogetbilo) 
 
 # FluidSynth 1.1.4
-## In short
+### In short
 
 Version 1.1.4 brings: 
 
@@ -304,11 +304,11 @@ Version 1.1.4 brings:
     * and to silence all notes in one command. 
   * Improvements to the CoreAudio driver 
 
-## In detail
+### In detail
 
 (This is a summary of the commit log) 
 
-### Enhancements and API additions
+#### Enhancements and API additions
 
   * Add playback callback from the MIDI file player for intercepting MIDI data on playback. [Jason Vasquez, plcl, diwic, etc] 
   * Use glib utility function for shell parsing (ticket [#44](https://github.com/FluidSynth/fluidsynth/issues/44)) [diwic] 
@@ -318,7 +318,7 @@ Version 1.1.4 brings:
   * support for \"audio.coreaudio.device\" option in Mac OSX CoreAudio driver [plcl] 
   * Mac CoreAudio driver adapted to AuHAL [plcl] 
 
-### Build system enhancements and fixes
+#### Build system enhancements and fixes
 
   * Preliminary support for creating in MacOSX a \"[FluidSynth].framework\" [plcl] 
   * Platform dependent options scoped to only the relevant platform [plcl] 
@@ -339,7 +339,7 @@ Version 1.1.4 brings:
   * Build documentation instructions [plcl] 
   * Mac OSX fixes: frameworks build, midi.coremidi.id option. [plcl] 
 
-### Bug fixes (misc)
+#### Bug fixes (misc)
 
   * Do not use loop noise floor if sample continues in release phase (ticket [#93](https://github.com/FluidSynth/fluidsynth/issues/93)) [diwic, reported by Graham Goode] 
   * Prevent the IIR filter from loud pops on quick frequency changes (ticket [#82](https://github.com/FluidSynth/fluidsynth/issues/82)) [diwic] 
@@ -353,7 +353,7 @@ Version 1.1.4 brings:
   * Fix notes slightly off pitch (with floats and short loops) [diwic] 
   * fix for bug \"Undefined behavior parsing a MIDI file which unexpectedly ends\" (ticket [#92](https://github.com/FluidSynth/fluidsynth/issues/92)) [plcl, reported by Matt Giuca] 
 
-### Code cleanup / refactoring
+#### Code cleanup / refactoring
 
   * Code cleanup, and remove unnecessary atomicy and shadow variables, now that the new architecture is in place [diwic] 
   * Rewrite overflow so that an extra rvoice is used [diwic] 
@@ -375,7 +375,7 @@ FluidSynth 1.1.3 is a pure bug-fix release and contains no new functionality.
   * Only free [example papers online](http://goodexamplepapers.com/) for students 
 
 # FluidSynth 1.1.2
-## Big changes: 
+### Big changes: 
 
   * New CMake build system [plcl] 
     * Winbuild and Macbuild directories dropped 
@@ -383,7 +383,7 @@ FluidSynth 1.1.3 is a pure bug-fix release and contains no new functionality.
   * Rewriting of thread safety [diwic] 
     * Two new settings control the thread safety mode. The default is to be backwards compatible. 
 
-## Smaller changes: 
+### Smaller changes: 
 
   * Voice overflow settings [diwic] 
   * Possible to update polyphony, up to 65536 (and beyond initial setting) [diwic] 
@@ -401,7 +401,7 @@ For a complete list of changes, please see the svn commit log.
 
 Changes from previous version 1.1.0
 
-## Bug fixes
+### Bug fixes
 
   * Recommit fix for voice stealing algorithm (David Henningsson) 
   * Update deltatime on midi file load, ticket [#59](https://github.com/FluidSynth/fluidsynth/issues/59) (David Henningsson and Josh Green, reported by Hans Petter Selasky) 
@@ -416,13 +416,13 @@ Changes from previous version 1.1.0
   * Fixed crash when Jack driver was re-created (Josh Green) 
   * Fixed unknown macro warning in FluidSynth man page (David Henningsson) 
 
-## Misc
+### Misc
 
   * Return queue process is now a thread instead of a timer and more responsive (Josh Green) 
   * Added missing dist files in doc/ (Josh Green) 
   * Updated README-OSX (Ebrahim Mayat) 
 
-## Changes affecting developers
+### Changes affecting developers
 
   * New fluid_synth_get_channel_info() function for a thread safe way of getting channel preset info (Josh Green) 
   * New fluid_synth_unset_program() function to unset a channel preset assignment (Josh Green) 
@@ -433,7 +433,7 @@ See \"Whats new in 1.1.1?\" section in developer API documentation for more deta
 
 <http://fluidsynth.sourceforge.net/api/index.html#NewIn1_1_1>
 
-## Contributors
+### Contributors
 
   * Josh Green 
   * David Henningsson 
@@ -446,7 +446,7 @@ See \"Whats new in 1.1.1?\" section in developer API documentation for more deta
 
 Changes from previous version 1.0.9 
 
-## Features and improvements
+### Features and improvements
 
   * Extensive work on making [FluidSynth] more thread safe, resulting in better stability. 
   * Audio file rendering for MIDI to audio file conversion, faster than realtime (#15). 
@@ -469,21 +469,21 @@ Changes from previous version 1.0.9
   * Updated README-OSX 
   * Added \"voice_count\" shell command for getting current number of active voices. 
 
-## New command line options
+### New command line options
 
   * -F, --fast-render=[file] 
   * -T, --audio-file-type 
   * -O, --audio-file-format 
   * -E, --audio-file-endian 
 
-## New or changed parameters
+### New or changed parameters
 
   * Audio file output settings: audio.file.endian, audio.file.format, audio.file.name, audio.file.type, audio.sample-format 
   * Realtime scheduling settings: audio.realtime-prio, midi.realtime-prio 
   * Jack settings: audio.jack.server and midi.jack.server 
   * Other settings: player.reset-synth, player.timing-source, synth.cpu-cores (experimental), synth.min-note-length 
 
-## Bug fixes and minor changes
+### Bug fixes and minor changes
 
   * Fixed enabling of high priority scheduling in many audio drivers. 
   * Fixed bank selection logic 
@@ -501,7 +501,7 @@ Changes from previous version 1.0.9
   * Fixed non-blocking in alsa_raw, alsa_seq and OSS MIDI drivers. 
   * Fixed segfault on config file load (#45). 
 
-## Changes affecting developers
+### Changes affecting developers
 
   * Developer API docs overhauled and now very complete. 
   * Lots of code cleanup in fluid_synth.c, fluid_chorus.c, fluid_reverb.c and fluid_chan.c. 
@@ -513,7 +513,7 @@ See \"Whats new in 1.1.0?\" section in developer API documentation for more deta
 
 <http://fluidsynth.sourceforge.net/api/index.html#NewIn1_1_0>
 
-## Contributors
+### Contributors
 
   * Josh Green 
   * David Henningsson 
@@ -526,7 +526,7 @@ And many others!
 
 Changes from previous version 1.0.8 
 
-## Features and improvements
+### Features and improvements
 
   * New PulseAudio? driver (Josh Green) 
   * New Jack MIDI driver (Josh Green) 
@@ -540,7 +540,7 @@ Changes from previous version 1.0.8
   * Added midi.winmidi.device setting to winmidi driver (Pedro Lopez-Cabanillas) 
   * Updated Max/MSP [FluidSynth] binding (Norbert Schnell) 
 
-## Synthesis Changes
+### Synthesis Changes
 
   * Volume attenuation [SoundFont] generator now behaves more like EMU10K1 (S. Christian Collins) 
   * Stop forcing velocity based filtering (S. Christian Collins) 
@@ -549,7 +549,7 @@ Changes from previous version 1.0.8
   * Force velocity envelope value to be that of the previous stage when switching from decay to sustain (S. Christian Collins) 
   * Filter calculation now uses synthesizer sample rate rather than fixed at 44100 (S. Christian Collins) 
 
-## Bug fixes
+### Bug fixes
 
   * Fixed Jack driver in \"audio.jack.multi=yes\" mode and Jack audio driver cleanup (Bernat Arlandis i Ma\u00f1\u00f3 and Pedro Lopez-Cabanillas) 
   * Wrong tempo changes (ticket #22 \\- Pedro Lopez-Cabanillas) 
@@ -559,7 +559,7 @@ Changes from previous version 1.0.8
   * Minor build fixes (Josh Green) 
   * Fixed compilation under MSVC 2008 and older (Pedro Lopez-Cabanillas) 
 
-## Misc. stuff
+### Misc. stuff
 
   * Updated README-OSX build instructions (Ebrahim Mayat) 
   * [FluidSynth] fink package accepted for Mac OS X (Ebrahim Mayat) 
@@ -569,7 +569,7 @@ Changes from previous version 1.0.8
 
 Changes from previous version 1.0.7a 
 
-## Features and improvements
+### Features and improvements
 
   * Improved synthesis interpolation (around loops for smoother looping, optimizations and improved flexibility) 
   * Dithering on 16 bit converted output (thanks to **Mihail Zenkov** for noting the problem and providing patches) 
@@ -578,7 +578,7 @@ Changes from previous version 1.0.7a
   * Fixed some Floating Point Exceptions which were causing excessive CPU usage 
   * Some fixes to Chorus and Reverb parameters (thanks to **David Hilvert** for noting problems and providing patches) 
 
-## Bug fixes
+### Bug fixes
 
   * Looping/tuning problem when loop end close to end of sample (Ticket #4 \\- Thanks to **Tomas Nykung** for reporting and providing example SoundFonts). 
   * FluidSynth crashes with QSynth and audio meters turned on (Ticket #5 \\- Thanks to **David Hilvert** for reporting) 
@@ -586,7 +586,7 @@ Changes from previous version 1.0.7a
   * Many memory leaks plugged (thanks to **Paul Millar** for pointing out issues and providing some patches) 
   * Warning message printed if a non option is not a valid [SoundFont] or MIDI file (thanks to **Nick Daly** for the patch). 
 
-## Code cleanup other misc. stuff
+### Code cleanup other misc. stuff
 
   * Fixed Visual Studio Windows project files and other fixes to build on this platform 
   * Removed broken SSE support. 
