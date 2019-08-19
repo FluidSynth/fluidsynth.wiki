@@ -1,3 +1,4 @@
+* [2.0.6](#fluidsynth-206)
 * [2.0.5](#fluidsynth-205)
 * [2.0.4](#fluidsynth-204)
 * [2.0.3](#fluidsynth-203)
@@ -18,6 +19,12 @@
 * [1.1.0](#fluidsynth-110---a-more-solid-fluid)
 * [1.0.9](#fluidsynth-109---a-sound-future)
 * [1.0.8](#fluidsynth-108---its-about-funky-time)
+
+# FluidSynth 2.0.6
+
+* fix an uninitialized memory access, which could have led to NULL dereference or heap corruption in an out-of-memory situation
+* fix a use-after-free when calling `fluid_player_stop()`
+* fix the MIDI player not outputting any sound after stopping and restarting the playback (#550)
 
 # FluidSynth 2.0.5
 
