@@ -63,29 +63,30 @@ Actually getting low latency on Windows is only possible through the use of port
 Making use of WDM/KS is done through the use of audio.portaudio.device option.
 To determine which device on your system is actually accessible via WDM/KS you can use the fluidsynth info command:
 
-info audio.portaudio.device
-audio.portaudio.device:
-Type:          string
-Value:         38:Windows WDM-KS:Speakers 1 (SB PCI)
-Default value: PortAudio Default
-Options:       17:Windows DirectSound:PÚriphÚrique audio principal, 18:Windows DirectSou
-nd:SB Live! Audio [CE00], 19:Windows DirectSound:Realtek HD Audio output, 20:Windows Dir
-ectSound:SB PCI, 24:Windows WDM-KS:Speakers 1 (Realtek HD Audio output), 25:Windows WDM-
-KS:Speakers 2 (Realtek HD Audio output), 26:Windows WDM-KS:Speakers 3 (Realtek HD Audio
-output), 32:Windows WDM-KS:Speakers 1 (SB Live! Audio [CE00]), 33:Windows WDM-KS:Speaker
-s 2 (SB Live! Audio [CE00]), 38:Windows WDM-KS:Speakers 1 (SB PCI), 39:Windows WDM-KS:Sp
-eakers 2 (SB PCI), 6:MME:Mappeur de sons Microsoft - Output, 7:MME:SB Live! Audio [CE00]
-, 8:MME:Realtek HD Audio output, 9:MME:SB PCI, PortAudio Default
-Real-time:     no
+info audio.portaudio.device 
+audio.portaudio.device: 
+Type:          string 
+Value:         38:Windows WDM-KS:Speakers 1 (SB PCI) 
+Default value: PortAudio Default 
+Options:       17:Windows DirectSound:PÚriphÚrique audio principal, 
+ 18:Windows DirectSound:SB Live! Audio [CE00], 19:Windows DirectSound:Realtek HD Audio output, 
+ 20:Windows DirectSound:SB PCI, 24:Windows WDM-KS:Speakers 1 (Realtek HD Audio output), 
+ 25:Windows WDM-KS:Speakers 2 (Realtek HD Audio output),  26:Windows WDM-KS:Speakers 3 (Realtek HD Audiooutput), 
+ 32:Windows WDM-KS:Speakers 1 (SB Live! Audio [CE00]), 
+ 33:Windows WDM-KS:Speakers 2 (SB Live! Audio [CE00]), 38:Windows WDM-KS:Speakers 1 (SB PCI), 
+ 39:Windows WDM-KS:Speakers 2 (SB PCI), 6:MME:Mappeur de sons Microsoft - Output, 
+  7:MME:SB Live! Audio [CE00], 8:MME:Realtek HD Audio output, 9:MME:SB PCI, PortAudio Default 
+Real-time:     no 
 >
 
-Possible device making use of WDM/KS are xx:Windows WDM-KS:device-name.
+Possible device making use of WDM/KS are named 
+    xx:Windows WDM-KS:device-name.
 
-To specify the audio driver which FluidSynth will use, supply the -a DRIVER.
-To specify the audio device driver which FluidSynth will use, supply the -o audio.portaudio.device option.
-To specify the buffer size this device should accept, supply the -o audio.period-size.
+To specify the audio driver which FluidSynth will use, supply the -a DRIVER. 
+To specify the audio device driver which FluidSynth will use, supply the -o audio.portaudio.device option. 
+To specify the buffer size this device should accept, supply the -o audio.period-size. 
 for example: 
     
-    fluidsynth -a portaudio -o audio.portaudio.device="38:Windows WDM-KS:Speakers 1 (SB PCI)"
+    fluidsynth -a portaudio -o audio.portaudio.device="38:Windows WDM-KS:Speakers 1 (SB PCI)" 
                -o audio.period-size=1024
 In this example with a sample rate of 44100Hz the latency will be: audio.period-size/sample-rate = 23 ms.
