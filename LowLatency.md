@@ -56,3 +56,35 @@ The advantage to the plug hardware layer is that it will do sample conversion as
 The version of the Linux kernel being used and its configured build time configuration options can have a pretty dramatic effect on achievable artifact free low latency. This can be an art in and of itself. Some people use RT kernels which may or may not have a lowlatency patch applied and usually have full preemption enabled. 
 
 FIXME: Add more info and/or links to Linux kernel tuning. 
+
+## Windows
+
+Actually getting low latency on Windows is only possible through the use of portaudio driver and using WDM/KS host API.
+Making use of WDM/KS is done through the use of audio.portaudio.device option.
+To determine which device on your system is actually accessible via WDM/KS you can use the fluidsynth info command:
+
+> info audio.portaudio.device
+audio.portaudio.device:
+Type:          string
+Value:         38:Windows WDM-KS:Speakers 1 (SB PCI)
+Default value: PortAudio Default
+Options:       17:Windows DirectSound:PÚriphÚrique audio principal, 18:Windows DirectSou
+nd:SB Live! Audio [CE00], 19:Windows DirectSound:Realtek HD Audio output, 20:Windows Dir
+ectSound:SB PCI, 24:Windows WDM-KS:Speakers 1 (Realtek HD Audio output), 25:Windows WDM-
+KS:Speakers 2 (Realtek HD Audio output), 26:Windows WDM-KS:Speakers 3 (Realtek HD Audio
+output), 32:Windows WDM-KS:Speakers 1 (SB Live! Audio [CE00]), 33:Windows WDM-KS:Speaker
+s 2 (SB Live! Audio [CE00]), 38:Windows WDM-KS:Speakers 1 (SB PCI), 39:Windows WDM-KS:Sp
+eakers 2 (SB PCI), 6:MME:Mappeur de sons Microsoft - Output, 7:MME:SB Live! Audio [CE00]
+, 8:MME:Realtek HD Audio output, 9:MME:SB PCI, PortAudio Default
+Real-time:     no
+>
+
+Device making use of WDM/KS are xx:Windows WDM-KS:device-name.
+
+To specify the audio driver which FluidSynth will use, supply the -a DRIVER.
+To specify the audio device driver which FluidSynth will use, supply the -o audio.portaudio.device option.
+To specify the buffer size this device should accept, supply the -o audio.period-size.
+for example: 
+    
+    fluidsynth -a portaudio -o audio.portaudio.device="38:Windows WDM-KS:Speakers 1 (SB PCI)"
+               -o audio.period-size=1024
