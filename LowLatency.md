@@ -64,7 +64,7 @@ Making use of WDM/KS is done through the use of audio.portaudio.device option.
 To determine which device on your system is actually accessible via WDM/KS you can use the fluidsynth info command:
 
 info audio.portaudio.device 
-audio.portaudio.device: 
+   audio.portaudio.device: 
 Type:          string 
 Value:         38:Windows WDM-KS:Speakers 1 (SB PCI) 
 Default value: PortAudio Default 
@@ -82,8 +82,8 @@ Real-time:     no
 Possible device making use of WDM/KS are named 
     xx:Windows WDM-KS:device-name.
 
-To specify the audio driver which FluidSynth will use, supply the -a DRIVER. 
-To specify the audio device driver which FluidSynth will use, supply the -o audio.portaudio.device option. 
+To specify the audio driver FluidSynth will use, supply the -a DRIVER. 
+To specify the audio device driver FluidSynth will use, supply the -o audio.portaudio.device option. 
 To specify the buffer size this device should accept, supply the -o audio.period-size. 
 for example: 
     
