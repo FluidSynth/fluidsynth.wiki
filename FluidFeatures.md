@@ -26,6 +26,10 @@ CHANNEL_PRESSURE
 
 > Implemented. 
 
+KEY_PRESSURE
+
+> Implemented. 
+
 PITCH_BEND
 
 > Implemented. 
