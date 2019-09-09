@@ -63,7 +63,7 @@ Actually getting low latency on Windows is only possible through the use of port
 Making use of WDM/KS is done through the use of audio.portaudio.device option.
 To determine which device on your system is actually accessible via WDM/KS you can use the fluidsynth info command:
 
-> info audio.portaudio.device
+info audio.portaudio.device
 audio.portaudio.device:
 Type:          string
 Value:         38:Windows WDM-KS:Speakers 1 (SB PCI)
@@ -79,7 +79,7 @@ eakers 2 (SB PCI), 6:MME:Mappeur de sons Microsoft - Output, 7:MME:SB Live! Audi
 Real-time:     no
 >
 
-Device making use of WDM/KS are xx:Windows WDM-KS:device-name.
+Possible device making use of WDM/KS are xx:Windows WDM-KS:device-name.
 
 To specify the audio driver which FluidSynth will use, supply the -a DRIVER.
 To specify the audio device driver which FluidSynth will use, supply the -o audio.portaudio.device option.
@@ -88,3 +88,4 @@ for example:
     
     fluidsynth -a portaudio -o audio.portaudio.device="38:Windows WDM-KS:Speakers 1 (SB PCI)"
                -o audio.period-size=1024
+In this example with a sample rate of 44100Hz the latency will be: audio.period-size/sample-rate = 23 ms.
