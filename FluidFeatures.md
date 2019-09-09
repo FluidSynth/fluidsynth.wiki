@@ -34,6 +34,10 @@ PITCH_BEND
 
 > Implemented. 
 
+MIDI_SYSTEM_RESET
+
+> Implemented. 
+
 ## MIDI Control Change Implementation Chart
 
 (000) BANK_SELECT
