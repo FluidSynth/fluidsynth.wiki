@@ -89,4 +89,4 @@ for example:
     
     fluidsynth -a portaudio -o audio.portaudio.device="38:Windows WDM-KS:Speakers 1 (SB PCI)" 
                -o audio.period-size=1024
-In this example with a sample rate of 44100Hz the latency will be: audio.period-size/sample-rate = 23 ms.
+In this example with a sample rate of 44100H, latency will be: audio.period-size/sample-rate = 23 ms.
