@@ -82,7 +82,7 @@ MIDI_SYSTEM_RESET
 
 (066) SOSTENUTO_SWITCH
 
-> Implemented, see documentation in /doc/FluidSostenuto_004.pdf
+> Implemented, see documentation in /doc/FluidSostenuto-004.pdf
 
 (068) LEGATO_SWITCH
 
