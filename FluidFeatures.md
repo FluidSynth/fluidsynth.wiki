@@ -74,7 +74,7 @@ MIDI_SYSTEM_RESET
 
 (064) SUSTAIN_SWITCH
 
-> Implemented.
+> Implemented, see documentation in /doc/FluidSostenuto-004.pdf
 
 (065) PORTAMENTO_SWITCH
 
