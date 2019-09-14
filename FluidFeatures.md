@@ -50,7 +50,7 @@ MIDI_SYSTEM_RESET
 
 (005) Portamento Time
 
-> Implemented, see PolyMono documentation in /doc/polymono/FluidPolyMono-0004.pdf
+> Implemented, see PolyMono documentation in [/doc/polymono/FluidPolyMono-0004.pdf](https://github.com/FluidSynth/fluidsynth/raw/master/doc/polymono/FluidPolyMono-0004.pdf)
 
 (006) DATA_ENTRY
 
@@ -74,23 +74,23 @@ MIDI_SYSTEM_RESET
 
 (064) SUSTAIN_SWITCH
 
-> Implemented, see documentation in /doc/FluidSostenuto-004.pdf
+> Implemented, see documentation in [/doc/FluidSostenuto-005.pdf](https://github.com/FluidSynth/fluidsynth/raw/master/doc/FluidSostenuto-005.pdf)
 
 (065) PORTAMENTO_SWITCH
 
-> Implemented, see PolyMono documentation in /doc/polymono/FluidPolyMono-0004.pdf
+> Implemented, see PolyMono documentation in [/doc/polymono/FluidPolyMono-0004.pdf](https://github.com/FluidSynth/fluidsynth/raw/master/doc/polymono/FluidPolyMono-0004.pdf)
 
 (066) SOSTENUTO_SWITCH
 
-> Implemented, see documentation in /doc/FluidSostenuto-004.pdf
+> Implemented, see documentation in [/doc/FluidSostenuto-005.pdf](https://github.com/FluidSynth/fluidsynth/raw/master/doc/FluidSostenuto-005.pdf)
 
 (068) LEGATO_SWITCH
 
-> Implemented, see PolyMono documentation in /doc/polymono/FluidPolyMono-0004.pdf
+> Implemented, see PolyMono documentation in [/doc/polymono/FluidPolyMono-0004.pdf](https://github.com/FluidSynth/fluidsynth/raw/master/doc/polymono/FluidPolyMono-0004.pdf)
 
 (084) Portamento Control (PTC)
 
-> Implemented, see PolyMono documentation in /doc/polymono/FluidPolyMono-0004.pdf
+> Implemented, see PolyMono documentation in [/doc/polymono/FluidPolyMono-0004.pdf](https://github.com/FluidSynth/fluidsynth/raw/master/doc/polymono/FluidPolyMono-0004.pdf)
 
 (091) Effects 1 Depth (Reverb Send Level)
 
@@ -130,19 +130,19 @@ MIDI_SYSTEM_RESET
 
 (124) Omni Mode Off
 
-> Implemented, see PolyMono documentation in /doc/polymono/FluidPolyMono-0004.pdf
+> Implemented, see PolyMono documentation in [/doc/polymono/FluidPolyMono-0004.pdf](https://github.com/FluidSynth/fluidsynth/raw/master/doc/polymono/FluidPolyMono-0004.pdf)
 
 (125) Omni Mode On
 
-> Implemented, see PolyMono documentation in /doc/polymono/FluidPolyMono-0004.pdf
+> Implemented, see PolyMono documentation in [/doc/polymono/FluidPolyMono-0004.pdf](https://github.com/FluidSynth/fluidsynth/raw/master/doc/polymono/FluidPolyMono-0004.pdf)
 
 (126) Mono Mode
 
-> Implemented, see PolyMono documentation in /doc/polymono/FluidPolyMono-0004.pdf
+> Implemented, see PolyMono documentation in [/doc/polymono/FluidPolyMono-0004.pdf](https://github.com/FluidSynth/fluidsynth/raw/master/doc/polymono/FluidPolyMono-0004.pdf)
 
 (127) Poly Mode
 
-> Implemented, see PolyMono documentation in /doc/polymono/FluidPolyMono-0004.pdf
+> Implemented, see PolyMono documentation in [/doc/polymono/FluidPolyMono-0004.pdf](https://github.com/FluidSynth/fluidsynth/raw/master/doc/polymono/FluidPolyMono-0004.pdf)
 
 ## RPN Control Change Implementation Chart
 
