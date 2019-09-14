@@ -88,7 +88,7 @@ Possible device making use of WDM/KS are named
 * To specify the audio driver FluidSynth will use, supply the `-a DRIVER` option.
 * To specify the audio device driver FluidSynth will use, supply the `-o audio.portaudio.device` option.
 * To specify the buffer size this device should accept, supply the `-o audio.period-size`.
-  Note: Because portaudio driver ignores audio.periods settings you don't need to supply it. Also you must 
+* Note: Because portaudio driver ignores audio.periods settings you don't need to supply it. Also you must 
         ignore it when computing latency: latency = audio.period-size/sample-rate.
 
 For example: 
