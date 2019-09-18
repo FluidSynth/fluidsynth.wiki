@@ -1,4 +1,4 @@
-**SoundFont** is a file format for sample based instrument sounds. You will need a SoundFont to use FluidSynth. 
+**SoundFont** is a file format for sample-based instrument sounds. You will need a SoundFont to use FluidSynth. 
 
 If you just need to play General Midi files, these SoundFonts are known to work well with FluidSynth: 
 
