@@ -1,11 +1,11 @@
-**SoundFont** is a file format for sample-based instrument sounds. You will need a SoundFont to use FluidSynth. 
+**SoundFont** is a file format for sample-based instrument sounds. You will need a SoundFont to use FluidSynth. If you are not familiar with them, check out Josh Green's [**Introduction to SoundFonts**](http://freepats.zenvoid.org/sf2/SF2_Intro.txt).
 
 If you just need to play General Midi files, these SoundFonts are known to work well with FluidSynth: 
 
   * [S. Christian Collins GeneralUser GS](http://www.schristiancollins.com/generaluser.php) - 30 MB 
   * [Fluid (R3) General MIDI SoundFont (GM)](http://packages.debian.org/fluid-soundfont-gm) - 140 MB 
 
-More download sites for SoundFonts: 
+### Soundfont Databases
 
   * [Hammersound](http://www.hammersound.net/) - A nice resource for downloading free SoundFont instrument files. 
   * [ResonanceDB](http://sounds.resonance.org/) (Currently down, until a new hosting location is found) 
@@ -26,7 +26,10 @@ More download sites for SoundFonts:
 
 The SoundFont format was originally created by Creative Labs and EMU Systems and used in the SoundBlaster AWE 32 and later cards. There are now many other hardware platforms and software synthesizers supporting this format. SoundFont 2.0 and later are open formats and the specification is freely available. 
 
-  * [Wikipedia SoundFont page](http://en.wikipedia.org/wiki/SoundFont) - Good overview of SoundFont format and other resources. 
-  * [SoundFont 2.4 specification](http://freepats.opensrc.org/sf2/sfspec24.pdf) - PDF document describing SoundFont format technical details. 
-  * [Creative Labs Developer Documentation](http://connect.creativelabs.com/developer/SoundFont/) - Specifications, docs, SF2 test files, etc. 
+  * [Wikipedia SoundFont page](http://en.wikipedia.org/wiki/SoundFont) - Good overview of SoundFont format and other resources.
+  * [SoundFont 2.4 specification](http://freepats.zenvoid.org/sf2/sfspec24.pdf) - PDF document describing SoundFont format technical details.
+  * The MIDI Manufacturers Association has a standard called [Downloadable
+  Sounds (DLS)](http://www.midi.org/about-midi/dls/abtdls.htm) that closely resembles the Soundfont Specifications.
+  * [Creative Labs Developer Documentation](http://connect.creativelabs.com/developer/SoundFont/) - Specifications, docs, SF2 test files, etc. (...vanished, unfortunately)
+  * [Soundfont.com FAQ](http://www.soundfont.com/faqs.html) (...gone as well)
  
