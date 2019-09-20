@@ -1,4 +1,7 @@
-This is work in progress, these charts are still very incomplete. 
+This is a list of MIDI events that fluidsynth handles by default. That "handling" is either given by the General MIDI standard or the [[SoundFont]] spec.
+
+**Note:** In order to control even more aspects of the sound synthesis (e.g. ADSR, low pass filter cutoff & resonance, reverb 
+ & chorus amount) SoundFont modulators must be used.
 
 ## MIDI Message Implementation Chart
 
