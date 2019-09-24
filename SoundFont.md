@@ -22,6 +22,24 @@ If you just need to play General Midi files, these SoundFonts are known to work 
 
 **Note:** We cannot recommend using Audio Compositor for creating or editing Soundfonts, as it generates files that violate the Soundfont2 spec (specifically the order of generators as defined in section 8.1.2) and are therefore unusable with fluidsynth!
 
+### Conversion Tools
+
+- [CDxtract](http://www.cdxtract.com) from Safta Consulting, Inc.  (Win)
+
+- [ReCycle](http://www.propellerheads.se/products/recycle/) from Propellerhead Software (Win & Mac),
+
+- [Translator](http://www.chickensys.com/translator) from Rubber Chicken Software (Win & Mac),
+
+### Software SoundFont Synthesizers:
+
+- LiveSynth Pro DXi and Crescendo from LiveUpdate (Win)
+
+- Unity DS-1 from Bitheadz (Win & Mac)
+
+- [QuickTime 5](http://www.apple.com/quicktime/) from Apple (Win & Mac)
+
+- [Logic from eMagic](http://www.emagic.de)
+
 ### Developer Resources
 
 The SoundFont format was originally created by Creative Labs and EMU Systems and used in the SoundBlaster AWE 32 and later cards. There are now many other hardware platforms and software synthesizers supporting this format. SoundFont 2.0 and later are open formats and the specification is freely available. 
