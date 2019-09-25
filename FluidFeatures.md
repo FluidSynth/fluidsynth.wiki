@@ -3,6 +3,14 @@ This is a list of MIDI events that fluidsynth handles by default. That "handling
 **Note:** In order to control even more aspects of the sound synthesis (e.g. ADSR, low pass filter cutoff & resonance, reverb 
  & chorus amount) SoundFont modulators must be used.
 
+:heavy_check_mark: Implemented according to MIDI or SoundFont spec and usable by default
+
+:white_check_mark: Partially or customly or implemented and usable by default
+
+:warning: Requires special setup of fluidsynth to be usable by default
+
+:x: Not handled by default, but usable via SoundFont modulators
+
 ## MIDI Message Implementation Chart
 
 | MIDI Message   | Implementation Status |
@@ -21,42 +29,52 @@ This is a list of MIDI events that fluidsynth handles by default. That "handling
 
 | MIDI CC        | Implementation Status |
 | -------------- | ------------------ |
-| (000) BANK_SELECT       | :heavy_check_mark: Interpretation of MSB and LSB depends on [`synth.midi-bank-select`](http://www.fluidsynth.org/api/fluidsettings.xml#synth.midi-bank-select) |
+| (000) Bank Select       | :heavy_check_mark: Interpretation of MSB and LSB depends on [`synth.midi-bank-select`](http://www.fluidsynth.org/api/fluidsettings.xml#synth.midi-bank-select) |
 | (001) Modulation Wheel        | :heavy_check_mark: SF2 default modulator |
-| (002) Breath Controller  |  :warning:  |
+| (002) Breath Controller  | :warning: Usable in _breathmode_, see [PolyMono documentation](https://github.com/FluidSynth/fluidsynth/raw/master/doc/polymono/FluidPolyMono-0004.pdf)  |
 | (004) Foot Controller | :x: |
-| (005) Portamento Time | :heavy_check_mark: See PolyMono documentation in [/doc/polymono/FluidPolyMono-0004.pdf](https://github.com/FluidSynth/fluidsynth/raw/master/doc/polymono/FluidPolyMono-0004.pdf) |
-| (006) DATA_ENTRY | :heavy_check_mark: MSB and LSB. |
+| (005) Portamento Time | :heavy_check_mark: MSB and LSB, see [PolyMono documentation](https://github.com/FluidSynth/fluidsynth/raw/master/doc/polymono/FluidPolyMono-0004.pdf) |
+| (006) Data Entry | :heavy_check_mark: MSB and LSB. |
 | (007) Channel Volume | :heavy_check_mark: SF2 default modulator |
 | (008) Balance | :white_check_mark: *non-standard* SF2 modulators. |
 | (010) Pan | :heavy_check_mark: SF2 default modulator |
 | (011) Expression | :heavy_check_mark: SF2 default modulator |
-| (064) SUSTAIN_SWITCH | :heavy_check_mark: See documentation in [/doc/FluidSostenuto-005.pdf](https://github.com/FluidSynth/fluidsynth/raw/master/doc/FluidSostenuto-005.pdf) |
-| (065) PORTAMENTO_SWITCH | :heavy_check_mark: See PolyMono documentation in [/doc/polymono/FluidPolyMono-0004.pdf](https://github.com/FluidSynth/fluidsynth/raw/master/doc/polymono/FluidPolyMono-0004.pdf) |
-| (066) SOSTENUTO_SWITCH | :heavy_check_mark: See documentation in [/doc/FluidSostenuto-005.pdf](https://github.com/FluidSynth/fluidsynth/raw/master/doc/FluidSostenuto-005.pdf) |
-| (068) LEGATO_SWITCH | :heavy_check_mark: see PolyMono documentation in [/doc/polymono/FluidPolyMono-0004.pdf](https://github.com/FluidSynth/fluidsynth/raw/master/doc/polymono/FluidPolyMono-0004.pdf) |
-| (084) Portamento Control (PTC) | :heavy_check_mark: See PolyMono documentation in [/doc/polymono/FluidPolyMono-0004.pdf](https://github.com/FluidSynth/fluidsynth/raw/master/doc/polymono/FluidPolyMono-0004.pdf) |
+| (064) Sustain Pedal | :heavy_check_mark: See [Sostenuto documentation](https://github.com/FluidSynth/fluidsynth/raw/master/doc/FluidSostenuto-005.pdf) |
+| (065) Portamento Switch | :heavy_check_mark: See [PolyMono documentation](https://github.com/FluidSynth/fluidsynth/raw/master/doc/polymono/FluidPolyMono-0004.pdf) |
+| (066) Sostenuto Pedal | :heavy_check_mark: See [Sostenuto documentation](https://github.com/FluidSynth/fluidsynth/raw/master/doc/FluidSostenuto-005.pdf) |
+| (068) Legato Switch | :heavy_check_mark: See [PolyMono documentation](https://github.com/FluidSynth/fluidsynth/raw/master/doc/polymono/FluidPolyMono-0004.pdf) |
+| (072) Sound Controller 3 (default: Release Time) | :x: |
+| (073) Sound Controller 4 (default: Attack Time) | :x: |
+| (074) Sound Controller 5 (default: Brightness) | :x: |
+| (084) Portamento Control (PTC) | :heavy_check_mark: See [PolyMono documentation](https://github.com/FluidSynth/fluidsynth/raw/master/doc/polymono/FluidPolyMono-0004.pdf) |
 | (091) Effects 1 Depth (Reverb Send Level) | :heavy_check_mark: SF2 default modulator |
+| (092) Effects 2 Depth (Tremolo Depth) | :x: |
 | (093) Effects 3 Depth (Chorus Send Level) | :heavy_check_mark: SF2 default modulator |
-| (098) NRPN_LSB | :white_check_mark: [See related table below](#nrpn-control-change-implementation-chart) |
-| (099) NRPN_MSB | :white_check_mark: [See related table below](#nrpn-control-change-implementation-chart) |
-| (100) RPN_LSB | :white_check_mark: [See related table below](#rpn-control-change-implementation-chart) |
-| (101) RPN_MSB | :white_check_mark: [See related table below](#rpn-control-change-implementation-chart)
-| (120) ALL_SOUND_OFF | :heavy_check_mark: |
-| (121) ALL_CTRL_OFF | :heavy_check_mark: |
-| (123) ALL_NOTES_OFF | :heavy_check_mark: |
-| (124) Omni Mode Off | :heavy_check_mark: See PolyMono documentation in [/doc/polymono/FluidPolyMono-0004.pdf](https://github.com/FluidSynth/fluidsynth/raw/master/doc/polymono/FluidPolyMono-0004.pdf) |
-| (125) Omni Mode On | :heavy_check_mark: See PolyMono documentation in [/doc/polymono/FluidPolyMono-0004.pdf](https://github.com/FluidSynth/fluidsynth/raw/master/doc/polymono/FluidPolyMono-0004.pdf) |
-| (126) Mono Mode | :heavy_check_mark: See PolyMono documentation in [/doc/polymono/FluidPolyMono-0004.pdf](https://github.com/FluidSynth/fluidsynth/raw/master/doc/polymono/FluidPolyMono-0004.pdf) |
-| (127) Poly Mode | :heavy_check_mark: See PolyMono documentation in [/doc/polymono/FluidPolyMono-0004.pdf](https://github.com/FluidSynth/fluidsynth/raw/master/doc/polymono/FluidPolyMono-0004.pdf) |
+| (091) Effects 4 Depth (Celeste (Detune) Depth) | :x: |
+| (091) Effects 5 Depth (Phaser Depth) | :x: |
+| (098) NRPN LSB | :heavy_check_mark: [See related table below](#nrpn-control-change-implementation-chart) |
+| (099) NRPN MSB | :heavy_check_mark: [See related table below](#nrpn-control-change-implementation-chart) |
+| (100) RPN LSB | :white_check_mark: [See related table below](#rpn-control-change-implementation-chart) |
+| (101) RPN MSB | :white_check_mark: [See related table below](#rpn-control-change-implementation-chart)
+| (120) All Sound Off | :heavy_check_mark: |
+| (121) Reset All Controllers | :heavy_check_mark: |
+| (121) Local Control | :heavy_check_mark: Ignored, because not applicable |
+| (123) All Notes Off | :heavy_check_mark: |
+| (124) Omni Mode Off | :heavy_check_mark: See [PolyMono documentation](https://github.com/FluidSynth/fluidsynth/raw/master/doc/polymono/FluidPolyMono-0004.pdf) |
+| (125) Omni Mode On | :heavy_check_mark: See [PolyMono documentation](https://github.com/FluidSynth/fluidsynth/raw/master/doc/polymono/FluidPolyMono-0004.pdf) |
+| (126) Mono Mode | :heavy_check_mark: See [PolyMono documentation](https://github.com/FluidSynth/fluidsynth/raw/master/doc/polymono/FluidPolyMono-0004.pdf) |
+| (127) Poly Mode | :heavy_check_mark: See [PolyMono documentation](https://github.com/FluidSynth/fluidsynth/raw/master/doc/polymono/FluidPolyMono-0004.pdf) |
 
 ## RPN Control Change Implementation Chart
 
 | RPN CC   | Implementation Status |
 | -------------- | ------------------ |
 | (000) RPN_PITCH_BEND_RANGE       | :heavy_check_mark: |
-| (001) RPN_CHANNEL_FINE_TUNE        | :heavy_check_mark: |
-| (002) RPN_CHANNEL_COARSE_TUNE | :heavy_check_mark: |
+| (001) RPN_CHANNEL_FINE_TUNE      | :heavy_check_mark: |
+| (002) RPN_CHANNEL_COARSE_TUNE    | :heavy_check_mark: |
+| (003) Tuning Program Select      | :heavy_check_mark: |
+| (004) Tuning Bank Select         | :heavy_check_mark: |
+| (005) Modulation Depth Range     | :x: Not yet implemented |
 
 ## NRPN Control Change Implementation Chart
 
