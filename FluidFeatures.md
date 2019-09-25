@@ -23,6 +23,8 @@ This is a list of MIDI events that fluidsynth handles by default. That "handling
 | -------------- | ------------------ |
 | (000) BANK_SELECT       | :heavy_check_mark: Interpretation of MSB and LSB depends on [`synth.midi-bank-select`](http://www.fluidsynth.org/api/fluidsettings.xml#synth.midi-bank-select) |
 | (001) Modulation Wheel        | :heavy_check_mark: SF2 default modulator |
+| (002) Breath Controller  |  :warning:  |
+| (004) Foot Controller | :x: |
 | (005) Portamento Time | :heavy_check_mark: See PolyMono documentation in [/doc/polymono/FluidPolyMono-0004.pdf](https://github.com/FluidSynth/fluidsynth/raw/master/doc/polymono/FluidPolyMono-0004.pdf) |
 | (006) DATA_ENTRY | :heavy_check_mark: MSB and LSB. |
 | (007) Channel Volume | :heavy_check_mark: SF2 default modulator |
@@ -36,10 +38,10 @@ This is a list of MIDI events that fluidsynth handles by default. That "handling
 | (084) Portamento Control (PTC) | :heavy_check_mark: See PolyMono documentation in [/doc/polymono/FluidPolyMono-0004.pdf](https://github.com/FluidSynth/fluidsynth/raw/master/doc/polymono/FluidPolyMono-0004.pdf) |
 | (091) Effects 1 Depth (Reverb Send Level) | :heavy_check_mark: SF2 default modulator |
 | (093) Effects 3 Depth (Chorus Send Level) | :heavy_check_mark: SF2 default modulator |
-| (098) NRPN_LSB | :heavy_check_mark: [See related table below](https://github.com/FluidSynth/fluidsynth/wiki/FluidFeatures/_edit#nrpn-control-change-implementation-chart) |
-| (099) NRPN_MSB | :heavy_check_mark: [See related table below](https://github.com/FluidSynth/fluidsynth/wiki/FluidFeatures/_edit#nrpn-control-change-implementation-chart) |
-| (100) RPN_LSB | :heavy_check_mark: [See related table below](https://github.com/FluidSynth/fluidsynth/wiki/FluidFeatures/_edit#rpn-control-change-implementation-chart) |
-| (101) RPN_MSB | :heavy_check_mark: [See related table below](https://github.com/FluidSynth/fluidsynth/wiki/FluidFeatures/_edit#rpn-control-change-implementation-chart)
+| (098) NRPN_LSB | :white_check_mark: [See related table below](#nrpn-control-change-implementation-chart) |
+| (099) NRPN_MSB | :white_check_mark: [See related table below](#nrpn-control-change-implementation-chart) |
+| (100) RPN_LSB | :white_check_mark: [See related table below](#rpn-control-change-implementation-chart) |
+| (101) RPN_MSB | :white_check_mark: [See related table below](#rpn-control-change-implementation-chart)
 | (120) ALL_SOUND_OFF | :heavy_check_mark: |
 | (121) ALL_CTRL_OFF | :heavy_check_mark: |
 | (123) ALL_NOTES_OFF | :heavy_check_mark: |
