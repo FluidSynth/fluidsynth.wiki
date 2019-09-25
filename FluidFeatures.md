@@ -20,9 +20,9 @@ This is a list of MIDI events that fluidsynth handles by default. That "handling
 | CONTROL_CHANGE | :white_check_mark: [See related table below.](#midi-control-change-implementation-chart) |
 | MIDI_SET_TEMPO | :heavy_check_mark: |
 | PROGRAM_CHANGE | :heavy_check_mark: |
-| CHANNEL_PRESSURE | :heavy_check_mark: |
+| CHANNEL_PRESSURE | :heavy_check_mark: SF2 default modulator |
 | KEY_PRESSURE | :heavy_check_mark: |
-| PITCH_BEND | :heavy_check_mark:   |
+| PITCH_BEND | :heavy_check_mark: SF2 default modulator |
 | MIDI_SYSTEM_RESET | :heavy_check_mark: |
 
 ## MIDI Control Change Implementation Chart
@@ -69,7 +69,7 @@ This is a list of MIDI events that fluidsynth handles by default. That "handling
 
 | RPN CC   | Implementation Status |
 | -------------- | ------------------ |
-| (000) RPN_PITCH_BEND_RANGE       | :heavy_check_mark: |
+| (000) RPN_PITCH_BEND_RANGE       | :heavy_check_mark: SF2 default modulator |
 | (001) RPN_CHANNEL_FINE_TUNE      | :heavy_check_mark: |
 | (002) RPN_CHANNEL_COARSE_TUNE    | :heavy_check_mark: |
 | (003) Tuning Program Select      | :heavy_check_mark: |
