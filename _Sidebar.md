@@ -9,7 +9,7 @@
   * [Build from source](BuildingWithCMake)
   * [Build for Android](BuildingForAndroid)
 
-### Documentation
+### [[Documentation]]
   * #### For users
     * [[GettingStarted]]
     * [[ExampleCommandLines]]
