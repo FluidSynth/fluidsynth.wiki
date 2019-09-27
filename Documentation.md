@@ -15,7 +15,7 @@ Feel free to contribute or let us know if something is missing or unclear.
   * Tips on [[building Fluidsynth|BuildingWithCMake]]
   * [FluidSynth 2.0 API](http://www.fluidsynth.org/api/)
   * [FluidSynth legacy 1.x API](http://www.fluidsynth.org/api-1.x/)
-  * [[ChangleLog]]
+  * [[ChangeLog]]
   * [[NotesForPackagers]]
   * [LADSPA Interface Documentation](https://github.com/FluidSynth/fluidsynth/blob/master/doc/ladspa.md)
   * [[ReleaseCheckList]] (used by the current FluidSynth release manager)
