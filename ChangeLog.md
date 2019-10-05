@@ -1,3 +1,4 @@
+* [2.0.7](#fluidsynth-207)
 * [2.0.6](#fluidsynth-206)
 * [2.0.5](#fluidsynth-205)
 * [2.0.4](#fluidsynth-204)
@@ -5,20 +6,12 @@
 * [2.0.2](#fluidsynth-202)
 * [2.0.1](#fluidsynth-201)
 * [2.0.0](#fluidsynth-200)
-* [1.1.11](#fluidsynth-1111)
-* [1.1.10](#fluidsynth-1110)
-* [1.1.9](#fluidsynth-119)
-* [1.1.8](#fluidsynth-118)
-* [1.1.7](#fluidsynth-117)
-* [1.1.6](#fluidsynth-116)
-* [1.1.5](#fluidsynth-115)
-* [1.1.4](#fluidsynth-114)
-* [1.1.3](#fluidsynth-113)
-* [1.1.2](#fluidsynth-112)
-* [1.1.1](#fluidsynth-111---clarity)
-* [1.1.0](#fluidsynth-110---a-more-solid-fluid)
-* [1.0.9](#fluidsynth-109---a-sound-future)
-* [1.0.8](#fluidsynth-108---its-about-funky-time)
+* [1.1.11 and older](#fluidsynth-1111)
+
+# FluidSynth 2.0.7
+
+* fix broken audio output when reverb was active after synth creation (#563)
+* fix debug console messages not being visible for debug builds on Windows
 
 # FluidSynth 2.0.6
 
