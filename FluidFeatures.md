@@ -36,7 +36,7 @@ This is a list of MIDI events that fluidsynth handles by default. That "handling
 | (005) Portamento Time | :heavy_check_mark: MSB and LSB, see [PolyMono documentation](https://github.com/FluidSynth/fluidsynth/raw/master/doc/polymono/FluidPolyMono-0004.pdf) |
 | (006) Data Entry | :heavy_check_mark: MSB and LSB. |
 | (007) Channel Volume | :heavy_check_mark: SF2 default modulator |
-| (008) Balance | :white_check_mark: *non-standard* SF2 modulators. |
+| (008) Balance | :white_check_mark: *non-standard* SF2 modulator |
 | (010) Pan | :heavy_check_mark: SF2 default modulator |
 | (011) Expression | :heavy_check_mark: SF2 default modulator |
 | (064) Sustain Pedal | :heavy_check_mark: See [Sostenuto documentation](https://github.com/FluidSynth/fluidsynth/raw/master/doc/FluidSostenuto-005.pdf) |
@@ -50,8 +50,8 @@ This is a list of MIDI events that fluidsynth handles by default. That "handling
 | (091) Effects 1 Depth (Reverb Send Level) | :heavy_check_mark: SF2 default modulator |
 | (092) Effects 2 Depth (Tremolo Depth) | :x: |
 | (093) Effects 3 Depth (Chorus Send Level) | :heavy_check_mark: SF2 default modulator |
-| (091) Effects 4 Depth (Celeste (Detune) Depth) | :x: |
-| (091) Effects 5 Depth (Phaser Depth) | :x: |
+| (094) Effects 4 Depth (Celeste (Detune) Depth) | :x: |
+| (095) Effects 5 Depth (Phaser Depth) | :x: |
 | (098) NRPN LSB | :heavy_check_mark: [See related table below](#nrpn-control-change-implementation-chart) |
 | (099) NRPN MSB | :heavy_check_mark: [See related table below](#nrpn-control-change-implementation-chart) |
 | (100) RPN LSB | :white_check_mark: [See related table below](#rpn-control-change-implementation-chart) |
