@@ -8,7 +8,7 @@ FluidSynth - a [[SoundFont]] synthesizer
 
 ## SYNOPSIS
 
-fluidsynth [options] [ [[SoundFonts|SoundFont]] ] [ midifiles ] 
+fluidsynth [options] [ [[SoundFonts|SoundFont]] ] [ midifiles ]
 
 ## DESCRIPTION
 
@@ -22,7 +22,7 @@ FluidSynth can also be used to play a list of MIDI files. Simply run FluidSynth 
 fluidsynth -ni soundfont.sf2 midifile1.mid midifile2.mid
 ``` 
 
-Run FluidSynth with the --help option to check for changes in the list of options. 
+Run FluidSynth with the `--help` option to check for changes in the list of options. 
 
 ## OPTIONS
 
@@ -261,35 +261,25 @@ interpc chan num
 
 ### REVERB
 
-reverb [0|1|on|off]
-    
+*Note:* Before FluidSynth 2.0 custom reverb commands existed. Starting with 2.0 users are encouraged to set reverb parameters via the realtime [[FluidSettings]] as described below.
+
+set synth.reverb.active [0|1]
 
 > Turn the reverb on or off 
 
-rev_preset num
-    
 
-> Load preset num into the reverb unit 
-> * num:0         roomsize:0.2        damp:0.0         width:0.5         level:0.9
-> * num:1         roomsize:0.4        damp:0.2         width:0.5         level:0.8
-> * num:2         roomsize:0.6        damp:0.4         width:0.5         level:0.7
-> * num:3         roomsize:0.8        damp:0.7         width:0.5         level:0.6
-> * num:4         roomsize:0.8        damp:1.0         width:0.5         level:0.5
-
-
-rev_setroomsize num
-    
+set synth.reverb.room-size num
 
 > Change reverb room size (i.e the reverb time) in the range [0 to 1.0] (default: 0.2) 
 
-rev_setdamp num
+set synth.reverb.damp num
     
 > Change reverb damping in the range [0.0 to 1.0] (default: 0.0)
 > * When 0.0, no damping.
 > * Between 0.0 and 1.0, higher frequencies have less reverb time than lower frequencies.
 > * When 1.0, all frequencies are damped even if room size is at maximum value.
 
-rev_setwidth num
+set synth.reverb.width num
     
 > Change reverb width in the range [0.0 to 100.0] (default: 0.5)
 
@@ -297,34 +287,31 @@ rev_setwidth num
 > * When 0.0, there is no separation (i.e the output is mono).
 > * When 100.0, the stereo effect is maximum.
 
-rev_setlevel num
+set synth.reverb.level num
     
 > Change reverb output level in the range [0.0 to 1.0] (default: 0.9)
 
 ### CHORUS
 
-chorus [0|1|on|off]
-    
+*Note:* Before FluidSynth 2.0 custom chrous commands existed. Starting with 2.0 users are encouraged to set chrous parameters via the realtime [[FluidSettings]] as described below.
 
-> Turn the chorus on or off 
+set synth.chorus.active [0|1]
 
-cho_set_nr n
-    
+> Turn the chorus on or off
 
-> Use n delay lines (default 3) 
+set synth.chorus.nr n
 
-cho_set_level num
-    
+> Use n delay lines (default 3)
+
+set synth.chorus.level num
 
 > Set output level of each chorus line to num 
 
-cho_set_speed num
-    
+set synth.chorus.speed num
 
 > Set mod speed of chorus to num (Hz) 
 
-cho_set_depth num
-    
+set synth.chorus.depth num
 
 > Set chorus modulation depth to num (ms) 
 
@@ -367,31 +354,21 @@ router_end
 
 #### Router examples
 
-> router_clear  
-
-
-> router_begin note  
-
-
-> router_chan 0 7 0 15  
-
-
-> router_end  
-
+```shell
+router_clear  
+router_begin note  
+router_chan 0 7 0 15  
+router_end  
+```
 
 Will accept only note events from the lower 8 MIDI channels. Regardless of the channel, the synthesizer plays the note on ch 15 (synthchannel=midichannel*0+15). 
 
-> router_begin cc  
-
-
-> router_chan 0 7 0 15  
-
-
-> router_par1 1 1 0 64  
-
-
-> router_end  
-
+```shell
+router_begin cc  
+router_chan 0 7 0 15  
+router_par1 1 1 0 64  
+router_end  
+```
 
 Configures the modulation wheel to act as sustain pedal (transforms CC 1 to CC 64 on the lower 8 MIDI channels, routes to ch 15). 
 
