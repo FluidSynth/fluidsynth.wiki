@@ -1,6 +1,6 @@
 # User Manual
 
-This document has the same layout as the manpage, but it contains links to other pages for more information: [[FluidFeatures]] and [[FluidSettings]]. It may however be not as up to date as the manpage shipped with FluidSynth.
+This document has the same layout as the manpage, but it contains links to other pages for more information: [[FluidFeatures]] and [[FluidSettings]]. It may, however, be not as up to date as the manpage shipped with FluidSynth.
 
 ## NAME
 
@@ -16,7 +16,7 @@ FluidSynth is a real-time MIDI synthesizer based on the [[SoundFont]]&reg; 2 spe
 
 The easiest way to start the synthesizer is to give it a [[SoundFont]] on the command line: `fluidsynth output.sf2`. FluidSynth will load the [[SoundFont]] and read MIDI events from the default MIDI device using the default MIDI driver. Once FluidSynth is running, it reads commands from stdin. There are commands to send MIDI events manually, to load or unload [[SoundFonts|SoundFont]], and so forth. Available commands are [discussed below](#shell-commands). 
 
-FluidSynth can also be used to play a list of MIDI files. Simply run FluidSynth with the [[SoundFont]] and the list of MIDI files to play. In this case you might not want to open the MIDI device to read external events. Use the `-n` option to deactivate MIDI input. You may also want to deactivate the shell causing FluidSynth to quit as soon as all MIDI files have been played. Start FluidSynth with the `-i` option to do so:
+FluidSynth can also be used to play a list of MIDI files. Simply run FluidSynth with the [[SoundFont]] and the list of MIDI files to play. In this case, you might not want to open the MIDI device to read external events. Use the `-n` option to deactivate MIDI input. You may also want to deactivate the shell causing FluidSynth to quit as soon as all MIDI files have been played. Start FluidSynth with the `-i` option to do so:
 
 ```shell
 fluidsynth -ni soundfont.sf2 midifile1.mid midifile2.mid
@@ -169,7 +169,7 @@ All the settings that can be passed with the `-o` flag to FluidSynth are known a
 
 ## SHELL COMMANDS
 
-When starting FluidSynth an interactive shell opens. This section describes most common commands.
+When starting FluidSynth an interactive shell opens. This section describes the most common commands.
 
 ### GENERAL
 
@@ -203,7 +203,7 @@ unload number
 fonts
     
 
-> Lists the current [[SoundFonts]] on the stack 
+> Lists the current [[SoundFonts|SoundFont]] on the stack 
 
 inst number
     
@@ -252,12 +252,12 @@ gain value
 interp num
     
 
-> Choose interpolation method for all channels 
+> Choose the interpolation method for all channels 
 
 interpc chan num
     
 
-> Choose interpolation method for one channel 
+> Choose the interpolation method for one channel 
 
 ### REVERB
 
@@ -293,7 +293,7 @@ set synth.reverb.level num
 
 ### CHORUS
 
-*Note:* Before FluidSynth 2.0 custom chrous commands existed. Starting with 2.0 users are encouraged to set chrous parameters via the realtime [[FluidSettings]] as described below.
+*Note:* Before FluidSynth 2.0 custom chorus commands existed. Starting with 2.0 users are encouraged to set chorus parameters via the realtime [[FluidSettings]] as described below.
 
 set synth.chorus.active [0|1]
 
@@ -374,7 +374,7 @@ Configures the modulation wheel to act as sustain pedal (transforms CC 1 to CC 6
 
 ### LADSPA
 
-LADSPA must be enabled for these commands to work (-o synth.ladspa.active=1). Please also see the [LADSPA documentation](https://github.com/FluidSynth/fluidsynth/blob/master/doc/ladspa.md) for more details on how to use these commands.
+LADSPA must be enabled for these commands to work (`-o synth.ladspa.active=1`). Please also see the [LADSPA documentation](https://github.com/FluidSynth/fluidsynth/blob/master/doc/ladspa.md) for more details on how to use these commands.
 
 ladspa_effect
 > Create a new effect from a LADSPA plugin
@@ -421,4 +421,4 @@ Please check the [AUTHORS](https://github.com/FluidSynth/fluidsynth/blob/master/
 
 ## DISCLAIMER
 
-[SoundFont](R) is a registered trademark of E-mu Systems, Inc. 
+SoundFont® is a registered trademark of E-mu Systems, Inc. 
