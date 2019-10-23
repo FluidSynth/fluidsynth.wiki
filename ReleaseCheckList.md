@@ -16,7 +16,8 @@
 ## Actual release
 
   * Do a clean checkout from git and make a lightweight tag 
-  * Upload tarball to SourceForge?
+  * Wait for CI to complete
+  * attach CI artifact to release
 
 ## Announce the release
 
