@@ -325,7 +325,7 @@ router_default
 router_clear
     
 
-> Deletes all MIDI routing rules. (Please note that deleting all rules means that all events for all types are dropped. Please see the examples below on how to modify only a selected type of event and pass all the rest unchanged.)
+> Deletes all MIDI routing rules. Please note that deleting all rules means that all events for all types are dropped. Please see the examples below on how to modify only a selected type of event and pass all the rest unchanged.
 
 router_begin [note|cc|prog|pbend|cpress|kpress]
     
@@ -367,7 +367,7 @@ router_chan 0 7 0 15
 router_end  
 ```
 
-Will accept only events of type "note" from the lower 8 MIDI channels, all other events of different types or on note events on other channels will be dropped. Regardless of the channel (0-7), the synthesizer plays the note on ch 15 (synthchannel=midichannel*0+15). 
+Will accept only events of type "note" from the lower 8 MIDI channels, all other events of different types or note events on other channels will be dropped. Regardless of the channel (0-7), the synthesizer plays the note on ch 15 (synthchannel=midichannel*0+15). 
 
 ```shell
 router_begin cc  
