@@ -330,7 +330,13 @@ router_clear
 router_begin [note|cc|prog|pbend|cpress|kpress]
     
 
-> Starts a new routing rule for events of the given type. 
+> Starts a new routing rule for events of the given type:
+> - note - note-on and note-off
+> - cc - control change
+> - prog - program change
+> - pbend - pitch bend
+> - cpress - channel pressure (channel aftertouch)
+> - kpress - key pressure (polyphonic aftertouch)
 
 router_chan min max mul add
     
