@@ -325,7 +325,7 @@ router_default
 router_clear
     
 
-> Deletes all MIDI routing rules. 
+> Deletes all MIDI routing rules. (Please note that deleting all rules means that all events for all types are dropped. Please see the examples below on how to modify only a selected type of event and pass all the rest unchanged.)
 
 router_begin [note|cc|prog|pbend|cpress|kpress]
     
@@ -361,7 +361,7 @@ router_chan 0 7 0 15
 router_end  
 ```
 
-Will accept only note events from the lower 8 MIDI channels. Regardless of the channel, the synthesizer plays the note on ch 15 (synthchannel=midichannel*0+15). 
+Will accept only events of type "note" from the lower 8 MIDI channels, all other events of different types or on note events on other channels will be dropped. Regardless of the channel (0-7), the synthesizer plays the note on ch 15 (synthchannel=midichannel*0+15). 
 
 ```shell
 router_begin cc  
@@ -371,6 +371,23 @@ router_end
 ```
 
 Configures the modulation wheel to act as sustain pedal (transforms CC 1 to CC 64 on the lower 8 MIDI channels, routes to ch 15). 
+
+```shell
+router_clear
+
+router_begin note
+router_par2 0 127 0 60
+router_end
+
+router_begin cc
+router_end
+
+router_begin prog
+router_end
+```
+
+This router will only pass note, cc and progam change events. Note events will always have a fixed velocity of 60, cc and prog events are passed on unchanged.
+
 
 ### LADSPA
 
