@@ -1,3 +1,4 @@
+* [2.0.8](#fluidsynth-208)
 * [2.0.7](#fluidsynth-207)
 * [2.0.6](#fluidsynth-206)
 * [2.0.5](#fluidsynth-205)
@@ -7,6 +8,12 @@
 * [2.0.1](#fluidsynth-201)
 * [2.0.0](#fluidsynth-200)
 * [1.1.11 and older](#fluidsynth-1111)
+
+# FluidSynth 2.0.8
+
+* fix incorrect behavior of `fluid_sample_set_sound_data()` (#576, thanks to @swesterfeld)
+* fix voices being mixed incorrectly, causing audible crackle esp. at sample-rates >48kHz (#580)
+* make sure that defining `NDEBUG` disables assertions
 
 # FluidSynth 2.0.7
 
