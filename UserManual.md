@@ -124,9 +124,13 @@ FluidSynth accepts the following options (call FluidSynth with the --help option
 > Define a setting, -o name=value (\"-o help\" to dump current values). See [[FluidSettings]] for details 
 
 -p, --portname=[label]
-    
 
 > Set MIDI port name (alsa_seq, coremidi drivers) 
+
+-q, --quiet
+
+> Do not print welcome message or other informational output. (Windows only: also suppress all log messages lower than PANIC)
+
 
 -R, --reverb
     
