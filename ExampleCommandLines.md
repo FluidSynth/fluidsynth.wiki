@@ -18,7 +18,7 @@ Starts a new fluidsynth instance using ALSA MIDI interface and PulseAudio as out
 fluidsynth -a jack -j -m jack /path/to/some/soundfont.sf2
 ```
 
-Starts a new instance of fluidsynth that uses jack as audio and midi driver. If jackd is not already running, it should be started automatically. The parameter `-j` attempts to automatically connects fluidsynths output to system loudspeakers. Otherwise this must be done manually.
+Starts a new instance of fluidsynth that uses jack as audio and midi driver. If jackd is not already running, it should be started automatically. The parameter `-j` attempts to automatically connect fluidsynths output to system loudspeakers. Otherwise, this must be done manually.
 
 ## fluidsynth on macOSX
 
@@ -48,4 +48,4 @@ fluidsynth -C0 -R0 -r22050 -l -a alsa -o audio.alsa.device=plughw:0 -o synth.pol
 
 If you get problems with unsteady playback or the audio cutting out then try closing all other programs, 
 
-turning off your wireless network and unpluging any network cable. 
+turning off your wireless network and unplugging any network cable. 
