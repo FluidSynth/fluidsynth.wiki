@@ -28,6 +28,16 @@ fluidsynth -a coreaudio -m coremidi /path/to/some/soundfont.sf2
 
 Starts an instance of fluidsynth that uses coreaudio as audio driver and coremidi as midi driver, using the given soundfont. Use a MIDI Patchbay to connect MIDI I/O devices to fluidsynth.
 
+## fluidsynth to STDOUT
+
+```shell
+fluidsynth -T raw -F- -q  /path/to/some/soundfont.sf2 /optional/path/to/some/MIDI.mid | aplay -f cd
+```
+
+Renders RAW audio directly to stdout, allowing to pipe the stream to something else. In the example above, `aplay` is used for playback.
+
+**Note,** that this requires at least fluidsynth 2.1.0 .
+
 ## fluidsynth on NetBooks and low performance computers
 
 First you need to reduce the CPU usage which helps reduce the chances of data under-run which causes the audio cut out. This can be done by turning off the Reverb and Chorus with the flags '-C0 -R0' and also by halving the sample rate with the flag '-r22050'. Changing the sample rate does not work with the alsa hw layer so use the plug layer instead. For example this command line works quite well on a eeePC 901 NetBook. And consider reducing the polyphony count (i.e. number of voices that can be played in parallel) in order to relax memory requirements of fluidsynth.
