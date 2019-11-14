@@ -1,3 +1,4 @@
+* [2.0.9](#fluidsynth-209)
 * [2.0.8](#fluidsynth-208)
 * [2.0.7](#fluidsynth-207)
 * [2.0.6](#fluidsynth-206)
