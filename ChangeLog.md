@@ -9,6 +9,11 @@
 * [2.0.0](#fluidsynth-200)
 * [1.1.11 and older](#fluidsynth-1111)
 
+# FluidSynth 2.0.9
+
+* an implicitly declared function caused a pointer to int truncation in CoreAudio driver (#591)
+* fix a stack-based overflow in CoreAudio driver (#594, thanks to @fkmclane)
+
 # FluidSynth 2.0.8
 
 * fix incorrect behavior of `fluid_sample_set_sound_data()` (#576, thanks to @swesterfeld)
