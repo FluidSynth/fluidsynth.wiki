@@ -51,7 +51,7 @@ A minimal build of fluidsynth has the following requirements:
   * [WaveOut](https://docs.microsoft.com/de-at/windows/win32/directshow/audio-renderer--waveout--filter) - Alternative to DirectSound driver on Windows
   * WinMIDI - MIDI driver on Windows
   * [MidiShare](http://midishare.sourceforge.net) - Cross-platform MIDI environment
-  * [SDL2]](https://www.libsdl.org/) - Cross-platform audio library
+  * [SDL2](https://www.libsdl.org/) - Cross-platform audio library
   * [LASH](http://www.nongnu.org/lash) - LASH Audio Session Handler, session management support for ALSA and Jack applications
   * [LADSPA](http://www.ladspa.org) - Audio plugin architecture (FluidSynth can use LADSPA plugins)
   * Readline - For improved command line editing features in the built-in shell
