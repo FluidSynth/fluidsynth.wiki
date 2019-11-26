@@ -1,5 +1,6 @@
 # Building FluidSynth with CMake
 
+* [Build Requirements](#requirements)
 * [Common Tips for compiling from source](#common-tips-for-compiling-from-source)
 * [Building on Linux](#building-on-linux)
 * [Building with MSYS2 on Windows](#building-with-msys2-on-windows)
@@ -28,6 +29,7 @@ You need CMake 3.1.0 or later to build FluidSynth. However we recommend to use C
 A minimal build of fluidsynth has the following requirements:
 
   * A C compiler. [GCC](http://gcc.gnu.org/) is the primary compiler, including the [MinGW](http://mingw.org) port for Windows, and the [Apple port](http://developer.apple.com/tools/gcc_overview.html) for Mac OSX. MS Visual C is also supported. Technically, _any_ C90 compliant compiler should work.
+  * CMake >= 3.1.0
   * make, gmake, nmake, or an IDE as [MS VisualStudio Express](http://www.microsoft.com/express/), [Eclipse CDT](http://www.eclipse.org/cdt/), [Xcode](http://developer.apple.com/tools/xcode/) and others.
   * [pkg-config](http://pkg-config.freedesktop.org/wiki/) tool.
   * [glib and gthread](http://www.gtk.org) libraries.
@@ -35,18 +37,24 @@ A minimal build of fluidsynth has the following requirements:
 
 <details><summary>Some other libraries can be <strong>optionally</strong> included at build time, providing additional functionality. Click here to view them.</summary><br />
 
-  * [libsndfile](http://www.mega-nerd.com/libsndfile/) - For rendering MIDI to audio files of different formats. Otherwise only rendering to RAW PCM files is supported.
+  * [libsndfile](http://www.mega-nerd.com/libsndfile/) - Allows for rendering MIDI to numerous audio file formats. Otherwise only rendering to RAW PCM files is supported.
+  * [libinstpatch](https://github.com/swami/libinstpatch) - Enables loading of Downloadable Sounds (DLS) files as alternative Soundfont format
   * [JACK](http://jackaudio.org) - Jack Audio Connection Kit, inter-application audio routing found on Linux and Mac OS X
-  * [ALSA](http://www.alsa-project.org) - Modern audio system found on Linux. FluidSynth supports audio output and the ALSA MIDI sequencer
+  * [ALSA](http://www.alsa-project.org) - Modern audio system found on Linux. FluidSynth supports audio output and the ALSA MIDI sequencer.
   * [OSS](http://www.opensound.com) - Open Sound System (the older Unix sound system)
+  * [OpenSLES](https://www.khronos.org/opensles/) - A royalty-free, cross-platform, hardware-accelerated audio API tuned for embedded systems (e.g. Android)
+  * [Oboe](https://github.com/google/oboe) - An audio library for real-time audio apps on Android.
   * [PortAudio](http://www.portaudio.com) - Free, cross-platform, audio I/O library
   * [PulseAudio](http://www.pulseaudio.org) - Linux sound server
   * CoreAudio - Audio system found on Mac OS X
   * DirectSound - Sound drivers found on Windows sytems
-  * [MidiShare](http://midishare.sourceforge.net) - Cross platform MIDI environment
+  * [WaveOut](https://docs.microsoft.com/de-at/windows/win32/directshow/audio-renderer--waveout--filter) - Alternative to DirectSound driver on Windows
+  * WinMIDI - MIDI driver on Windows
+  * [MidiShare](http://midishare.sourceforge.net) - Cross-platform MIDI environment
+  * [SDL2]](https://www.libsdl.org/) - Cross-platform audio library
   * [LASH](http://www.nongnu.org/lash) - LASH Audio Session Handler, session management support for ALSA and Jack applications
   * [LADSPA](http://www.ladspa.org) - Audio plugin architecture (FluidSynth can use LADSPA plugins)
-  * Readline - For improved command line editing features in the built in shell
+  * Readline - For improved command line editing features in the built-in shell
 
 </details>
 
@@ -66,7 +74,7 @@ $ cd build
 $ cmake ..
 ```
 
-The last command (`cmake ..`) can be modified by adding options. Common modifications include e g: 
+The last command (`cmake ..`) can be modified by adding options. Common modifications include e.g.: 
 
   * `-DLIB_SUFFIX=""` - make sure we don't put anything in /lib64, this is needed on 64 bit Debian/Ubuntu platforms 
   * `-DCMAKE_INSTALL_PREFIX=/usr` - this will overwrite instead of override an existing FluidSynth installation 
@@ -94,7 +102,7 @@ The build process usually hides the compiler command lines, to show them:
 $ make VERBOSE=1
 ```
 
-There is a `clean` target, but not a `distclean` one. You should use a build directory different to the source tree. In this case, the `distclean` target would be equivalent to simply removing the build directory. 
+There is a `clean` target, but not a `distclean` one. You should use a build directory different to the source tree (as demonstrated in the command line example above). In this case, the `distclean` target would be equivalent to simply removing the build directory. 
 
 To compile the developer documentation you need [Doxygen](http://www.doxygen.org) installed. Use this command from the root build directory: 
 
