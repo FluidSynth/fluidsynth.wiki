@@ -63,7 +63,7 @@ A minimal build of fluidsynth has the following requirements:
 
 Get the FluidSynth sources [somewhere](Download). 
 
-Execute CMake from the build directory, providing the source directory location and optionally, the build options. There are several ways. 
+First, **execute CMake from the build directory**, providing the source directory location and optionally, the build options. There are several ways. 
 
   * From a command line shell: 
         
@@ -88,7 +88,7 @@ Valid values for boolean (`enable-xxxx`) options: 1, 0, yes, no, on, off.
     * GUI, Qt4 based program, multiplatform: `cmake-gui`
     * GUI, Windows native program: `CMakeSetup.exe`
 
-Finally, **execute the build command**. If you used the Makefiles generator (the default in Linux and other Unix systems) then execute `make`, `gmake` or `mingw32-make`. If you generated a project file, e.g. a MSVS solution, use your IDE to build it.
+Then, **execute the build command**. If you used the Makefiles generator (the default in Linux and other Unix systems) then execute `make`, `gmake` or `mingw32-make`. If you generated a project file, e.g. a MSVS solution, use your IDE to build it.
 
 There are many targets available. To see a complete list of them, type: 
 
@@ -103,6 +103,12 @@ $ make VERBOSE=1
 ```
 
 There is a `clean` target, but not a `distclean` one. You should use a build directory different to the source tree (as demonstrated in the command line example above). In this case, the `distclean` target would be equivalent to simply removing the build directory. 
+
+After fluidsynth has been built successfully, it is recommended to **execute the unit tests**:
+
+```bash
+$ make check
+```
 
 To compile the developer documentation you need [Doxygen](http://www.doxygen.org) installed. Use this command from the root build directory: 
 
