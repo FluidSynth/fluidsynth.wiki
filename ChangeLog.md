@@ -1,3 +1,4 @@
+* [2.1.0](#fluidsynth-210)
 * [2.0.9](#fluidsynth-209)
 * [2.0.8](#fluidsynth-208)
 * [2.0.7](#fluidsynth-207)
@@ -10,10 +11,34 @@
 * [2.0.0](#fluidsynth-200)
 * [1.1.11 and older](#fluidsynth-1111)
 
+# FluidSynth 2.1.0
+
+### New features
+
+* new, less "ringing" reverb engine (#380, thanks to @jjceresa)
+* new, stereophonic chorus engine (#548, thanks to @jjceresa)
+* support for Downloadable Sounds (DLS) files was added (#320, requires [libinstpatch](https://github.com/swami/libinstpatch))
+* improved integrity checking of SoundFont modulators (#467, thanks to @jjceresa)
+* [rendering to stdout is now possible](https://github.com/FluidSynth/fluidsynth/wiki/ExampleCommandLines#fluidsynth-to-stdout) (#553, thanks to @mawe42)
+* the following Audio Drivers have been added:
+  * Oboe (#464, tested on Android, thanks to @atsushieno)
+  * OpenSLES (#464, tested on Android, thanks to @atsushieno)
+  * SDL2 (#478, thanks to @carlo-bramini)
+  * WaveOut (#466, tested on Win98, WinNT4.0, WinXP, thanks to @carlo-bramini)
+* various performance improvements (#543, #545,  #547,  #569,  #573)
+
+### Bug fixes
+
+* generator `modEnvAttack` now has a convex shape according to SoundFont spec (#153)
+* the default `MIDI Pitch Wheel to Initial Pitch` modulator now uses `Fine Tune` as destination generator, allowing it to be overridden by the soundfont designer (#154, thanks to @jjceresa)
+
+
 # FluidSynth 2.0.9
 
 * an implicitly declared function caused a pointer to int truncation in CoreAudio driver (#591)
 * fix a stack-based overflow in CoreAudio driver (#594, thanks to @fkmclane)
+
+_Note that this version mistakenly reports as `2.0.8`._
 
 # FluidSynth 2.0.8
 
