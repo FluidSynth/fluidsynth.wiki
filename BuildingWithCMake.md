@@ -96,7 +96,7 @@ There are many targets available. To see a complete list of them, type:
 $ make help
 ```
 
-The build process usually hides the compiler command lines, to show them: 
+The build process usually hides the compiler command lines. To get a full, verbose build log: 
 
 ```bash
 $ make VERBOSE=1
@@ -122,7 +122,9 @@ If there is an error message while executing CMake, this probably means that a r
 
 If there is an error when executing the build process, after running a flawless CMake configuration process, this means that there may be an error in the source code, or in the build system, or something incompatible in 3rd party libraries.
 
-You can provide feedback and ask for help, by sending a report containing your problem(s) to the FluidSynth development mailing list: http://lists.nongnu.org/mailman/listinfo/fluid-dev
+You can provide feedback and ask for help, by sending a report containing your problem(s) to the FluidSynth development mailing list. Make sure to **provide the CMake output and the full, verbose build log**.
+http://lists.nongnu.org/mailman/listinfo/fluid-dev
+
 
 ## Building on Linux
 
