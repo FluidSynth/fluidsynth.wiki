@@ -28,6 +28,11 @@ Many operating systems already provide a package for FluidSynth. See the graphic
     ```bash
     pacman -S fluidsynth
     ```
+  * Fedora
+    ```bash
+    sudo dnf install fluidsynth
+    ```
+    
 
   * OpenSUSE
     ```bash
