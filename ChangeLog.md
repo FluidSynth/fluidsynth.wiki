@@ -35,7 +35,7 @@
 
 # FluidSynth 2.0.9
 
-* an implicitly declared function caused a pointer to int truncation in CoreAudio driver (#591)
+* an implicitly declared function (regression of 2.0.8) caused a pointer to int truncation in CoreAudio driver (#591)
 * fix a stack-based overflow in CoreAudio driver (#594, thanks to @fkmclane)
 
 _Note that this version mistakenly reports as `2.0.8`._
