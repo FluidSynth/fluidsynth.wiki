@@ -21,7 +21,9 @@ A: The FluidSynth project has so many contributors (and thus copyright holders) 
 
 **Q: What about VST and ASIO?**
 
-A: The VST and ASIO headers are incompatible with LGPL as they forbid redistribution. However it should be possible anyway via dynamic linking (just keep FluidSynth in one library and the headers in another). For VST, nobody has done that yet. Contributions are welcome. For ASIO, you can compile FluidSynth with [PortAudio](http://www.portaudio.com) support, and compile PortAudio with ASIO support. 
+A: VST2 SDK was licensed under a proprietary license that is incompatible with the LGPL. In 2017, Steinberg [published](https://sdk.steinberg.net/viewtopic.php?f=4&t=282) the VST3 SDK with a dual license: proprietary or GPLv3, and now it is [hosted at GitHub](https://github.com/steinbergmedia/vst3sdk). If you use VST3 or other libraries under the GPLv3 license to build FluidSynth, the resulting binaries would be under this license, instead of the LGPL.
+
+The ASIO headers are still incompatible with LGPL as they forbid redistribution. However it should be possible anyway via dynamic linking (just keep FluidSynth in one library and the headers in another). For ASIO, you can compile FluidSynth with [PortAudio](http://www.portaudio.com) support, and compile PortAudio with ASIO support. 
 
 **Q: Can I use FluidSynth to make commercial music?**
 
