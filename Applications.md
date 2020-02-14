@@ -32,10 +32,10 @@
   * [Swami](http://swami.sourceforge.net) - collection of software projects for editing and sharing instruments by Josh Green (also the current maintainer of FluidSynth). 
   * [The Miditzer](https://miditzer.org/) - computer program for PC's that lets you recreate a Wurlitzer Style 216 theater organ. 
   * [TuxGuitar](http://www.tuxguitar.com.ar/) - multi-track guitar tablature editor and player that supports many tablature file formats. 
+  * [ViPiano](https://github.com/Aldrog/harbour-vipiano) - virtual MIDI Piano Keyboard with FluidSynth for Sailfish OS.
   * [VLC](http://www.videolan.org/) - highly portable multimedia player for various audio and video formats. 
   * [VMPK &amp; FluidSynth](http://store.ovi.com/content/210572) - virtual MIDI Piano Keyboard with FluidSynth for MeeGo Harmattan devices (Nokia N9 and N950).
   * [XunScore](https://www.xunscore.cn/index_en.html) - A music notation software.
   * [Z-Maestro](http://www.z-sys.org/products/zmaestro) - Windows application which aims to be similar to Apple Garageband by Zachary Northrup. 
-  * [ViPiano](https://github.com/Aldrog/harbour-vipiano) - virtual MIDI Piano Keyboard with FluidSynth for Sailfish OS.
   
 Feel free to add your application to this page if it uses FluidSynth.
