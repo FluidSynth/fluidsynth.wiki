@@ -36,5 +36,6 @@
   * [VMPK &amp; FluidSynth](http://store.ovi.com/content/210572) - virtual MIDI Piano Keyboard with FluidSynth for MeeGo Harmattan devices (Nokia N9 and N950).
   * [XunScore](https://www.xunscore.cn/index_en.html) - A music notation software.
   * [Z-Maestro](http://www.z-sys.org/products/zmaestro) - Windows application which aims to be similar to Apple Garageband by Zachary Northrup. 
+  * [ViPiano](https://github.com/Aldrog/harbour-vipiano) - virtual MIDI Piano Keyboard with FluidSynth for Sailfish OS.
   
 Feel free to add your application to this page if it uses FluidSynth.
