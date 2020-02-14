@@ -155,7 +155,7 @@ FluidSynth accepts the following options (call FluidSynth with the --help option
 -v, --verbose
     
 
-> Print out verbose messages about midi events 
+> Print out verbose messages about midi events (synth.verbose=1) as well as other debug messages
 
 -V, --version
     
