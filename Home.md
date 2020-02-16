@@ -2,19 +2,19 @@
 
 ## About
 
-**FluidSynth** is a free software synthesizer. Its currently based on the [[SoundFont]] 2 specifications and supports real time MIDI effect controls. It can be used as a shared library for embedding in other applications, can play MIDI files and has a command line shell. Many other applications use FluidSynth for audio synthesis.
+**FluidSynth** is a free software synthesizer. It's based on the [[SoundFont]] 2 specifications and supports real-time MIDI effect controls. It can be used as a shared library for embedding in other applications, can play MIDI files and has a command-line shell. Many other applications use FluidSynth for audio synthesis.
 
 **Features**
 
-  * Cross platform support (Linux, macOS and Windows to name a few)
+  * Cross-platform support (Linux, macOS and Windows to name a few)
   * [[SoundFont]] 2 support
   * [[SoundFont]] 3 support (vorbis-compressed SF2)
   * Realtime effect modulation using [[SoundFont]] 2.01 modulators
   * Playback of MIDI files
   * Shared library which can be used in other programs
-  * Built in command line shell
+  * Built-in command line shell
 
-The [Applications](Applications) page has a growing list of other software which uses FluidSynth. 
+The [Applications](Applications) page has a growing list of other software that uses FluidSynth. 
 
 [[MadeWithFluidSynth]] is a page for users to post links to their Music and Audio creations made with FluidSynth. 
 
@@ -26,9 +26,9 @@ The [[Documentation]] page contains information for both users and developers on
 
 **Applications**
 
-FluidSynth currently has only a command line and shell interface which comes built in. Most users will likely want to use another application which interfaces to FluidSynth and provides a more friendly GUI. 
+FluidSynth currently has only a command line and shell interface which comes built-in. Most users will likely want to use another application which interfaces to FluidSynth and provides a more friendly GUI. 
 
-The [Applications](Applications) page is a list of other applications which use FluidSynth. 
+The [Applications](Applications) page is a list of other applications that use FluidSynth. 
 
 **LICENSE**
 
