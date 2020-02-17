@@ -1,3 +1,4 @@
+* [2.1.1](#fluidsynth-211)
 * [2.1.0](#fluidsynth-210)
 * [2.0.9](#fluidsynth-209)
 * [2.0.8](#fluidsynth-208)
@@ -10,6 +11,16 @@
 * [2.0.1](#fluidsynth-201)
 * [2.0.0](#fluidsynth-200)
 * [1.1.11 and older](#fluidsynth-1111)
+
+# FluidSynth 2.1.1
+
+* a regression introduced in 2.1.0 caused the jack audio driver to not correct a sample-rate mismatch (#607)
+* pkg-config is now being to used to find readline (#606, thanks to @ffontaine)
+* fix various typos in the documentation (#600, thanks to @luzpaz)
+* fix a memory leak in the file renderer
+* fix leaking memory when sequencer clients were not explicitly unregistered (#610)
+* fix a heap-based use-after-free in jack driver (#613)
+* fix the linker possibly not finding libinstpatch (#617, thanks to @realnc)
 
 # FluidSynth 2.1.0
 
