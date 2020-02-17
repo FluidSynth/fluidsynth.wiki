@@ -9,6 +9,7 @@
   * Cross-platform support (Linux, macOS and Windows to name a few)
   * [[SoundFont]] 2 support
   * [[SoundFont]] 3 support (vorbis-compressed SF2)
+  * Limited support for Downloadable Sounds (DLS) Level 1 & 2
   * Realtime effect modulation using [[SoundFont]] 2.01 modulators
   * Playback of MIDI files
   * Shared library which can be used in other programs
