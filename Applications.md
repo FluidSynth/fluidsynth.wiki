@@ -14,7 +14,8 @@
   * [Gluid](http://herewe.servebeer.com/gluid/) - mini FluidSynth front end for the system tray.
   * [jOrgan](http://jorgan.sourceforge.net/) - java virtual organ utilizing FluidSynth for pipe sound generation.  
   * [juicysfplugin](https://github.com/Birch-san/juicysfplugin) - macOS AU/VST plugin + standalone app for rendering MIDI input through soundfont. JUCE framework.  
-  * [KMid](http://kmid2.sourceforge.net/) - featured KDE4 MIDI/karaoke player. 
+  * [KMid](http://kmid2.sourceforge.net/) - featured KDE4 MIDI/karaoke player.
+  * [LilypondToBandVideoConverter](https://github.com/prof-spock/LilypondToBandVideoConverter): a generator for notation backing track videos from lilypond files orchestrating lilypond, fluidsynth, sox and ffmpeg.
   * [LMMS](http://github.com/LMMS) - free and open-source cross-platform digital audio workstation.
   * [MidiEditor](http://midieditor.sourceforge.net/) - midi editor for Linux. 
   * [MidiGurdy](http://github.com/midigurdy/) - Electronic musical instrument (hurdy-gurdy) using FluidSynth as internal synthesizer
