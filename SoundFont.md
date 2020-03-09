@@ -5,10 +5,17 @@ If you just need to play General Midi files, these SoundFonts are known to work 
   * [S. Christian Collins GeneralUser GS](http://www.schristiancollins.com/generaluser.php) - 30 MB 
   * [Fluid (R3) General MIDI SoundFont (GM)](http://packages.debian.org/fluid-soundfont-gm) - 140 MB 
 
-### Soundfont Databases
+### Soundfont Resources
 
-  * [Hammersound](http://www.hammersound.net/) - A nice resource for downloading free SoundFont instrument files. 
-  * [ResonanceDB](http://sounds.resonance.org/) (Currently down, until a new hosting location is found) 
+  * [Hammersound](http://www.hammersound.net/) - A nice resource for downloading free SoundFont instrument files.
+  * [Magic Sound Font, version 2.0](http://www.personalcopy.com/sfarkfonts1.htm) (68 MB)
+  * [Arachno SoundFont, version 1.0](http://www.arachnosoft.com/main/download.php?id=soundfont-sf2) (148MB)
+  * [TimGM6mb](http://sourceforge.net/p/mscore/code/HEAD/tree/trunk/mscore/share/sound/TimGM6mb.sf2?format=raw) (6 MB)
+  * [MuseScore_General.sf2](ftp://ftp.osuosl.org/pub/musescore/soundfont/MuseScore_General/MuseScore_General.sf2) (208 MB)
+  * [Timbres Of Heaven GM_GS_XG_SFX V 3.4](http://midkar.com/soundfonts/) (246 MB)
+  * [Sonatina Symphonic Orchestra](http://ftp.osuosl.org/pub/musescore/soundfont/Sonatina_Symphonic_Orchestra_SF2.zip) (503 MB uncompressed)
+  * [Aegean Symphonic Orchestra v2.5 universal](https://sites.google.com/view/hed-sounds/aegean-symphonic-orchestra) (350 MB)
+  * [Salamander C5 Light](https://sites.google.com/view/hed-sounds/salamander-c5-light) (25 MB)
 
 ### SoundFont editors
 
