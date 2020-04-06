@@ -8,7 +8,6 @@
   * Update the android build scripts to use the new version
   * Make sure changelog of [API doc](http://www.fluidsynth.org/api) is up-to-date
   * Make sure version of API doc is correct
-  * _Document DLS Support!_
   * Update man page with any new command line or settings options
   * Generate new Doxyfile
   * `git merge 2.0.x` (into master)
