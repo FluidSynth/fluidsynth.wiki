@@ -5,7 +5,7 @@ This is a list of MIDI events that fluidsynth handles by default. That "handling
 
 :heavy_check_mark: Implemented according to MIDI or SoundFont spec and usable by default
 
-:white_check_mark: Partially or customly or implemented and usable by default
+:white_check_mark: Partially or customly implemented and usable by default
 
 :warning: Requires special setup of fluidsynth to be usable by default
 
