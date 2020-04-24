@@ -12,6 +12,7 @@
   * [FluidSynthGUI](http://vkiller2k.users.sourceforge.net/devprojects/FluidSynthGUI/main.php) - windows software sampler based on FluidSynth engine. Select your midi input device, assign sound fonts to channels, and play! 
   * [fluidXtra](http://www.schmittmachine.com/fluidXtra.html) - Xtra (Adobe Director plugin) providing FluidSynth and more to Director (MacOSX and Windows), by Antoine Schmitt. 
   * [Gluid](http://herewe.servebeer.com/gluid/) - mini FluidSynth front end for the system tray.
+  * [Hachiko](https://github.com/duangsuse-valid-projects/Hachiko) - A tool creating pitch timeline from keystroke.
   * [jOrgan](http://jorgan.sourceforge.net/) - java virtual organ utilizing FluidSynth for pipe sound generation.  
   * [juicysfplugin](https://github.com/Birch-san/juicysfplugin) - macOS AU/VST plugin + standalone app for rendering MIDI input through soundfont. JUCE framework.  
   * [KMid](http://kmid2.sourceforge.net/) - featured KDE4 MIDI/karaoke player.
@@ -37,7 +38,6 @@
   * [VLC](http://www.videolan.org/) - highly portable multimedia player for various audio and video formats. 
   * [VMPK &amp; FluidSynth](http://store.ovi.com/content/210572) - virtual MIDI Piano Keyboard with FluidSynth for MeeGo Harmattan devices (Nokia N9 and N950).
   * [XunScore](https://www.xunscore.cn/index_en.html) - A music notation software.
-  * [Z-Maestro](http://www.z-sys.org/products/zmaestro) - Windows application which aims to be similar to Apple Garageband by Zachary Northrup. 
-  * [Hachiko](https://github.com/duangsuse-valid-projects/Hachiko) - A tool creating pitch timeline from keystroke
+  * [Z-Maestro](http://www.z-sys.org/products/zmaestro) - Windows application which aims to be similar to Apple Garageband by Zachary Northrup.
 
 Feel free to add your application to this page if it uses FluidSynth.
