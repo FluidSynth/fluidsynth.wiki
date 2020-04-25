@@ -1,3 +1,4 @@
+* [2.1.2](#fluidsynth-212)
 * [2.1.1](#fluidsynth-211)
 * [2.1.0](#fluidsynth-210)
 * [2.0.9](#fluidsynth-209)
@@ -11,6 +12,13 @@
 * [2.0.1](#fluidsynth-201)
 * [2.0.0](#fluidsynth-200)
 * [1.1.11 and older](#fluidsynth-1111)
+
+# FluidSynth 2.1.2
+
+* fluidsynth now exits with error when user-provided command-line arguments are out-of-range (#623)
+* add verbose error logging to opensles and oboe drivers (#627)
+* fix a memory leak in oboe driver (#626)
+* fix a NULL dereference in the fluidsynth commandline program
 
 # FluidSynth 2.1.1
 
