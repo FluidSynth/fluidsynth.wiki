@@ -1,3 +1,4 @@
+* [2.1.3](#fluidsynth-213)
 * [2.1.2](#fluidsynth-212)
 * [2.1.1](#fluidsynth-211)
 * [2.1.0](#fluidsynth-210)
@@ -12,6 +13,16 @@
 * [2.0.1](#fluidsynth-201)
 * [2.0.0](#fluidsynth-200)
 * [1.1.11 and older](#fluidsynth-1111)
+
+# FluidSynth 2.1.3
+
+* fix a cross-compilation failure from Win32 to WinARM (#630)
+* fix issues while `fluid_player` is seeking (#634, #646)
+* fix a NULL pointer dereference if `synth.dynamic-sample-loading` is enabled (#635)
+* fix a NULL pointer dereference in `delete_rvoice_mixer_threads()` (#640)
+* fix a NULL pointer dereference in the soundfont loader (#647, thanks to @jjceresa)
+* fix dsound driver playing garbage when terminating fluidsynth (#642, thanks to @jjceresa)
+* avoid memory leaks when using libinstpatch (#643)
 
 # FluidSynth 2.1.2
 
