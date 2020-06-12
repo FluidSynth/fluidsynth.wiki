@@ -44,7 +44,7 @@ The SM24 sub-chunk used in SF2 to store the lower byte of 24-bit samples is
 unused and left empty.
 
 As the SMPL sub-chunk can only contain compressed byte streams, there is no
-need to add the minimum 64 zero-valued sample data points required after each sample in
+need to add the minimum 46 zero-valued sample data points required after each sample in
 a SF2 file.
 
 The length of the SMPL sub-chunk is no longer required to be a multiple of two.
