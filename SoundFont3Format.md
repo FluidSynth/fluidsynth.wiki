@@ -7,20 +7,21 @@ their bundled Soundfont(s) by enabling support for Ogg Vorbis compressed
 samples.
 
 Support for SF3 has since been incorporated into many other SoundFont software
-packages, for example Polyphone, Swami, Qsynth, FluidSynth and other software
+packages, for example Polyphone, Swami, Qsynth, FluidSynth, and other software
 synthesizers. As there was no official specification available, the inner workings
 and output of the sf3convert utility from
 [musescore/sftools](https://github.com/musescore/sftools) can be seen as the
 most official source of truth regarding this format.
 
-This RFC is meant to be the start of an "official unofficial" specification of
-the SF3 format and the basis for further expansion (like adding additional encoder
+This RFC is meant to be the start of an "official" specification of
+the unofficial SF3 format and the basis for further expansion (like adding additional encoder
 support, e.g. FLAC or Opus).
 
-Comments, suggestions and any other feedback is very welcome!
+Since SF3 is intended as an _extension_, much effort has been taken to remain backward compatibility to SF2 whenever applicable.
 
-Please note: This document only explains the differences of SF3 compared to the [official SF2 specification](http://freepats.zenvoid.org/sf2/sfspec24.pdf). It
-assumes that the reader is familiar with the SoundFont 2 file structure.
+Comments, suggestions and any other feedback are very welcome!
+
+Please note: This document only explains the differences of SF3 compared to the [official SF2 specification](http://freepats.zenvoid.org/sf2/sfspec24.pdf). It assumes that the reader is familiar with the SoundFont 2 file structure.
 
 
 ## File identification
@@ -30,51 +31,54 @@ SF3 files use major version 3 in the *ifil sub-chunk*:
 sfVersionTag.wMajor = 3;
 ```
 
-## Individually compressed samples
-
-All samples in an SF3 file MUST BE Ogg Vorbis compressed, there is no support
-for mixing uncompressed (SF2) and compressed (SF3) samples.  Only single
-channel (mono) 16-bit sample data is supported.
-
-Each sample is compressed individually by the Ogg Vorbis encoder. The resulting
-byte streams of all encoded samples are written to the SMPL sub-chunk, where
-SF2 normally stores the uncompressed 16-bit sample words.
-
-The SM24 sub-chunk used in SF2 to store the lower byte of 24-bit samples is
-unused and left empty.
-
-As the SMPL sub-chunk can only contain compressed byte streams, there is no
-need to add the minimum 46 zero-valued sample data points required after each sample in
-a SF2 file.
-
-The length of the SMPL sub-chunk is no longer required to be a multiple of two.
-
-
-## Changed interpretation of sample data index fields in SHDR
-
-The interpretation of the four sample data index fields (dwStart, dwEnd,
-dwStartloop and dwEndloop) in the SHDR sub-chunk is changed:
-
-`dwStart` and `dwEnd` now point to the first and last byte of the compressed
-byte stream relative to the beginning of the SMPL sub-chunk. Please note the
-change of semantics here: where SF2 used these fields as word indices, SF3
-treats them as byte indices instead. And `dwEnd` now points to the last byte in
-the compressed data stream, not to the first zero-value sample data point after
-the sample data as in SF2.
-  
-`dwStartloop` and `dwEndloop` now specify loop points relative to the start of
-the individual uncompressed sample data, in sample data points (words).
-
-
 ## Additional flag for sfSampleType field in SHDR
 
-Bit 4 of the sfSampleType field is used to indicate an Ogg Vorbis compressed sample. All
-Ogg Vorbis compressed samples MUST have this bit set in the sfSampleType field of the SHDR:
+Bit 4 of the `sfSampleType` field is used to indicate a compressed sample.
+
 ```
 sfSampleType |= 0x10;
 ```
 
+The flag does not necessarily indicate OGG Vorbis compression! It rather indicates that the sample has received _any_ kind of encoding/compression. It is up to the application to identify the encoding when decompressing the sample. If the compressed sample is invalid the implementation is encouraged to reject all instruments that make use of this sample.
+
+A sample becomes invalid if any of the following condition applies:
+
+* The type of compression or encoding is unknown.
+* The type of compression or encoding is not supported.
+* The compression or encoding is recognized to be broken
+* The compressed sample is not a mono sample (i.e. has a channel count != 1)
+* The bit depth of the compressed sample is neither 16 bits nor 8 bits.
+
+## Breaking Change: Interpretation of sample data index fields in SHDR
+
+If the `0x10` flag in `sfSampleType` set, the interpretation of the four sample data index fields (`dwStart`, `dwEnd`,
+`dwStartloop` and `dwEndloop`) in the SHDR sub-chunk has changed:
+
+* `dwStart` points to the first byte of the compressed byte stream, relative to the beginning of the SMPL sub-chunk.
+* And `dwEnd` points to the last byte in the compressed data stream (not to the first zero-value sample data point after the sample data as in SF2).
+* `dwStartloop` and `dwEndloop` specify loop points relative to the start of the individual uncompressed sample data, in sample data points (words).
+
+If the `0x10` flag is not set, the rules of the SF2 spec apply.
+
+
+## Individually compressed samples
+
+Mixed sample compression is supported! I.e. there may be regular uncompressed SF2 samples as well any number of differently compressed samples.
+
+It's worth noting that each sample is compressed individually (e.g. by the Ogg Vorbis encoder). The resulting
+byte streams of all encoded samples are written to the SMPL sub-chunk. The SMPL chunk however may also contain little-endian PCM samples.
+
+For compressed byte streams, it is not necessary to add the minimum 46 zero-valued sample data points required after each sample.
+
+The length of the SMPL sub-chunk is no longer required to be a multiple of two.
+
+## 24-bit PCM samples
+
+The basic logic of the 24-bit support brought by the 2.04 spec remains unchanged. That means, the SM24 sub-chunk may still contain the least significant byte counterpart for every PCM sample. However, compressed samples do not make use of the SM24 chunk.
+That is, if a SM24 chunk is present, its respective byte counterparts to the compressed byte stream as stored in the SMPL chunk remain unused. Implementations are encouraged to zero-pad those unused bytes in the SM24 chunk. Since that kind of zero padding unnecessarily increases the file size though, which is clearly against the initial intention of Werner Schweer, SoundFont Editors may alternatively store all PCM samples first, then the encoded samples in the SMPL chunk. That way, the size of the SM24 chunk can be kept at the absolute required minimum.
+
+The SM24 size constraint, as required by the SF2 spec, no longer applies.
 
 ## Sample Links are not supported
 
-SF3 files do not contain sample link information in SHDR (wSampleLink left at 0).
+SF3 files do not contain sample link information in SHDR (`wSampleLink` left at 0).
