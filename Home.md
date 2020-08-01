@@ -12,6 +12,7 @@
   * Realtime effect modulation using [[SoundFont]] 2.01 modulators
   * Limited support for Downloadable Sounds (DLS) Level 1 & 2
   * Playback of MIDI files
+  * Audio files rendering from MIDI file
   * Shared library which can be used in other programs
   * Built-in command line shell
 
