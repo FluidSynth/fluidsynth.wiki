@@ -53,7 +53,7 @@ The SoundFont format was originally created by Creative Labs and EMU Systems and
 
   * [Wikipedia SoundFont page](http://en.wikipedia.org/wiki/SoundFont) - Good overview of SoundFont format and other resources.
   * [Soundfont 2.1 application note](http://freepats.zenvoid.org/sf2/sfapp21.pdf) - PDF document describing fundamental SoundFont concepts.
-    (should be read first as an overview before diving in specification(http://freepats.zenvoid.org/sf2/sfspec24.pdf)).
+    (should be read first as an overview before diving in [SoundFont 2.4 specification](http://freepats.zenvoid.org/sf2/sfspec24.pdf)).
   * [SoundFont 2.4 specification](http://freepats.zenvoid.org/sf2/sfspec24.pdf) - PDF document describing SoundFont format technical details.
   * The MIDI Manufacturers Association has a standard called [Downloadable
   Sounds (DLS)](http://www.midi.org/about-midi/dls/abtdls.htm) that closely resembles the Soundfont Specifications.
