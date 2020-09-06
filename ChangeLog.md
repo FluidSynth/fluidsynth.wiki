@@ -1,3 +1,5 @@
+* [2.1.5](#fluidsynth-215)
+* [2.1.4](#fluidsynth-214)
 * [2.1.3](#fluidsynth-213)
 * [2.1.2](#fluidsynth-212)
 * [2.1.1](#fluidsynth-211)
@@ -13,6 +15,19 @@
 * [2.0.1](#fluidsynth-201)
 * [2.0.0](#fluidsynth-200)
 * [1.1.11 and older](#fluidsynth-1111)
+
+# FluidSynth 2.1.5
+
+* loading DLS may have failed in certain setup environments (#666)
+* fix a build failure with GCC 4.8 (#661, thanks to @ffontaine)
+
+# FluidSynth 2.1.4
+
+* fix an uninitialized memory access possibly triggering an FPE trap
+* fix several regressions introduced in 2.1.3:
+  * `fluid_synth_start()` failed for DLS-presets
+  * fix a NULL dereference in jack driver
+  * fix a stack-based overflow when creating the synth
 
 # FluidSynth 2.1.3
 
