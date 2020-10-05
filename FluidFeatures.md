@@ -3,6 +3,8 @@ This is a list of MIDI events that fluidsynth handles by default. That "handling
 **Note:** In order to control even more aspects of the sound synthesis (e.g. ADSR, low pass filter cutoff & resonance, reverb 
  & chorus amount) SoundFont modulators must be used!
 
+#### Legend
+
 :heavy_check_mark: Implemented according to MIDI or SoundFont spec and usable by default
 
 :white_check_mark: Partially or customly implemented and usable by default
@@ -33,7 +35,7 @@ This is a list of MIDI events that fluidsynth handles by default. That "handling
 | (001) Modulation Wheel        | :heavy_check_mark: SF2 default modulator |
 | (002) Breath Controller  | :warning: Usable in _breathmode_, see [PolyMono documentation](https://github.com/FluidSynth/fluidsynth/raw/master/doc/polymono/FluidPolyMono-0004.pdf)  |
 | (004) Foot Controller | :x: |
-| (005) Portamento Time | :heavy_check_mark: MSB and LSB, see [PolyMono documentation](https://github.com/FluidSynth/fluidsynth/raw/master/doc/polymono/FluidPolyMono-0004.pdf) |
+| (005) Portamento Time | :white_check_mark: MSB and LSB, see [PolyMono documentation](https://github.com/FluidSynth/fluidsynth/raw/master/doc/polymono/FluidPolyMono-0004.pdf) |
 | (006) Data Entry | :heavy_check_mark: MSB and LSB. |
 | (007) Channel Volume | :heavy_check_mark: SF2 default modulator |
 | (008) Balance | :white_check_mark: *non-standard* SF2 modulator |
