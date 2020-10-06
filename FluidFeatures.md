@@ -40,20 +40,20 @@ Thus you cannot expect that fluidsynth behaves in a certain way (which you e.g. 
 | (001) Modulation Wheel        | :heavy_check_mark: SF2 default modulator |
 | (002) Breath Controller  | :warning: Usable in _breathmode_, see [PolyMono documentation](https://github.com/FluidSynth/fluidsynth/raw/master/doc/polymono/FluidPolyMono-0004.pdf)  |
 | (004) Foot Controller | :x: |
-| (005) Portamento Time | :white_check_mark: MSB and LSB, see [PolyMono documentation](https://github.com/FluidSynth/fluidsynth/raw/master/doc/polymono/FluidPolyMono-0004.pdf) |
-| (006) Data Entry | :heavy_check_mark: MSB and LSB. |
+| (005) Portamento Time | :heavy_check_mark: MSB and LSB (14-bit value!), see [PolyMono documentation](https://github.com/FluidSynth/fluidsynth/raw/master/doc/polymono/FluidPolyMono-0004.pdf) |
+| (006) Data Entry | :heavy_check_mark: MSB and LSB (14-bit value!). |
 | (007) Channel Volume | :heavy_check_mark: SF2 default modulator |
 | (008) Balance | :white_check_mark: *non-standard* SF2 modulator |
 | (010) Pan | :heavy_check_mark: SF2 default modulator |
 | (011) Expression | :heavy_check_mark: SF2 default modulator |
 | (064) Sustain Pedal | :heavy_check_mark: See [Sostenuto documentation](https://github.com/FluidSynth/fluidsynth/raw/master/doc/FluidSostenuto-005.pdf) |
-| (065) Portamento Switch | :white_check_mark: See [PolyMono documentation](https://github.com/FluidSynth/fluidsynth/raw/master/doc/polymono/FluidPolyMono-0004.pdf) |
+| (065) Portamento Switch | :heavy_check_mark: See [PolyMono documentation](https://github.com/FluidSynth/fluidsynth/raw/master/doc/polymono/FluidPolyMono-0004.pdf) |
 | (066) Sostenuto Pedal | :heavy_check_mark: See [Sostenuto documentation](https://github.com/FluidSynth/fluidsynth/raw/master/doc/FluidSostenuto-005.pdf) |
-| (068) Legato Switch | :white_check_mark: See [PolyMono documentation](https://github.com/FluidSynth/fluidsynth/raw/master/doc/polymono/FluidPolyMono-0004.pdf) |
+| (068) Legato Switch | :heavy_check_mark: See [PolyMono documentation](https://github.com/FluidSynth/fluidsynth/raw/master/doc/polymono/FluidPolyMono-0004.pdf) |
 | (072) Sound Controller 3 (default: Release Time) | :x: |
 | (073) Sound Controller 4 (default: Attack Time) | :x: |
 | (074) Sound Controller 5 (default: Brightness) | :x: |
-| (084) Portamento Control (PTC) | :white_check_mark: See [PolyMono documentation](https://github.com/FluidSynth/fluidsynth/raw/master/doc/polymono/FluidPolyMono-0004.pdf) |
+| (084) Portamento Control (PTC) | :heavy_check_mark: See [PolyMono documentation](https://github.com/FluidSynth/fluidsynth/raw/master/doc/polymono/FluidPolyMono-0004.pdf) |
 | (091) Effects 1 Depth (Reverb Send Level) | :heavy_check_mark: SF2 default modulator |
 | (092) Effects 2 Depth (Tremolo Depth) | :x: |
 | (093) Effects 3 Depth (Chorus Send Level) | :heavy_check_mark: SF2 default modulator |
