@@ -1,7 +1,12 @@
-This is a list of MIDI events that fluidsynth handles by default. That "handling" is either given by the General MIDI standard or the [[SoundFont]] spec. Thus you cannot expect that fluidsynth behaves in a certain way (which you e.g. know from other synths) just because you send some CCs.
+This is a list of MIDI events that fluidsynth handles by default. That "handling" is either given by
+
+* a decisive explanation in the [[SoundFont]] spec, or
+* a (vague) description of the General MIDI standard.
+
+Thus you cannot expect that fluidsynth behaves in a certain way (which you e.g. know from other synths) just because you send some CCs.
 
 **Note:** In order to control even more aspects of the sound synthesis (e.g. ADSR, low pass filter cutoff & resonance, reverb 
- & chorus amount) SoundFont modulators must be used!
+ & chorus amount) **SoundFont modulators** must be used! Either define them in the SoundFont file itself (as ought to be by the spec) or use fluidsynth's API for manipulating default modulators (see `fluid_synth_add_default_mod()` and `fluid_synth_remove_default_mod()` resp.).
 
 #### Legend
 
