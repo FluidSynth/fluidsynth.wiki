@@ -19,7 +19,7 @@ If you just need to play General Midi files, these SoundFonts are known to work 
 
 ### SoundFont editors
 
-- Project **SWAMI** by Josh Green (Linux), http://www.swamiproject.org/
+- Project **SWAMI** by Josh Green (Win, Linux, MacOS), http://www.swamiproject.org/
 
 - **Polyphone**, http://polyphone-soundfonts.com/en/
 
