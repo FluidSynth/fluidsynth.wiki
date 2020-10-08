@@ -16,7 +16,7 @@ Thus you cannot expect that fluidsynth behaves in a certain way (which you e.g. 
 
 :warning: Requires special setup of fluidsynth to be usable by default
 
-:x: Not handled by default, but usable via SoundFont modulators
+:x: Not handled by default, but usable via custom SoundFont modulators
 
 ## MIDI Message Implementation Chart
 
