@@ -1,5 +1,7 @@
 
-This page demonstrates how to cross-compile the upstream version of fluidsynth for Android, along with all the dependencies that fluidsynth requires. Other users have taken shortcuts by custom modifications to fluidsynths code base that we do not officially support.
+This page demonstrates how to cross-compile the upstream version of fluidsynth for Android, along with **all the dependencies** that fluidsynth requires. Other users have taken shortcuts by custom modifications to fluidsynths code base that we do not officially support.
+
+You may find more information about Fluidsynth on Android [in the /doc folder](https://github.com/FluidSynth/fluidsynth/tree/master/doc/android).
 
 ## Preface
 
