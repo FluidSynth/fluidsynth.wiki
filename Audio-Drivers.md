@@ -23,7 +23,7 @@ platform and FluidSynth version, but also on which driver libraries where availa
 | pulseaudio | PulseAudio               | Linux                                    | No                   |
 | sdl2       | Simple DirectMedia Layer | Linux, Windows, macOS, iOS, Android, ... | No                   |
 | sndman     | Sound Manager            | Classic Mac OS                           | No                   |
-| waveout    | WaveOut                  | Windows                                  | No                   |
+| waveout    | WaveOut                  | Windows                                  | Yes                  |
 
 
 *Multi-Channel Output*: Drivers with multi-channel output support can output more than one stereo pair of audio channels.
