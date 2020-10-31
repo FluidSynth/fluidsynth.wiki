@@ -13,6 +13,7 @@
   * #### For users
     * [[GettingStarted]]
     * [[ExampleCommandLines]]
+    * [[Audio Drivers]]
     * [[UserManual]]
     * [[FluidSettings]]
     * [[FluidFeatures]]
