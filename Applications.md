@@ -26,6 +26,7 @@
   * [MonAMI](http://monami.sourceforge.net/) - universal sensor framework, with a FluidSynth reporting plugin. 
   * [MusE](http://lmuse.sourceforge.net) - Linux Music Editor by Werner Schweer, a multi-track sequencer and audio application. 
   * [MuseScore](http://musescore.org/) - free music composition &amp; notation software. 
+  * [mt32-pi](https://github.com/dwhinham/mt32-pi) - a baremetal kernel for the Raspberry Pi that turns it into a MIDI synthesizer, based on Munt and FluidSynth.
   * [PianoBooster ](http://pianobooster.sourceforge.net/) - MIDI File Player that teaches you how to play the piano. 
   * [pygame](http://www.pygame.org/) - multi media library for the python language. Uses fluidsynth to play midi music, mostly on linux.
   * [Radium](http://users.notam02.no/~kjetism/radium) - music editor inspired by the tracker interface.
