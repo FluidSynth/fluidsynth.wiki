@@ -1,5 +1,7 @@
 ### List of applications using FluidSynth
 
+Feel free to add your application to this page if it *uses* FluidSynth. For music or or other audio created *with* FluidSynth, please see the [MakeWithFluidSynth] page.
+
   * [aisings.com](http://aisings.com) - automatic AI based music generation site that pulls influence from example music.
   * [ANMP](https://www.github.com/derselbst/ANMP) - multi-channel, loop-able video game music player for audiophiles and nerds
   * [Ardour](https://ardour.org) - DAW, comes bundled with [a-fluidsynth](https://github.com/Ardour/ardour/tree/master/libs/plugins/a-fluidsynth.lv2) LV2 plugin.
@@ -43,4 +45,3 @@
   * [XunScore](https://www.xunscore.cn/index_en.html) - A music notation software.
   * [Z-Maestro](http://www.z-sys.org/products/zmaestro) - Windows application which aims to be similar to Apple Garageband by Zachary Northrup.
 
-Feel free to add your application to this page if it uses FluidSynth.
