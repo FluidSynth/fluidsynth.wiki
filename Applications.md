@@ -1,6 +1,6 @@
 ### List of applications using FluidSynth
 
-Feel free to add your application to this page if it *uses* FluidSynth. For music or or other audio created *with* FluidSynth, please see the [MakeWithFluidSynth] page.
+Feel free to add your application to this page if it *uses* FluidSynth. For music or or other audio created *with* FluidSynth, please see the [[MadeWithFluidSynth]] page.
 
   * [aisings.com](http://aisings.com) - automatic AI based music generation site that pulls influence from example music.
   * [ANMP](https://www.github.com/derselbst/ANMP) - multi-channel, loop-able video game music player for audiophiles and nerds
