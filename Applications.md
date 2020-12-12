@@ -31,7 +31,7 @@
   * [Radium](http://users.notam02.no/~kjetism/radium) - music editor inspired by the tracker interface.
   * [QSynth](http://qsynth.sourceforge.net) - Qt front end for FluidSynth brought to you by Rui Capela. 
   * [Quote2Note](https://github.com/llang629/quote2note) - Translates stock quotes into musical notes. 
-  * [ScoreDate](http://www.mindmatter.it/scoredate/) - open source software written in Java that helps musicians to learn music reading and ear training. 
+  * [ScoreDate](https://github.com/shlomiv/ScoreDate) - open source software written in Java that helps musicians to learn music reading and ear training. 
   * [ScummVM](http://www.scummvm.org/) - program which allows you to run certain classic graphical point-and-click adventure games. 
   * [SoundFont-Midi-Player](https://play.google.com/store/apps/details?id=org.greh.soundfontmidiplayer) - Android MIDI player app with fast switching of SoundFont files. 
   * [Swami](http://swami.sourceforge.net) - collection of software projects for editing and sharing instruments by Josh Green (also the current maintainer of FluidSynth). 
