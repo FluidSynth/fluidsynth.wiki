@@ -34,7 +34,7 @@
   * [ScoreDate](https://github.com/shlomiv/ScoreDate) - open source software written in Java that helps musicians to learn music reading and ear training. 
   * [ScummVM](http://www.scummvm.org/) - program which allows you to run certain classic graphical point-and-click adventure games. 
   * [SoundFont-Midi-Player](https://play.google.com/store/apps/details?id=org.greh.soundfontmidiplayer) - Android MIDI player app with fast switching of SoundFont files. 
-  * [Swami](http://swami.sourceforge.net) - collection of software projects for editing and sharing instruments by Josh Green (also the current maintainer of FluidSynth). 
+  * [Swami](https://github.com/swami/swami) - collection of software projects for editing and sharing instruments by Josh Green. 
   * [The Miditzer](https://miditzer.org/) - computer program for PC's that lets you recreate a Wurlitzer Style 216 theater organ. 
   * [TuxGuitar](http://www.tuxguitar.com.ar/) - multi-track guitar tablature editor and player that supports many tablature file formats. 
   * [ViPiano](https://github.com/Aldrog/harbour-vipiano) - virtual MIDI Piano Keyboard with FluidSynth for Sailfish OS.
