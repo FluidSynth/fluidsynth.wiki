@@ -8,7 +8,6 @@
   * [Beeano Midi](http://beeanomidi.com) - MIDI player and converter for Windows.
   * [Denemo](http://www.denemo.org) - front end for [LilyPond](http:///www.lilypond.org) music typesetter. 
   * [eplayOrgan](https://midimusic.github.io) - Windows, Mac and Linux multipurpose organ.
-  * [fluid~](http://www.footils.org/cgi-bin/cms/?show_article=17) - SoundFont external for Pd and Max/MSP by Frank Barknecht (is now distributed with FluidSynth). 
   * [FluidGUI](http://fluidgui.sourceforge.net/) - graphical front end for FluidSynth by Ken Ellinwood.
   * [FluidPatcher](https://github.com/albedozero/fluidpatcher) - A Python wrapper combining instrument settings, router rules, etc. into patches. Useful for performance or creating unique sound combinations.
   * [FluidPi](https://github.com/MarquisdeGeek/FluidPi) - Headless synth for Raspberry Pi. So minimal it works from console, controlled using a web server written in bash! 
