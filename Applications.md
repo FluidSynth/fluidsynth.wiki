@@ -3,7 +3,8 @@
   * [aisings.com](http://aisings.com) - automatic AI based music generation site that pulls influence from example music.
   * [ANMP](https://www.github.com/derselbst/ANMP) - multi-channel, loop-able video game music player for audiophiles and nerds
   * [Ardour](https://ardour.org) - DAW, comes bundled with [a-fluidsynth](https://github.com/Ardour/ardour/tree/master/libs/plugins/a-fluidsynth.lv2) LV2 plugin.
-  * [Audacious](https://audacious-media-player.org/) - Open source audio player for Linux, BSD derivatives and Microsoft Windows. 
+  * [Audacious](https://audacious-media-player.org/) - Open source audio player for Linux, BSD derivatives and Microsoft Windows.
+  * <https://beatscratch.io> - BeatScratch uses FluidSynth for playback on Android.
   * [Beeano Midi](http://beeanomidi.com) - MIDI player and converter for Windows.
   * [Denemo](http://www.denemo.org) - front end for [LilyPond](http:///www.lilypond.org) music typesetter. 
   * [eplayOrgan](https://midimusic.github.io) - Windows, Mac and Linux multipurpose organ.
