@@ -13,7 +13,6 @@
   * [FluidPi](https://github.com/MarquisdeGeek/FluidPi) - Headless synth for Raspberry Pi. So minimal it works from console, controlled using a web server written in bash! 
   * [Fluidsynth-DSSI](http://sourceforge.net/projects/dssi/files/fluidsynth-dssi/) - DSSI front end for FluidSynth. 
   * [FluidSynthGUI](http://vkiller2k.users.sourceforge.net/devprojects/FluidSynthGUI/main.php) - windows software sampler based on FluidSynth engine. Select your midi input device, assign sound fonts to channels, and play! 
-  * [fluidXtra](http://www.schmittmachine.com/fluidXtra.html) - Xtra (Adobe Director plugin) providing FluidSynth and more to Director (MacOSX and Windows), by Antoine Schmitt. 
   * [Gluid](http://herewe.servebeer.com/gluid/) - mini FluidSynth front end for the system tray.
   * [Hachiko](https://github.com/duangsuse-valid-projects/Hachiko) - A tool creating pitch timeline from keystroke.
   * [jOrgan](http://jorgan.sourceforge.net/) - java virtual organ utilizing FluidSynth for pipe sound generation.  
