@@ -93,5 +93,5 @@ All SF2 generators can be altered with NRPN Control Change messages. See section
 
 | SysEx   | Implementation Status |
 | -------------- | ------------------ |
-| MIDI Tuning       | :heavy_check_mark: See `enum midi_sysex_tuning_msg_id` for supported messages |
+| MIDI Tuning Standard | :heavy_check_mark: See `enum midi_sysex_tuning_msg_id` for supported messages |
 | GS DT1      | :white_check_mark: Only rhythm / melodic part selection messages are supported (since fluidsynth 2.2.0, see the "Patch Part parameters section in SC-88Pro/8850 owner's manual") |
