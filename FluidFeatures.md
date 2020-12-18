@@ -86,3 +86,12 @@ Thus you cannot expect that fluidsynth behaves in a certain way (which you e.g. 
 ## NRPN Control Change Implementation Chart
 
 All SF2 generators can be altered with NRPN Control Change messages. See section 8.1.2 in the spec. 
+
+## SysEx Messages
+
+**Note:** fluidsynth only processes those SysEx messages, if the "device-id" in the SysEx message matches the `synth.device-id` setting the synth has been initialized with! Broadcast SysEx messages are always processed.
+
+| SysEx   | Implementation Status |
+| -------------- | ------------------ |
+| MIDI Tuning       | :heavy_check_mark: See `enum midi_sysex_tuning_msg_id` for supported messages |
+| GS DT1      | :white_check_mark: Only rhythm / melodic part selection messages are supported (since fluidsynth 2.2.0, see the "Patch Part parameters section in SC-88Pro/8850 owner's manual") |
