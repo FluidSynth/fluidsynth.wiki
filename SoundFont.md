@@ -1,9 +1,9 @@
-**SoundFont** is a file format for sample-based instrument sounds. You will need a SoundFont to use FluidSynth. If you are not familiar with them, check out Josh Green's [**Introduction to SoundFonts**](http://freepats.zenvoid.org/sf2/SF2_Intro.txt) and [**Soundfont 2.1 application note**](http://freepats.zenvoid.org/sf2/sfapp21.pdf).
+**SoundFont** is a file format for sample-based instrument sounds. You will need a SoundFont to use FluidSynth. If you are not familiar with them, check out Josh Green's [**Introduction to SoundFonts**](https://freepats.zenvoid.org/sf2/SF2_Intro.txt) and [**Soundfont 2.1 application note**](https://freepats.zenvoid.org/sf2/sfapp21.pdf).
 
 If you just need to play General Midi files, these SoundFonts are known to work well with FluidSynth: 
 
   * [S. Christian Collins GeneralUser GS](http://www.schristiancollins.com/generaluser.php) - 30 MB 
-  * [Fluid (R3) General MIDI SoundFont (GM)](http://packages.debian.org/fluid-soundfont-gm) - 140 MB 
+  * [Fluid (R3) General MIDI SoundFont (GM)](https://packages.debian.org/fluid-soundfont-gm) - 140 MB 
 
 ### Soundfont Resources
 
