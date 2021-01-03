@@ -1,3 +1,4 @@
+* [2.1.6](#fluidsynth-216)
 * [2.1.5](#fluidsynth-215)
 * [2.1.4](#fluidsynth-214)
 * [2.1.3](#fluidsynth-213)
@@ -15,6 +16,18 @@
 * [2.0.1](#fluidsynth-201)
 * [2.0.0](#fluidsynth-200)
 * [1.1.11 and older](#fluidsynth-1111)
+
+# FluidSynth 2.1.6
+
+SoundFonts may never be unloaded correctly, if
+  * polyphony is ever exceeded (#727), or
+  * voices are still playing while their SoundFont is being unloaded.
+
+Calling `delete_fluid_synth()` does not free those SoundFonts either. Affected are versions from `1.1.4` to `2.1.5` .
+
+#### Other bug-fixes:
+
+* fix a heap-based use-after-free (#733)
 
 # FluidSynth 2.1.5
 
