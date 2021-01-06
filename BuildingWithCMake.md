@@ -156,7 +156,7 @@ This is probably the easiest and most straightforward method.
 1. Run `pacman -Syyu`. Let it update, close the window when requested
 1. Launch MSYS2 again, either from the mingw32 (32 bit) or mingw64 (64 bit) shell. Choose based on your machine architecture.
 1. Run `pacman -Syyu` and update again. This time it should pull more packages.
-1. Once done, install all the dependencied needed by FluidSynth by running:
+1. Once done, install all the dependencies needed by FluidSynth by running:
 
 ```Batchfile
 pacman -S make mingw-w64-x86_64-pkg-config mingw-w64-x86_64-gcc mingw-w64-x86_64-cmake glib2-devel mingw-w64-x86_64-glib2 mingw-w64-x86_64-libsndfile
