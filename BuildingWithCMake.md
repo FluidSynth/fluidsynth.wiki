@@ -29,6 +29,7 @@ You need CMake 3.1.0 or later to build FluidSynth. However we recommend to use C
 A minimal build of fluidsynth has the following requirements:
 
   * A C compiler. [GCC](http://gcc.gnu.org/) is the primary compiler, including the [MinGW](http://mingw.org) port for Windows, and the [Apple port](http://developer.apple.com/tools/gcc_overview.html) for Mac OSX. MS Visual C is also supported. Technically, _any_ C90 compliant compiler should work.
+  * Starting with fluidsynth 2.2.0, a C++98 compliant compiler will be required.
   * CMake >= 3.1.0
   * make, gmake, nmake, or an IDE as [MS VisualStudio Express](http://www.microsoft.com/express/), [Eclipse CDT](http://www.eclipse.org/cdt/), [Xcode](http://developer.apple.com/tools/xcode/) and others.
   * [pkg-config](http://pkg-config.freedesktop.org/wiki/) tool.
