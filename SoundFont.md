@@ -5,7 +5,7 @@ If you just need to play General Midi files, these SoundFonts are known to work 
   * [S. Christian Collins GeneralUser GS](http://www.schristiancollins.com/generaluser.php) - 30 MB 
   * [Fluid (R3) General MIDI SoundFont (GM)](https://packages.debian.org/fluid-soundfont-gm) - 140 MB 
 
-### Soundfont Resources
+## Soundfont Resources
 
   * [Hammersound](http://www.hammersound.net/) - A nice resource for downloading free SoundFont instrument files.
   * [Magic Sound Font, version 2.0](http://www.personalcopy.com/sfarkfonts1.htm) (68 MB)
@@ -17,27 +17,35 @@ If you just need to play General Midi files, these SoundFonts are known to work 
   * [Aegean Symphonic Orchestra v2.5 universal](https://sites.google.com/view/hed-sounds/aegean-symphonic-orchestra) (350 MB)
   * [Salamander C5 Light](https://sites.google.com/view/hed-sounds/salamander-c5-light) (25 MB)
 
-### SoundFont editors
+## SoundFont editors
 
 - Project **SWAMI** by Josh Green (Win, Linux, MacOS), http://www.swamiproject.org/
 
-- **Polyphone**, http://polyphone-soundfonts.com/en/
+- **Polyphone** (Win, Linux, MacOS), http://polyphone-soundfonts.com/en/
 
-- **Vienna** SoundFont Editor by Creative Technology Ltd. (Win)
+- **Vienna SoundFont Studio** by Creative Technology Ltd. (Win)
+
+- **Viena** (Win), http://www.synthfont.com/Viena_news.html
 
 - **Alive** Soundfont Editor by Soundfaction (Win)
 
 **Note:** We cannot recommend using Audio Compositor for creating or editing Soundfonts, as it generates files that violate the Soundfont2 spec (specifically the order of generators as defined in section 8.1.2) and are therefore unusable with fluidsynth!
 
-### Conversion Tools
+## Conversion Tools
 
-- [CDxtract](http://www.cdxtract.com) from Safta Consulting, Inc.  (Win)
+- [CDxtract](http://www.cdxtract.com) by Safta Consulting, Inc.  (Win)
 
-- [ReCycle](http://www.propellerheads.se/products/recycle/) from Propellerhead Software (Win & Mac),
+- [ReCycle](http://www.propellerheads.se/products/recycle/) by Propellerhead Software (Win & Mac),
 
-- [Translator](http://www.chickensys.com/translator) from Rubber Chicken Software (Win & Mac),
+- [Translator](http://www.chickensys.com/translator) by Rubber Chicken Software (Win & Mac),
 
-### Software SoundFont Synthesizers:
+- [Awave Studio](https://www.fmjsoft.com/awavestudio.html) by FMJ-Software (Win)
+
+- [sf1to2](http://www.ibiblio.org/thammer/HammerSound/localfiles/soundfonts/sf1to2.zip) (Dos)
+
+**Note** that most of the editors mentioned above may also perform conversions to some extend.
+
+## Software SoundFont Synthesizers:
 
 - LiveSynth Pro DXi and Crescendo from LiveUpdate (Win)
 
@@ -47,7 +55,9 @@ If you just need to play General Midi files, these SoundFonts are known to work 
 
 - [Logic from eMagic](http://www.emagic.de)
 
-### Developer Resources
+- [SynthFont](http://www.synthfont.com/)
+
+## Developer Resources
 
 The SoundFont format was originally created by Creative Labs and EMU Systems and used in the SoundBlaster AWE 32 and later cards. There are now many other hardware platforms and software synthesizers supporting this format. SoundFont 2.0 and later are open formats and the specification is freely available. 
 
