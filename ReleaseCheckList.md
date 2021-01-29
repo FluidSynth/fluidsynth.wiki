@@ -11,7 +11,7 @@
   * Update man page with any new command line or settings options
   * Generate new Doxyfile
   * `git merge 2.0.x` (into master)
-  * `find . -type f -exec sed -i 's/@NEXT_RELEASE@/REAL_VERSION/g' {} +` with REAL_VERSION=x.y.z
+  * Once everything is committed, goto Azure DevOps, select the build of the commit that you intend to release, and press the Release button on top right to publish the Windows binaries to the Github release (make sure the Github release hasn't been published yet!)
 ## Actual release
 
   * Do a clean checkout from git and make a lightweight tag 
