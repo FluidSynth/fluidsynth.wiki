@@ -1,3 +1,4 @@
+* [2.1.7](#fluidsynth-217)
 * [2.1.6](#fluidsynth-216)
 * [2.1.5](#fluidsynth-215)
 * [2.1.4](#fluidsynth-214)
@@ -16,6 +17,12 @@
 * [2.0.1](#fluidsynth-201)
 * [2.0.0](#fluidsynth-200)
 * [1.1.11 and older](#fluidsynth-1111)
+
+# FluidSynth 2.1.7
+
+- a regression introduced in `2.1.0` prevented chorus from being audible when `fluid_synth_process()` was used (#751, thanks to @chirs241097)
+- a regression introduced in `2.0.6` prevented the MIDI player from restarting playback after all files have been played (#755, thanks to @rncbc)
+- fix a double-free violation introduced in `2.0.0` after executing the `info` shell command (#756)
 
 # FluidSynth 2.1.6
 
@@ -37,7 +44,7 @@ Calling `delete_fluid_synth()` does not free those SoundFonts either. Affected a
 # FluidSynth 2.1.4
 
 * fix an uninitialized memory access possibly triggering an FPE trap
-* fix several regressions introduced in 2.1.3:
+* fix several regressions introduced in `2.1.3`:
   * `fluid_synth_start()` failed for DLS-presets
   * fix a NULL dereference in jack driver
   * fix a stack-based overflow when creating the synth
