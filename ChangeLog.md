@@ -1,3 +1,4 @@
+* [2.2.0 Beta1](#fluidsynth-220-beta1)
 * [2.1.7](#fluidsynth-217)
 * [2.1.6](#fluidsynth-216)
 * [2.1.5](#fluidsynth-215)
@@ -17,6 +18,33 @@
 * [2.0.1](#fluidsynth-201)
 * [2.0.0](#fluidsynth-200)
 * [1.1.11 and older](#fluidsynth-1111)
+
+
+# FluidSynth 2.2.0 Beta1
+
+**This release breaks ABI compatibility!** Refer to the [API docs](https://www.fluidsynth.org/api/RecentChanges.html#NewIn2_2_0) for details.
+
+A C++98 compliant compiler is now required to build fluidsynth ([mailing list thread](https://lists.nongnu.org/archive/html/fluid-dev/2020-01/msg00010.html))
+
+### New features
+
+* Support loading SoundFonts >2GiB on Windows (#629) 
+* Major overhaul of the sequencer and its event queue (#604)
+  * Overlapping notes can be handled (#637)
+  * Performance improvement, since the event queue no longer blocks the rendering thread
+  * Time scale is not limited to `1000` anymore and can therefore be used for tempo changes
+* The following audio drivers have gained multi-channel support
+  * DSound (#667, thanks to @jjceresa)
+  * WaveOut (#667, thanks to @jjceresa)
+* The WinMIDI driver supports multiple devices (#677, thanks to @jjceresa)
+* Handle GS DT1 SysEx messages for setting whether a channel is used for rhythm part (#708, thanks to @chirs241097)
+* Support use of UTF-8 filenames under Windows (#718, thanks to @getraid-gg)
+* Improved support for overriding tempo of the MIDI player (#711, #713, thanks to @jjceresa)
+* Handle settings-related commands in user command file before initializing other objects (#739)
+* SF3 samples are now decoded in parallel during loading (#746)
+* The Oboe driver has gained a lower latency and other updates (#740, #741, #747)
+* WASAPI driver has been added (#754, thanks to @chirs241097)
+
 
 # FluidSynth 2.1.7
 
