@@ -7,6 +7,7 @@ If you just need to play General Midi files, these SoundFonts are known to work 
 
 ## Soundfont Resources
 
+  * [Polyphone Soundfont Collection](https://www.polyphone-soundfonts.com/download-soundfonts) - A collection of Soundfonts on the Polyphone website
   * [Hammersound](http://www.hammersound.net/) - A nice resource for downloading free SoundFont instrument files.
   * [Magic Sound Font, version 2.0](http://www.personalcopy.com/sfarkfonts1.htm) (68 MB)
   * [Arachno SoundFont, version 1.0](http://www.arachnosoft.com/main/download.php?id=soundfont-sf2) (148MB)
@@ -29,7 +30,7 @@ If you just need to play General Midi files, these SoundFonts are known to work 
 
 - **Alive** Soundfont Editor by Soundfaction (Win)
 
-**Note:** We cannot recommend using Audio Compositor for creating or editing Soundfonts, as it generates files that violate the Soundfont2 spec (specifically the order of generators as defined in section 8.1.2) and are therefore unusable with fluidsynth!
+**Note:** We cannot recommend using Audio Compositor for creating or editing Soundfonts, as it generates files that violate the Soundfont2 spec (specifically the order of generators as defined in section 8.1.2) and are therefore unusable with FluidSynth!
 
 ## Conversion Tools
 
