@@ -68,6 +68,6 @@ The SoundFont format was originally created by Creative Labs and EMU Systems and
   * [SoundFont 2.4 specification](http://freepats.zenvoid.org/sf2/sfspec24.pdf) - PDF document describing SoundFont format technical details.
   * The MIDI Manufacturers Association has a standard called [Downloadable
   Sounds (DLS)](http://www.midi.org/about-midi/dls/abtdls.htm) that closely resembles the Soundfont Specifications.
-  * [Creative Labs Developer Documentation](http://connect.creativelabs.com/developer/SoundFont/) - Specifications, docs, SF2 test files, etc. (...vanished, unfortunately)
-  * [Soundfont.com FAQ](http://www.soundfont.com/faqs.html) (...gone as well)
+  * [Creative Labs Developer Documentation](https://web.archive.org/web/20100728160132/http://connect.creativelabs.com/developer/SoundFont/Forms/AllItems.aspx) - Specifications, docs, SF2 test files, etc. (on archive.org, the original is no longer accessible)
+  * [Soundfont.com FAQ](https://web.archive.org/web/20070107111507/http://www.soundblaster.com/soundfont/faqs/) (on archive.org, the original is no longer accessible)
  
