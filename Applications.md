@@ -8,7 +8,8 @@ Feel free to add your application to this page if it *uses* FluidSynth. For musi
   * [Audacious](https://audacious-media-player.org/) - Open source audio player for Linux, BSD derivatives and Microsoft Windows.
   * <https://beatscratch.io> - BeatScratch uses FluidSynth for playback on Android.
   * [Beeano Midi](http://beeanomidi.com) - MIDI player and converter for Windows.
-  * [Denemo](http://www.denemo.org) - front end for [LilyPond](http:///www.lilypond.org) music typesetter. 
+  * [Denemo](http://www.denemo.org) - front end for [LilyPond](http:///www.lilypond.org) music typesetter.
+  * [DOSBox Staging](https://dosbox-staging.github.io/) - x86/DOS emulator.
   * [eplayOrgan](https://midimusic.github.io) - Windows, Mac and Linux multipurpose organ.
   * [FluidGUI](http://fluidgui.sourceforge.net/) - graphical front end for FluidSynth by Ken Ellinwood.
   * [FluidPatcher](https://github.com/albedozero/fluidpatcher) - A Python wrapper combining instrument settings, router rules, etc. into patches. Useful for performance or creating unique sound combinations.
