@@ -1,4 +1,5 @@
 * [2.2.0 Beta1](#fluidsynth-220-beta1)
+* [2.1.8](#fluidsynth-218)
 * [2.1.7](#fluidsynth-217)
 * [2.1.6](#fluidsynth-216)
 * [2.1.5](#fluidsynth-215)
@@ -45,12 +46,17 @@ A C++98 compliant compiler is now required to build fluidsynth ([mailing list th
 * The Oboe driver has gained a lower latency and other updates (#740, #741, #747)
 * WASAPI driver has been added (#754, thanks to @chirs241097)
 
+# FluidSynth 2.1.8
+
+* Rapidly changing channel panning could have caused audible artifacts (#768). Affects all versions back to at least `1.1.2`.
+* Fix a use-after-free when loading malformed soundfonts (#808). Affects all versions back to at least `1.1.2`.
+* The number of allowed LADSPA effect units has been increased.
 
 # FluidSynth 2.1.7
 
-- a regression introduced in `2.1.0` prevented chorus from being audible when `fluid_synth_process()` was used (#751, thanks to @chirs241097)
-- a regression introduced in `2.0.6` prevented the MIDI player from restarting playback after all files have been played (#755, thanks to @rncbc)
-- fix a double-free violation introduced in `2.0.0` after executing the `info` shell command (#756)
+* a regression introduced in `2.1.0` prevented chorus from being audible when `fluid_synth_process()` was used (#751, thanks to @chirs241097)
+* a regression introduced in `2.0.6` prevented the MIDI player from restarting playback after all files have been played (#755, thanks to @rncbc)
+* fix a double-free violation introduced in `2.0.0` after executing the `info` shell command (#756)
 
 # FluidSynth 2.1.6
 
