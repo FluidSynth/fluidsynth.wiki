@@ -1,4 +1,4 @@
-* [2.2.0 Beta1](#fluidsynth-220-beta1)
+* [2.2.0 RC1](#fluidsynth-220-rc1)
 * [2.1.8](#fluidsynth-218)
 * [2.1.7](#fluidsynth-217)
 * [2.1.6](#fluidsynth-216)
@@ -21,8 +21,7 @@
 * [1.1.11 and older](#fluidsynth-1111)
 
 
-# FluidSynth 2.2.0 Beta1
-
+# FluidSynth 2.2.0 RC1
 **This release breaks ABI compatibility!** Refer to the [API docs](https://www.fluidsynth.org/api/RecentChanges.html#NewIn2_2_0) for details.
 
 A C++98 compliant compiler is now required to build fluidsynth ([mailing list thread](https://lists.nongnu.org/archive/html/fluid-dev/2020-01/msg00010.html))
@@ -42,9 +41,14 @@ A C++98 compliant compiler is now required to build fluidsynth ([mailing list th
 * Support use of UTF-8 filenames under Windows (#718, thanks to @getraid-gg)
 * Improved support for overriding tempo of the MIDI player (#711, #713, thanks to @jjceresa)
 * Handle settings-related commands in user command file before initializing other objects (#739)
-* SF3 samples are now decoded in parallel during loading (#746)
+* SoundFont loading has been parallelized (#746, #812)
 * The Oboe driver has gained a lower latency and other updates (#740, #741, #747)
 * WASAPI driver has been added (#754, thanks to @chirs241097)
+
+### General
+
+* Fix race condition in `fluid_player_callback` (#783, thanks to @arcln)
+* Improvements to LADSPA subsystem (#795, thanks to @mawe42)
 
 # FluidSynth 2.1.8
 
