@@ -9,8 +9,7 @@
   * Make sure changelog of [API doc](http://www.fluidsynth.org/api) is up-to-date
   * Make sure version of API doc is correct
   * Update man page with any new command line or settings options
-  * Generate new Doxyfile
-  * `git merge 2.0.x` (into master)
+  * `git merge 2.1.x` (into master)
 
 ## Actual release
 
