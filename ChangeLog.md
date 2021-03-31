@@ -53,7 +53,7 @@ A C++98 compliant compiler is now required to build fluidsynth ([mailing list th
 # FluidSynth 2.1.8
 
 * Rapidly changing channel panning could have caused audible artifacts (#768). Affects all versions back to at least `1.1.2`.
-* Fix a use-after-free when loading malformed soundfonts (#808). Affects all versions back to at least `1.1.2`.
+* Fix a use-after-free when loading malformed soundfonts (#808, [CVE-2021-21417](https://github.com/FluidSynth/fluidsynth/security/advisories/GHSA-6fcq-pxhc-jxc9)). Affects all versions back to at least `1.1.2`.
 * The number of allowed LADSPA effect units has been increased.
 
 # FluidSynth 2.1.7
