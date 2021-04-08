@@ -23,6 +23,7 @@ platform and FluidSynth version, but also on which driver libraries where availa
 | pulseaudio | PulseAudio               | Linux                                    | No                   |
 | sdl2       | Simple DirectMedia Layer | Linux, Windows, macOS, iOS, Android, ... | No                   |
 | sndman     | Sound Manager            | Classic Mac OS                           | No                   |
+| wasapi     | WASAPI                   | Windows                                  | Yes                  |
 | waveout    | WaveOut                  | Windows                                  | Yes                  |
 
 
