@@ -82,6 +82,7 @@ Thus you cannot expect that fluidsynth behaves in a certain way (which you e.g. 
 | (003) Tuning Program Select      | :heavy_check_mark: |
 | (004) Tuning Bank Select         | :heavy_check_mark: |
 | (005) Modulation Depth Range     | :x: Not yet implemented |
+| (006) MPE Configuration Message  | :x: Not yet implemented |
 
 ## NRPN Control Change Implementation Chart
 
