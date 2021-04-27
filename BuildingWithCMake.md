@@ -22,7 +22,7 @@ More information and documentation is available at the [CMake project site](http
 
 CMake is free software. You can get the [sources and pre-compiled packages](http://www.cmake.org/cmake/resources/software.html) for Linux and other systems. 
 
-You need CMake 3.1.0 or later to build FluidSynth. However we recommend to use CMake 3.15 or later.
+You need CMake 3.1.0 or later to build FluidSynth. However we **recommend to use CMake 3.15 or later**.
 
 ## Requirements
 
