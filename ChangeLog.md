@@ -1,3 +1,4 @@
+* [2.2.1](#fluidsynth-221)
 * [2.2.0](#fluidsynth-220)
 * [2.1.9](#fluidsynth-219)
 * [2.1.8](#fluidsynth-218)
@@ -21,6 +22,16 @@
 * [2.0.0](#fluidsynth-200)
 * [1.1.11 and older](#fluidsynth-1111)
 
+# FluidSynth 2.2.1
+
+* Make ALSA the default driver on Linux (#878)
+* Coreaudio driver failed to initialize on MacOS 11 (#803, thanks to @ringoz)
+* WaveOut driver failed to initialize (#873, thanks to @carlo-bramini)
+* COM initialization in WASAPI driver is no longer performed in the caller's context (#839, thanks to @pedrolcl)
+* WASPI driver now supports reverb and chorus (#836, thanks to @chirs241097)
+* Handle SysEx GM/GM2 mode on, GS reset, and XG reset (#877, thanks to @kode54)
+* Old behaviour of `fluid_player_join` has been restored to prevent infinite loop in client code (#872)
+* The Soundfont loader code has been refactored, illegal generators will now be skipped more consequently (#823, thanks to @mawe42)
 
 # FluidSynth 2.2.0
 **This release breaks ABI compatibility!** Refer to the [API docs](https://www.fluidsynth.org/api/RecentChanges.html#NewIn2_2_0) for details.
