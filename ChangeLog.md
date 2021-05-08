@@ -1,4 +1,5 @@
 * [2.2.0](#fluidsynth-220)
+* [2.1.9](#fluidsynth-219)
 * [2.1.8](#fluidsynth-218)
 * [2.1.7](#fluidsynth-217)
 * [2.1.6](#fluidsynth-216)
@@ -49,6 +50,10 @@ A C++98 compliant compiler is now required to build fluidsynth ([mailing list th
 
 * Fix race condition in `fluid_player_callback` (#783, thanks to @arcln)
 * Improvements to LADSPA subsystem (#795, thanks to @mawe42)
+
+# FluidSynth 2.1.9
+
+Coreaudio driver failed to initialize on MacOS 11 (#803, backport from 2.2.1)
 
 # FluidSynth 2.1.8
 
