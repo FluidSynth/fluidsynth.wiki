@@ -23,6 +23,7 @@ Feel free to add your application to this page if it *uses* FluidSynth. For musi
   * [KMid](http://kmid2.sourceforge.net/) - featured KDE4 MIDI/karaoke player.
   * [LilypondToBandVideoConverter](https://github.com/prof-spock/LilypondToBandVideoConverter): a generator for notation backing track videos from lilypond files orchestrating lilypond, fluidsynth, sox and ffmpeg.
   * [LMMS](http://github.com/LMMS) - free and open-source cross-platform digital audio workstation.
+  * [Mechanical Tunes](https://mechtunes.com) - AI generated streaming music
   * [MidiEditor](http://midieditor.sourceforge.net/) - midi editor for Linux. 
   * [MidiGurdy](http://github.com/midigurdy/) - Electronic musical instrument (hurdy-gurdy) using FluidSynth as internal synthesizer
   * [MonAMI](http://monami.sourceforge.net/) - universal sensor framework, with a FluidSynth reporting plugin. 
