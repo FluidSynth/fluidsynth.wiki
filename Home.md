@@ -38,18 +38,18 @@ The source code for FluidSynth is distributed under the terms of the [GNU Lesser
 
 **MAILING LISTS**
 
-For all questions, support requests and development related discussions regarding FluidSynth, please post to our one and only mailing list (developers and users):
+For all questions, support requests and development related discussions regarding FluidSynth, please open a discussion on GitHub or post to our one and only mailing list (developers and users):
 
 [fluid-dev mailing list](http://lists.nongnu.org/mailman/listinfo/fluid-dev)
 
 **Current FluidSynth TEAM**
 
-  * Tom Moebert - tom [d0t] mbrt [at] gmail [d0t] com
+  * Tom Moebert
 
 **Former FluidSynth TEAM**
 
-  * David Henningsson - fluidsynth [dot] web [at] epost [dot] diwic [dot] se
-  * Element Green - element [at] elementsofsound [dot] org
-  * Pedro Lopez-Cabanillas - plcl [at] users [dot] sf [dot] net
+  * David Henningsson
+  * Element Green
+  * Pedro Lopez-Cabanillas
 
 See [AUTHORS](https://github.com/FluidSynth/fluidsynth/blob/master/AUTHORS) file for a list of the many other individuals who have contributed to FluidSynth.
