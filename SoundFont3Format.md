@@ -71,7 +71,7 @@ byte streams of all encoded samples are written to the SMPL sub-chunk. The SMPL 
 
 For compressed byte streams, it is not necessary to add the minimum 46 zero-valued sample data points required after each sample.
 
-The length of the SMPL sub-chunk is no longer required to be a multiple of two.
+The length of the SMPL sub-chunk is no longer required to be a multiple of two. Its surrounding LIST chunk is also not padded to a multiple of two as a consequence.
 
 ## 24-bit PCM samples
 
