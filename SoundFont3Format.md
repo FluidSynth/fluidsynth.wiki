@@ -23,6 +23,7 @@ Comments, suggestions and any other feedback are very welcome!
 
 Please note: This document only explains the differences of SF3 compared to the [official SF2 specification](http://freepats.zenvoid.org/sf2/sfspec24.pdf). It assumes that the reader is familiar with the SoundFont 2 file structure.
 
+Further note that files produced by cognitone's tool [sf2convert](https://github.com/cognitone/sf2convert) are incompatible with this spec!
 
 ## File identification
 
