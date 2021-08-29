@@ -1,12 +1,11 @@
 This is a list of MIDI events that fluidsynth handles by default. That "handling" is either given by
 
 * a decisive explanation in the [[SoundFont]] spec, or
-* a (vague) description of the General MIDI standard.
+* a (vague) description in the General MIDI standard.
 
 Thus you cannot expect that fluidsynth behaves in a certain way (which you e.g. know from other synths) just because you send some CCs.
 
-**Note:** In order to control even more aspects of the sound synthesis (e.g. ADSR, low pass filter cutoff & resonance, reverb 
- & chorus amount) **SoundFont modulators** must be used! Either define them in the SoundFont file itself (as ought to be by the spec) or use fluidsynth's API for manipulating default modulators (see `fluid_synth_add_default_mod()` and `fluid_synth_remove_default_mod()` resp.).
+**Note:** In order to control even more aspects of the sound synthesis (e.g. ADSR, low pass filter cutoff & resonance, tremolo & vibrato depth, etc) **SoundFont modulators** must be used! Either define them in the SoundFont file itself (as ought to be by the spec) or use fluidsynth's API for manipulating default modulators (see `fluid_synth_add_default_mod()` and `fluid_synth_remove_default_mod()` resp.).
 
 #### Legend
 
@@ -40,10 +39,10 @@ Thus you cannot expect that fluidsynth behaves in a certain way (which you e.g. 
 | (001) Modulation Wheel        | :heavy_check_mark: SF2 default modulator |
 | (002) Breath Controller  | :warning: Usable in _breathmode_, see [PolyMono documentation](https://github.com/FluidSynth/fluidsynth/raw/master/doc/polymono/FluidPolyMono-0004.pdf)  |
 | (004) Foot Controller | :x: |
-| (005) Portamento Time | :heavy_check_mark: MSB and LSB (14-bit value!), see [PolyMono documentation](https://github.com/FluidSynth/fluidsynth/raw/master/doc/polymono/FluidPolyMono-0004.pdf) |
-| (006) Data Entry | :heavy_check_mark: MSB and LSB (14-bit value!). |
+| (005) Portamento Time | :heavy_check_mark: MSB and LSB (i.e. 14-bit value!), see [PolyMono documentation](https://github.com/FluidSynth/fluidsynth/raw/master/doc/polymono/FluidPolyMono-0004.pdf) |
+| (006) Data Entry | :heavy_check_mark: MSB and LSB (i.e. 14-bit value!). |
 | (007) Channel Volume | :heavy_check_mark: SF2 default modulator |
-| (008) Balance | :white_check_mark: *non-standard* SF2 modulator |
+| (008) Balance | :white_check_mark: *non-standard* default SF2 modulator |
 | (010) Pan | :heavy_check_mark: SF2 default modulator |
 | (011) Expression | :heavy_check_mark: SF2 default modulator |
 | (064) Sustain Pedal | :heavy_check_mark: See [Sostenuto documentation](https://github.com/FluidSynth/fluidsynth/raw/master/doc/FluidSostenuto-005.pdf) |
