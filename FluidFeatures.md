@@ -1,11 +1,11 @@
 This is a list of MIDI events that fluidsynth handles by default. That "handling" is either given by
 
-* a decisive explanation in the [[SoundFont]] spec, or
-* a (vague) description in the General MIDI standard.
+* the [[SoundFont]] spec, or
+* the General MIDI standard.
 
-Thus you cannot expect that fluidsynth behaves in a certain way (which you e.g. know from other synths) just because you send some CCs.
+While the explanations in the [[SoundFont]] spec are very precise in terms of the intended audio-synthetic articulation, the descriptions in the MIDI standard are very vague when it comes to sound articulation. Thus you cannot expect that fluidsynth behaves in a certain way (which you may know from other synths) just because you send some MIDI CCs.
 
-**Note:** In order to control even more aspects of the sound synthesis (e.g. ADSR, low pass filter cutoff & resonance, tremolo & vibrato depth, etc) **SoundFont modulators** must be used! Either define them in the SoundFont file itself (as ought to be by the spec) or use fluidsynth's API for manipulating default modulators (see `fluid_synth_add_default_mod()` and `fluid_synth_remove_default_mod()` resp.).
+In order to control those _"underspecifed"_ aspects of the sound synthesis (like ADSR, low pass filter cutoff & resonance, tremolo & vibrato depth, etc.) **SoundFont modulators** must be used! Either define them in the SoundFont file itself (as ought to be by the spec) or use fluidsynth's API for manipulating default modulators (see `fluid_synth_add_default_mod()` and `fluid_synth_remove_default_mod()` resp.).
 
 #### Legend
 
