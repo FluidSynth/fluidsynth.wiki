@@ -1,5 +1,5 @@
-* [2.2.2](#fluidsynth-222)
 * [2.2.3](#fluidsynth-223)
+* [2.2.2](#fluidsynth-222)
 * [2.2.1](#fluidsynth-221)
 * [2.2.0](#fluidsynth-220)
 * [2.1.9](#fluidsynth-219)
