@@ -1,4 +1,5 @@
 * [2.2.2](#fluidsynth-222)
+* [2.2.3](#fluidsynth-223)
 * [2.2.1](#fluidsynth-221)
 * [2.2.0](#fluidsynth-220)
 * [2.1.9](#fluidsynth-219)
@@ -22,6 +23,12 @@
 * [2.0.1](#fluidsynth-201)
 * [2.0.0](#fluidsynth-200)
 * [1.1.11 and older](#fluidsynth-1111)
+
+# FluidSynth 2.2.3
+
+* FluidSynth did not build on macOS 10.5 and earlier (#946, thanks to @evanmiller)
+* Fix build with CMake <3.7 (#944, thanks to @komh)
+* Fix a NULL dereference in `delete_fluid_ladspa_effect()` (#963)
 
 # FluidSynth 2.2.2
 
