@@ -19,4 +19,4 @@ Additionally as of 1.1.10 fluidsynth provides a systemd service file that allows
     %cmake .. -DFLUID_DAEMON_ENV_FILE=/usr/lib/systemd/whatever/sysconfig.fluidsynth    
 ```
 
-Which will generate fluidsynth.conf and fluidsynth.service, where the latter already points to the system environment file as given by `FLUID_DAEMON_ENV_FILE`. The packager is responsible to manually install both: the fluidsynth.service to the distrubution's systemd directory and the fluidsynth.conf to the same location as given by `FLUID_DAEMON_ENV_FILE`.
+Which will generate fluidsynth.conf and fluidsynth.service, where the latter already points to the system environment file as given by `FLUID_DAEMON_ENV_FILE`. The packager is responsible to manually install both: the fluidsynth.service to the distribution's systemd directory, and the fluidsynth.conf to the same location as given by `FLUID_DAEMON_ENV_FILE`.
