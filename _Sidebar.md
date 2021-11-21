@@ -23,6 +23,7 @@
     * [[ChangeLog]]
     * [FluidSynth 2.0 API](http://www.fluidsynth.org/api/)
     * [FluidSynth legacy 1.x API](http://www.fluidsynth.org/api-1.x/)
+    * [[SoundFont3Format]]
     * [[NotesForPackagers]]
     * [LADSPA Interface Documentation](https://github.com/FluidSynth/fluidsynth/blob/master/doc/ladspa.md)
     * [[Future]]
