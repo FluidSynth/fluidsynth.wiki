@@ -1,3 +1,4 @@
+* [2.2.4](#fluidsynth-224)
 * [2.2.3](#fluidsynth-223)
 * [2.2.2](#fluidsynth-222)
 * [2.2.1](#fluidsynth-221)
@@ -23,6 +24,13 @@
 * [2.0.1](#fluidsynth-201)
 * [2.0.0](#fluidsynth-200)
 * [1.1.11 and older](#fluidsynth-1111)
+
+# FluidSynth 2.2.4
+
+* Per-channel `ALL_SOUND_OFF` when seeking/stopping player  (#980, thanks to @albedozero)
+* Fix windows related encoding problems (#984, thanks to @tsingakbar)
+* Rewind playlist when calling `fluid_player_play` after all loops are complete (#994, thanks to @albedozero)
+* Fix MinGW related static linking issues (#990, thanks to @realnc) 
 
 # FluidSynth 2.2.3
 
