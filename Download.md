@@ -6,7 +6,7 @@
 
   * FluidSynth is developed on **Linux** and thus Linux usually has the most up to date support.
   * It is also regularly tested on **Mac OSX**. For instructions on how to install fluidsynth on this platform, [see below](#distributions).
-  * FluidSynth can also run on [**Windows**](https://linkify.me/ct2Lkpv), and building is supported with either MinGW or MSVC.
+  * FluidSynth can also run on **Windows**, and building is supported with either MinGW or MSVC.
   * FluidSynth may be run on **FreeBSD** and its derivatives.
   * We have had successful reports on FluidSynth running on **Solaris** and **OS/2**, but this is not officially supported. It's likely that it will also work on other platforms (most noteably Unix like operating systems). 
 
@@ -60,7 +60,7 @@ Many operating systems already provide a package for FluidSynth. See the graphic
 
 FluidSynth is also relatively easy to be built from a source archive. Please see [[BuildingWithCMake]] for more detailed instructions of how to build FluidSynth from source. 
 
-The [FluidSynth releases](https://linkify.me/ct2Lkpv) page contains released source archives of FluidSynth. 
+The [FluidSynth releases](https://github.com/FluidSynth/fluidsynth/releases) page contains released source archives of FluidSynth. 
 
 Unpack the source using a command line shell: 
     
