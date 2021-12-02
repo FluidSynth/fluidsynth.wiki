@@ -1,4 +1,4 @@
-# Example Command Lines to start fluid synth
+# Example Command Lines to start fluidsynth
 
 ## Introduction
 
@@ -40,10 +40,10 @@ Renders RAW audio directly to stdout, allowing to pipe the stream to something e
 
 ## fluidsynth on NetBooks and low performance computers
 
-First you need to reduce the CPU usage which helps reduce the chances of data under-run which causes the audio cut out. This can be done by turning off the Reverb and Chorus with the flags '-C0 -R0' and also by halving the sample rate with the flag '-r22050'. Changing the sample rate does not work with the alsa hw layer so use the plug layer instead. For example this command line works quite well on a eeePC 901 NetBook. And consider reducing the polyphony count (i.e. number of voices that can be played in parallel) in order to relax memory requirements of fluidsynth.
+First, you need to reduce the CPU usage which helps reduce the chances of data under-run which causes the audio to cut out. This can be done by turning off the Reverb and Chorus with the flags `-C0 -R0` and also by halving the sample rate with the flag `-r22050`. Changing the sample rate does not work with the alsa hw layer so use the plug layer instead. Increasing the size of each audio buffer to the maximum number of frames with the `-z8192` flag may also help to drastically reduce CPU usage. For example, this command line works quite well on an eeePC 901 NetBook. And consider reducing the polyphony count (i.e. number of voices that can be played in parallel) in order to relax memory requirements of fluidsynth.
 
 ```shell
-fluidsynth -C0 -R0 -r22050 -l -a alsa -o audio.alsa.device=plughw:0 -o synth.polyphony=64
+fluidsynth -C0 -R0 -r22050 -z8192 -l -a alsa -o audio.alsa.device=plughw:0 -o synth.polyphony=64
 ```
 
 If you get problems with unsteady playback or the audio cutting out then try closing all other programs, 
