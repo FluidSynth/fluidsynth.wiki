@@ -80,8 +80,9 @@ The last command (`cmake ..`) can be modified by adding options. Common modifica
   * `-Denable-portaudio=1` - portaudio is disabled by default, this will enable that functionality 
   * `-DLIB_SUFFIX=""` - make sure we don't put anything in /lib64, this is needed on 64 bit Debian/Ubuntu platforms 
   * [`-DCMAKE_INSTALL_PREFIX=/usr`](https://cmake.org/cmake/help/latest/variable/CMAKE_INSTALL_PREFIX.html) - this will effectively _overwrite_ rather than override an existing FluidSynth installation 
-  * [`-DCMAKE_BUILD_TYPE=Debug`](https://cmake.org/cmake/help/latest/variable/CMAKE_BUILD_TYPE.html) - if you want to help out and find bugs, this will make it easier to debug (but much worse performance) 
-  * [`-DCMAKE_MSVC_RUNTIME_LIBRARY=MultiThreaded`](https://cmake.org/cmake/help/latest/variable/CMAKE_MSVC_RUNTIME_LIBRARY.html) - if you want to use a statically-linked MSVC runtime library (requires CMake >= 3.15)
+  * [`-DCMAKE_BUILD_TYPE=Debug`](https://cmake.org/cmake/help/latest/variable/CMAKE_BUILD_TYPE.html) - if you want to help out and find bugs, this will make it easier to debug (but much worse performance)
+  * `-Denable-ubsan=1` - even better debugging support by using UBSan and ASan.
+  * [`-DCMAKE_MSVC_RUNTIME_LIBRARY=MultiThreaded`](https://cmake.org/cmake/help/latest/variable/CMAKE_MSVC_RUNTIME_LIBRARY.html) - if you want to use a statically-linked MSVC runtime library (requires CMake >= 3.15, use [this hack](https://github.com/FluidSynth/fluidsynth/blob/7f11a9bf5c7304e04309a6ec9fc515ee815524bf/CMakeLists.txt#L229-L249) if your CMake is too old)
 
 Valid values for boolean (`enable-xxxx`) options: 1, 0, yes, no, on, off. 
 
