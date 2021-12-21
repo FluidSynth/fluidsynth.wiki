@@ -1,5 +1,6 @@
 ## Preparation
 
+  * Mention that CMAKe 3.13 will be required
   * Write up a changelog in the wiki
   * Check copyright year in fluidsynth.c
   * Update the version in the CMakeLists.txt to reflect the new version
