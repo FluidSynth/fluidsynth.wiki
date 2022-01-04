@@ -44,7 +44,7 @@ Many operating systems already provide a package for FluidSynth. See the graphic
         ```bash
         fink install fluidsynth
         ```
-     * With [Homebrew](http://mxcl.github.com/homebrew/):
+     * With [Homebrew](https://brew.sh/):
         ```bash
         brew install fluidsynth
         ```
