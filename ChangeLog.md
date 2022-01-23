@@ -1,3 +1,4 @@
+* [2.2.5](#fluidsynth-225)
 * [2.2.4](#fluidsynth-224)
 * [2.2.3](#fluidsynth-223)
 * [2.2.2](#fluidsynth-222)
@@ -24,6 +25,15 @@
 * [2.0.1](#fluidsynth-201)
 * [2.0.0](#fluidsynth-200)
 * [1.1.11 and older](#fluidsynth-1111)
+
+# FluidSynth 2.2.5
+
+* Fix a build failure with CMake < 3.12 (#1003, thanks to @komh)
+* OSS and MidiShare drivers are now deprecated (#1010)
+* Prevent samples accidentally having their loops disabled (#1017)
+* Fix framework installation on MacOS (#1029, thanks to @pedrolcl)
+
+_Pls. note that fluidsynth 2.3.0 will require CMake >= 3.13_
 
 # FluidSynth 2.2.4
 
