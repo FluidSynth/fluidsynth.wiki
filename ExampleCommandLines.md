@@ -12,6 +12,18 @@ fluidsynth -a pulseaudio -m alsa_seq -o midi.autoconnect=1 -g 1.0 /path/to/some/
 
 Starts a new fluidsynth instance using ALSA MIDI interface and PulseAudio as output automatically connecting to any MIDI devices that are plugged in. This should work on all modern Linux desktops without any further configuration or prior setup needed. For a quick start use a sound font from [here](https://www.flstudiomusic.com/2010/02/25-piano-soundfonts.html). Adjust the -g parameter (gain) to control default volume.
 
+### fluidsynth with direct connection to alsa dirvers
+
+Normally you connect fluidsynth to Alsa Sequencer System, and Sequencer is connected to MIDI device, via ALSA MIDI Device Driver. But you can also connect synthesizer directly to Device Driver omitting the Sequencer. You use `-m alsa_raw` for this case:
+
+```shell
+$ amidi -l
+Dir Device    Name
+IO  hw:1,0,0  Keystation MIDI 1
+
+$ fluidsynth -a pulseaudio -m alsa_raw -o "midi.alsa.device=hw:1,0,0" -g 1.0 /path/to/some/soundfont.sf2
+```  
+
 ## fluidsynth with JACK
 
 ```shell
