@@ -17,9 +17,9 @@ These options are used for the majority of audio drivers that FluidSynth support
 
 Command line switches and equivalent FluidSynth settings (in parenthesis): 
 
-  * `-r=RATE` (`synth.sample-rate`): Sample rate 
-  * `-c=NUM` (`audio.periods`): Set the number of audio buffers 
-  * `-z=SIZE` (`audio.period-size`): Set audio buffer size 
+  * `-r RATE` (`synth.sample-rate`): Sample rate 
+  * `-c NUM` (`audio.periods`): Set the number of audio buffers 
+  * `-z SIZE` (`audio.period-size`): Set audio buffer size 
 
 The sample rate sets the native sample rate that FluidSynth synthesizes to. Typical values include 44100 and 48000. 
 
