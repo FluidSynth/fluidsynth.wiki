@@ -33,6 +33,8 @@ In order to control those _"underspecifed"_ aspects of the sound synthesis (like
 
 ## MIDI Control Change Implementation Chart
 
+Note that unless otherwise documented, CCs are interpreted individually, i.e. as 7-bit values.
+
 | MIDI CC        | Implementation Status |
 | -------------- | ------------------ |
 | (000) Bank Select       | :heavy_check_mark: Interpretation of MSB and LSB depends on [`synth.midi-bank-select`](http://www.fluidsynth.org/api/fluidsettings.xml#synth.midi-bank-select) |
