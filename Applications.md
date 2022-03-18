@@ -31,6 +31,7 @@ Feel free to add your application to this page if it *uses* FluidSynth. For musi
   * [MuseScore](http://musescore.org/) - free music composition &amp; notation software. 
   * [mt32-pi](https://github.com/dwhinham/mt32-pi) - a baremetal kernel for the Raspberry Pi that turns it into a MIDI synthesizer, based on Munt and FluidSynth.
   * [PianoBooster ](http://pianobooster.sourceforge.net/) - MIDI File Player that teaches you how to play the piano. 
+  * [Pocket Composer](https://play.google.com/store/apps/details?id=com.own.pcomposer&hl=en&gl=US) - Ful music theory app that help you to compose and create songs from scratch.
   * [pygame](http://www.pygame.org/) - multi media library for the python language. Uses fluidsynth to play midi music, mostly on linux.
   * [Radium](http://users.notam02.no/~kjetism/radium) - music editor inspired by the tracker interface.
   * [QSynth](http://qsynth.sourceforge.net) - Qt front end for FluidSynth brought to you by Rui Capela. 
