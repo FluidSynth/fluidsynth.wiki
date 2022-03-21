@@ -1,3 +1,4 @@
+* [2.2.6](#fluidsynth-226)
 * [2.2.5](#fluidsynth-225)
 * [2.2.4](#fluidsynth-224)
 * [2.2.3](#fluidsynth-223)
@@ -25,6 +26,15 @@
 * [2.0.1](#fluidsynth-201)
 * [2.0.0](#fluidsynth-200)
 * [1.1.11 and older](#fluidsynth-1111)
+
+# FluidSynth 2.2.6
+
+* Undeprecation and minor revisal of the OSS driver (#1038)
+* Minor improvements to CoreAudio and CoreMidi drivers (#1047, thanks to @bradhowes)
+* Fix sustained voices being held after `ALL_CTRL_OFF` (#1049)
+* Fix clobbering of `PORTAMENTO_CTRL` after `ALL_CRTL_OFF` (#1050)
+* Prevent Modulation Envelope from being stuck in decay phase, causing detuned voices and potentially other audible glitches for some soundfonts (#1059)
+* Fix a compilation issue with recent glib (#1063, thanks to @devingryu)
 
 # FluidSynth 2.2.5
 
