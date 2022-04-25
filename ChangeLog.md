@@ -1,3 +1,4 @@
+* [2.2.7](#fluidsynth-227)
 * [2.2.6](#fluidsynth-226)
 * [2.2.5](#fluidsynth-225)
 * [2.2.4](#fluidsynth-224)
@@ -26,6 +27,13 @@
 * [2.0.1](#fluidsynth-201)
 * [2.0.0](#fluidsynth-200)
 * [1.1.11 and older](#fluidsynth-1111)
+
+# FluidSynth 2.2.7
+
+* Fix file driver not working correctly on Windows (#1076)
+* Add a function to create a sequencer event from a midi event (#1078, thanks to @jimhen3ry)
+* Precompiled x86 binaries are now x87-FPU compatible (#1079)
+* Fix fluidsynth not responding to SIGINT and SIGTERM when using recent SDL2 (#1071, thanks to @mawe42)
 
 # FluidSynth 2.2.6
 
