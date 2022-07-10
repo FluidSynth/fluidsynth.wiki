@@ -1,3 +1,4 @@
+* [2.2.8](#fluidsynth-228)
 * [2.2.7](#fluidsynth-227)
 * [2.2.6](#fluidsynth-226)
 * [2.2.5](#fluidsynth-225)
@@ -27,6 +28,13 @@
 * [2.0.1](#fluidsynth-201)
 * [2.0.0](#fluidsynth-200)
 * [1.1.11 and older](#fluidsynth-1111)
+
+# FluidSynth 2.2.8
+
+* ALSA and WinMIDI drivers now pass system real-time messages on to user callback (#1115, thanks to @albedozero)
+* Fix FPU division by zero in `fluid_player_set_tempo()` (#1111)
+* Fix system-wide config file not loaded (#1118)
+* Pluseaudio driver now honors `audio.periods` setting (#1127, thanks to @pedrolcl)
 
 # FluidSynth 2.2.7
 
