@@ -1,3 +1,4 @@
+* [2.2.9](#fluidsynth-229)
 * [2.2.8](#fluidsynth-228)
 * [2.2.7](#fluidsynth-227)
 * [2.2.6](#fluidsynth-226)
@@ -28,6 +29,14 @@
 * [2.0.1](#fluidsynth-201)
 * [2.0.0](#fluidsynth-200)
 * [1.1.11 and older](#fluidsynth-1111)
+
+# FluidSynth 2.2.9
+
+* Fix regression in WinMIDI driver introduced in 2.2.8 (#1131, #1141 thanks to @albedozero) 
+* Tracks cannot be restarted in MIDI player after reaching EOT (#1138, thanks to @albedozero)
+* Add a system-wide configuration file for Windows (#1143, thanks to @daniel-1964)
+* Harden systemd service file
+* Dependency libs for precompiled Android binaries have been updated
 
 # FluidSynth 2.2.8
 
