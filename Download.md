@@ -52,6 +52,12 @@ Many operating systems already provide a package for FluidSynth. See the graphic
         ```bash
         sudo port install fluidsynth
         ```
+
+  * Windows
+     * With [Chocolatey](https://chocolatey.org/):
+        ```posh
+        choco install fluidsynth
+        ```
         
 
 **Please contribute to this section if you know how to install FluidSynth packages for a distribution not yet listed.**
