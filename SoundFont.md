@@ -70,4 +70,19 @@ The SoundFont format was originally created by Creative Labs and EMU Systems and
   Sounds (DLS)](http://www.midi.org/about-midi/dls/abtdls.htm) that closely resembles the Soundfont Specifications.
   * [Creative Labs Developer Documentation](https://web.archive.org/web/20100728160132/http://connect.creativelabs.com/developer/SoundFont/Forms/AllItems.aspx) - Specifications, docs, SF2 test files, etc. (on archive.org, the original is no longer accessible)
   * [Soundfont.com FAQ](https://web.archive.org/web/20070107111507/http://www.soundblaster.com/soundfont/faqs/) (on archive.org, the original is no longer accessible)
- 
+  * [[MuseScore's officially inofficial SoundFont 3 extension|SoundFont3Format]]
+
+## FluidSynth's implementation details of the SoundFont 2 spec
+
+The main goal of FluidSynth is to implement SoundFont 2 spec as accurately as possible. However, some minor adjustments have been made which are described here.
+
+1. The default "note velocity to filter cut off" modulator is inconsistently defined by the spec and is therefore [actively disabled by fluidsynth](https://github.com/FluidSynth/fluidsynth/blob/b1fbace6cb29f4e54d445495ff44f527401285d7/src/synth/fluid_mod.c#L399-L431). Generally, this is no problem, as many people feel that musically it doesn't make sense anyway. Therefore, it is usually not missed by users.
+
+2. FluidSynth applies a custom default modulator to every SoundFont in order to handle CC 8 (Balance) correctly. For details, pls. have a look at [this Pull Request](https://github.com/FluidSynth/fluidsynth/pull/317) or the [related discussion on the mailing list](http://lists.nongnu.org/archive/html/fluid-dev/2018-01/msg00006.html).
+
+3. The SoundFont spec allows into link multiple modulators to each other. An [attempt](https://github.com/FluidSynth/fluidsynth/pull/505) was made to implement this. However, during implementation it was discovered that this feature is essentially "under-specified". Due to a lack for real-world use-cases and because it's hard to understand for a SoundFont designer what's going on in a linked modulator chain, implementing this feature was dropped.
+
+4. According to the spec, stereo sample pairs should both use pitch generators from the right channel. This is not implemented at the moment, as we are lacking an example SoundFont file where this issue would really make an audible difference, see [related issue](https://github.com/FluidSynth/fluidsynth/issues/61).
+
+5. The spec makes various constraints to sample loop points and is absolutely clear, that samples should be dropped or ignored when these conditions are not met. On the other hand, those constraints do not consider the effects of loop offset modulators on instrument level, which could potentially turn invalid sample loops into valid loops on instrument level, or turn valid sample loops into invalid ones. This makes the entire sample loop topic yet another "grey-area" in the SoundFont spec. Rather than messing around with incorrect sample loops or even dropping entire samples, FluidSynth will be very permissive on sample loops. It reports any problems it experiences, but generally leaves them as-is.
+
