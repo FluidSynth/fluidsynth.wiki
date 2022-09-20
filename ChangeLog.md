@@ -1,3 +1,4 @@
+* [2.3.0](#fluidsynth-230)
 * [2.2.9](#fluidsynth-229)
 * [2.2.8](#fluidsynth-228)
 * [2.2.7](#fluidsynth-227)
@@ -29,6 +30,24 @@
 * [2.0.1](#fluidsynth-201)
 * [2.0.0](#fluidsynth-200)
 * [1.1.11 and older](#fluidsynth-1111)
+
+# FluidSynth 2.3.0
+
+### New Features
+
+* Add Pipewire audio driver (#982, thanks to @sykhro)
+* Major modernization of the CMake build system, **CMake >= 3.13 will now be required** (#969, thanks to @pedrolcl)
+* Add multi-channel output for the CoreAudio driver (#1081, thanks to @mattrtaylor)
+* LADSPA effects are mixed before processing internal effects (#1117, thanks to @albedozero)
+* MIDI auto-connect functionality has been extended (#1023, thanks to @pedrolcl)
+* Add linear interpolation to convex and concave transfer functions (#1156, thanks to @md1872b)
+* Mixing of effects has been parallelized (#1158)
+
+### Bug Fixes
+* Issue  #1073 has been resolved, which may change the sound articulation a bit (#1152)
+* Systemd Hardening has been partly reverted (#1147, thanks to @dvzrv)
+*  `audio.jack.autoconnect` erroneously connectd to MIDI ports (#1149, thanks to @ReinholdH)
+* Fix build when compiling against OSS 4.0 API (#1150)
 
 # FluidSynth 2.2.9
 
