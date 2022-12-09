@@ -38,7 +38,7 @@ Starts a new instance of fluidsynth that uses jack as audio and midi driver. If 
 fluidsynth -a coreaudio -m coremidi /path/to/some/soundfont.sf2
 ```
 
-Starts an instance of fluidsynth that uses coreaudio as audio driver and coremidi as midi driver, using the given soundfont. Use a MIDI Patchbay to connect MIDI I/O devices to fluidsynth.
+Starts an instance of fluidsynth that uses coreaudio as audio driver and coremidi as midi driver, using the given soundfont. Use a MIDI Patchbay to connect MIDI I/O devices to fluidsynth. Note that using `-o midi.autoconnect=1` will connect any MIDI devices already plugged in.
 
 ## fluidsynth to STDOUT
 
