@@ -1,3 +1,4 @@
+* [2.3.1](#fluidsynth-231)
 * [2.3.0](#fluidsynth-230)
 * [2.2.9](#fluidsynth-229)
 * [2.2.8](#fluidsynth-228)
@@ -30,6 +31,13 @@
 * [2.0.1](#fluidsynth-201)
 * [2.0.0](#fluidsynth-200)
 * [1.1.11 and older](#fluidsynth-1111)
+
+# FluidSynth 2.3.1
+
+* Prevent MIDI player from finishing prematurely (#1159, thanks to @topaz)
+* Fix a crash when enumerating rawmidi ALSA devices (#1174, thanks to @Bob131)
+* Restore systemd sandboxing options and make it work with user units (#1181, thanks to @bluca)
+* Handle conflict with pipewire systemd daemon (#1177)
 
 # FluidSynth 2.3.0
 
