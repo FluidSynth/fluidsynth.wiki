@@ -1,3 +1,4 @@
+* [2.3.2](#fluidsynth-232)
 * [2.3.1](#fluidsynth-231)
 * [2.3.0](#fluidsynth-230)
 * [2.2.9](#fluidsynth-229)
@@ -31,6 +32,13 @@
 * [2.0.1](#fluidsynth-201)
 * [2.0.0](#fluidsynth-200)
 * [1.1.11 and older](#fluidsynth-1111)
+
+# FluidSynth 2.3.2
+
+* Add support for processing all SysEx messages with `synth.device-id=127` (#1206, thanks to @trolley813)
+* Various fixes to linking against static libfluidsynth when consumed through CMake or pkg-config (#1211, #1224, thanks to @FtZPetruska)
+* Added `fluid_player_get_division` (#1220, thanks to @Fruchtzwerg94)
+* Fix a regression introduced in 2.3.1 which broke MIDI player's seamless looping (#1227, thanks to @fabiangreffrath)
 
 # FluidSynth 2.3.1
 
