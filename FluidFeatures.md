@@ -27,7 +27,7 @@ In order to control those _"underspecifed"_ aspects of the sound synthesis (like
 | MIDI_SET_TEMPO | :heavy_check_mark: |
 | PROGRAM_CHANGE | :heavy_check_mark: |
 | CHANNEL_PRESSURE | :heavy_check_mark: SF2 default modulator |
-| KEY_PRESSURE | :heavy_check_mark: |
+| KEY_PRESSURE | :x: |
 | PITCH_BEND | :heavy_check_mark: SF2 default modulator |
 | MIDI_SYSTEM_RESET | :heavy_check_mark: |
 
