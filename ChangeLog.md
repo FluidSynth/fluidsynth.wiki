@@ -1,3 +1,4 @@
+* [2.3.3](#fluidsynth-233)
 * [2.3.2](#fluidsynth-232)
 * [2.3.1](#fluidsynth-231)
 * [2.3.0](#fluidsynth-230)
@@ -32,6 +33,13 @@
 * [2.0.1](#fluidsynth-201)
 * [2.0.0](#fluidsynth-200)
 * [1.1.11 and older](#fluidsynth-1111)
+
+# FluidSynth 2.3.3
+
+* Fix choppy sound when selecting pipewire output (#1230, thanks to @nilninull)
+* Fix build issues on musl-based distros (#1229)
+* Terminate MIDI player once internal synth-ticks overflow to prevent filling up the filesystem (#1233)
+* Fix a bug that allowed playing notes outside of key and velocity ranges (#1250)
 
 # FluidSynth 2.3.2
 
