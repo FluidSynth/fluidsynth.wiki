@@ -14,6 +14,7 @@ Feel free to add your application to this page if it *uses* FluidSynth. For musi
   * [FluidGUI](http://fluidgui.sourceforge.net/) - graphical front end for FluidSynth by Ken Ellinwood.
   * [FluidPatcher](https://github.com/albedozero/fluidpatcher) - A Python wrapper combining instrument settings, router rules, etc. into patches. Useful for performance or creating unique sound combinations.
   * [FluidPi](https://github.com/MarquisdeGeek/FluidPi) - Headless synth for Raspberry Pi. So minimal it works from console, controlled using a web server written in bash! 
+  * [FluidSynth.clap](https://github.com/cannerycoders/fluidsynth.clap) - CLAP plugin for FluidSynth.
   * [Fluidsynth-DSSI](http://sourceforge.net/projects/dssi/files/fluidsynth-dssi/) - DSSI front end for FluidSynth. 
   * [FluidSynthGUI](http://vkiller2k.users.sourceforge.net/devprojects/FluidSynthGUI/main.php) - windows software sampler based on FluidSynth engine. Select your midi input device, assign sound fonts to channels, and play!
   * [FluidSynthPlugin](https://github.com/prof-spock/FluidSynthPlugin) - a VST3 plugin for a DAW and the pedantic FluidSynthFileConverter both using the FluidSynth library producing identical output (with a spectral difference of less than -100dBFS)
