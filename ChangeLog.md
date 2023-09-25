@@ -1,3 +1,4 @@
+* [2.3.4](#fluidsynth-234)
 * [2.3.3](#fluidsynth-233)
 * [2.3.2](#fluidsynth-232)
 * [2.3.1](#fluidsynth-231)
@@ -33,6 +34,15 @@
 * [2.0.1](#fluidsynth-201)
 * [2.0.0](#fluidsynth-200)
 * [1.1.11 and older](#fluidsynth-1111)
+
+# FluidSynth 2.3.4
+
+* Fix a build failure when specifying `CMAKE_INSTALL_LIBDIR` as an absolute path (#1261, thanks to @OPNA2608)
+* Fix some MIDI files never finish playing (#1257, thanks to @joanbm)
+* Implement IPv6 to IPv4 fallback (#1208, thanks to @ivan-zaera)
+* Fix a build failure when using CMake's Xcode generator (#1266, thanks to @bradhowes)
+* Fix pipewire's Jack implementation not found by CMake (#1268, thanks to @pedrolcl)
+* Fix a regression causing the MIDI Player to terminate prematurely (#1272, thanks to @albedozero)
 
 # FluidSynth 2.3.3
 
