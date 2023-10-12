@@ -11,6 +11,7 @@ Feel free to add your application to this page if it *uses* FluidSynth. For musi
   * [Denemo](http://www.denemo.org) - front end for [LilyPond](http:///www.lilypond.org) music typesetter.
   * [DOSBox Staging](https://dosbox-staging.github.io/) - x86/DOS emulator.
   * [eplayOrgan](https://midimusic.github.io) - Windows, Mac and Linux multipurpose organ.
+  * [exeCute](https://gitlab.com/es20490446e/exeCute) - Opens exe and bat files as if they were native Linux applications.
   * [FluidGUI](http://fluidgui.sourceforge.net/) - graphical front end for FluidSynth by Ken Ellinwood.
   * [FluidPatcher](https://github.com/albedozero/fluidpatcher) - A Python wrapper combining instrument settings, router rules, etc. into patches. Useful for performance or creating unique sound combinations.
   * [FluidPi](https://github.com/MarquisdeGeek/FluidPi) - Headless synth for Raspberry Pi. So minimal it works from console, controlled using a web server written in bash! 
