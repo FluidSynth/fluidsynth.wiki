@@ -6,6 +6,7 @@
 
 ### Get FluidSynth
   * [[Download]]
+    * [Using prebuilt libraries on Android](Using-prebuilt-libraries-on-Android)
   * [Build from source](BuildingWithCMake)
   * [Build for Android](BuildingForAndroid)
 
