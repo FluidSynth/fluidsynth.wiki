@@ -21,6 +21,7 @@ Feel free to add your application to this page if it *uses* FluidSynth. For musi
   * [FluidSynthPlugin](https://github.com/prof-spock/FluidSynthPlugin) - a VST3 plugin for a DAW and the pedantic FluidSynthFileConverter both using the FluidSynth library producing identical output (with a spectral difference of less than -100dBFS)
   * [Gluid](http://brouits.free.fr/gluid/) - mini FluidSynth front end for the system tray.
   * [Hachiko](https://github.com/duangsuse-valid-projects/Hachiko) - A tool creating pitch timeline from keystroke.
+  * [JJazzLab](https://github.com/jjazzboss/JJazzLab) - A complete and open application for automatic backing tracks generation.
   * [jOrgan](http://jorgan.sourceforge.net/) - java virtual organ utilizing FluidSynth for pipe sound generation.  
   * [juicysfplugin](https://github.com/Birch-san/juicysfplugin) - macOS AU/VST plugin + standalone app for rendering MIDI input through soundfont. JUCE framework.  
   * [KMid](http://kmid2.sourceforge.net/) - featured KDE4 MIDI/karaoke player.
