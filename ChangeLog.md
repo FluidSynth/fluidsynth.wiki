@@ -1,3 +1,4 @@
+* [2.3.5](#fluidsynth-235)
 * [2.3.4](#fluidsynth-234)
 * [2.3.3](#fluidsynth-233)
 * [2.3.2](#fluidsynth-232)
@@ -34,6 +35,15 @@
 * [2.0.1](#fluidsynth-201)
 * [2.0.0](#fluidsynth-200)
 * [1.1.11 and older](#fluidsynth-1111)
+
+# FluidSynth 2.3.5
+
+* Fix setting `synth.chorus.speed` to its minimum value being reported as out of range (#1284)
+* Fix a regression causing libinstpatch and libsndfile not to be discovered on Windows (#1299)
+* Fix Pipewire audio driver not cleanly being destroyed (#1305, thanks to @mawe42)
+* Fix selection logic for XG drum banks (#1307)
+* Add cmake flag `FLUID_HOST_COMPILER` to allow overriding default host compiler required during compilation (#1301)
+* LASH support has been deprecated (#1285)
 
 # FluidSynth 2.3.4
 
