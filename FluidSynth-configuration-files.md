@@ -30,4 +30,19 @@ The system configuration file is located at the `"/etc"` directory with the name
 ### Windows
 
 The system configuration file is located at the `%ProgramData%` directory with the name "%ProgramData%\fluidsynth\fluidsynth.cfg"
-``
+
+## Example configuration file
+
+This would be a valid configuration file for Linux:
+
+```
+set audio.driver pulseaudio
+set audio.period-size 512
+set audio.periods 8
+set midi.driver alsa_seq
+set midi.alsa_seq.id fluidsynth
+set midi.autoconnect True
+set synth.gain 1.0
+set synth.chorus.active False
+set synth.default-soundfont /home/user/.local/share/soundfonts/default.sf2
+```
