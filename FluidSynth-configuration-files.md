@@ -1,5 +1,3 @@
-# FluidSynth configuration files
-
 These are the defined names and locations of the configuration file which is automatically loaded at startup if the client application implements the mechanism. Currently only the CLI program ("`fluidsynth.exe`" in Windows) honors this feature.
 
 For application developers willing to implement this feature in their own clients, please see:
