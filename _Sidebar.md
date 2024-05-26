@@ -19,7 +19,7 @@
     * [[FluidSettings]]
     * [[FluidFeatures]]
     * [[LowLatency]]
-    * [[Fluidsynth-configuration-files]]
+    * [[Fluidsynth configuration files]]
 
   * #### For Developers
     * [[ChangeLog]]
