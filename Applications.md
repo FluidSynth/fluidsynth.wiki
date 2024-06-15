@@ -11,6 +11,7 @@ Feel free to add your application to this page if it *uses* FluidSynth. For musi
   * [Cydrea Music](https://www.cydrea.com) - Cydrea Music combines A.I. and procedural generation to bring you a catalog of 65 quadrillion songs that you can play, edit, export (audio and MIDI) and use for free for content creation, game development, music production, etc. The free tier gives you 100+ songs everyday, forever.
   * [Denemo](http://www.denemo.org) - front end for [LilyPond](http:///www.lilypond.org) music typesetter.
   * [DOSBox Staging](https://dosbox-staging.github.io/) - x86/DOS emulator.
+  * [Drumstick MIDI Player](https://dmidiplayer.sourceforge.io/) - featured Multiplatform MIDI File Player with Karaoke support.
   * [eplayOrgan](https://midimusic.github.io) - Windows, Mac and Linux multipurpose organ.
   * [exeCute](https://gitlab.com/es20490446e/exeCute) - Opens exe and bat files as if they were native Linux applications.
   * [FluidGUI](http://fluidgui.sourceforge.net/) - graphical front end for FluidSynth by Ken Ellinwood.
@@ -25,7 +26,7 @@ Feel free to add your application to this page if it *uses* FluidSynth. For musi
   * [JJazzLab](https://github.com/jjazzboss/JJazzLab) - A complete and open application for automatic backing tracks generation.
   * [jOrgan](http://jorgan.sourceforge.net/) - java virtual organ utilizing FluidSynth for pipe sound generation.  
   * [juicysfplugin](https://github.com/Birch-san/juicysfplugin) - macOS AU/VST plugin + standalone app for rendering MIDI input through soundfont. JUCE framework.  
-  * [KMid](http://kmid2.sourceforge.net/) - featured KDE4 MIDI/karaoke player.
+  * [~KMid~](http://kmid2.sourceforge.net/) - ~featured KDE4 MIDI/karaoke player~, now deprecated and unmaintained. Replacement for Qt5/Qt6: [Drumstick MIDI Player](https://github.com/pedrolcl/dmidiplayer).
   * [LilypondToBandVideoConverter](https://github.com/prof-spock/LilypondToBandVideoConverter): a generator for notation backing track videos from lilypond files orchestrating lilypond, fluidsynth, sox and ffmpeg.
   * [LMMS](http://github.com/LMMS) - free and open-source cross-platform digital audio workstation.
   * [Mechanical Tunes](https://mechtunes.com) - AI generated streaming music
@@ -50,7 +51,8 @@ Feel free to add your application to this page if it *uses* FluidSynth. For musi
   * [TuxGuitar](http://www.tuxguitar.com.ar/) - multi-track guitar tablature editor and player that supports many tablature file formats. 
   * [ViPiano](https://github.com/Aldrog/harbour-vipiano) - virtual MIDI Piano Keyboard with FluidSynth for Sailfish OS.
   * [VLC](http://www.videolan.org/) - highly portable multimedia player for various audio and video formats. 
-  * [VMPK &amp; FluidSynth](https://vmpk.sourceforge.io/n9/) - virtual MIDI Piano Keyboard with FluidSynth for MeeGo Harmattan devices (Nokia N9 and N950).
+  * [~VMPK &amp; FluidSynth~](https://vmpk.sourceforge.io/n9/) - ~virtual MIDI Piano Keyboard with FluidSynth for MeeGo Harmattan devices (Nokia N9 and N950)~. Deprecated and unmaintained.
+  * [VMPK](https://vmpk.sourceforge.io/) - virtual MIDI Piano Keyboard with FluidSynth backend.
   * [XunScore](https://www.xunscore.cn/index_en.html) - A music notation software.
   * [Z-Maestro](http://www.z-sys.org/products/zmaestro) - Windows application which aims to be similar to Apple Garageband by Zachary Northrup.
 
