@@ -133,6 +133,10 @@ FluidSynth accepts the following options (call FluidSynth with the --help option
 
 > Do not print welcome message or other informational output. (Windows only: also suppress all log messages lower than PANIC)
 
+-Q, --query-audio-devices
+
+> Windows only, enumerate available WASAPI devices and their supported sample rates
+
 
 -R, --reverb
     
