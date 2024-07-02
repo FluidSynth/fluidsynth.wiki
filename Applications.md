@@ -30,7 +30,7 @@ Feel free to add your application to this page if it *uses* FluidSynth. For musi
   * [LilypondToBandVideoConverter](https://github.com/prof-spock/LilypondToBandVideoConverter): a generator for notation backing track videos from lilypond files orchestrating lilypond, fluidsynth, sox and ffmpeg.
   * [LMMS](http://github.com/LMMS) - free and open-source cross-platform digital audio workstation.
   * [Mechanical Tunes](https://mechtunes.com) - AI generated streaming music
-  * [MidiEditor](http://midieditor.sourceforge.net/) - midi editor for Linux. 
+  * [MidiEditor](http://www.midieditor.org/) - MIDI editor for Windows & Linux.
   * [MidiGurdy](http://github.com/midigurdy/) - Electronic musical instrument (hurdy-gurdy) using FluidSynth as internal synthesizer
   * [MonAMI](http://monami.sourceforge.net/) - universal sensor framework, with a FluidSynth reporting plugin. 
   * [MusE](https://muse-sequencer.github.io/) - Linux Music Editor by Werner Schweer, a multi-track sequencer and audio application. 
