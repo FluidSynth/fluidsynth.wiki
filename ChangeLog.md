@@ -1,3 +1,5 @@
+* [2.3.7](#fluidsynth-237)
+* [2.3.6](#fluidsynth-236)
 * [2.3.5](#fluidsynth-235)
 * [2.3.4](#fluidsynth-234)
 * [2.3.3](#fluidsynth-233)
@@ -35,6 +37,23 @@
 * [2.0.1](#fluidsynth-201)
 * [2.0.0](#fluidsynth-200)
 * [1.1.11 and older](#fluidsynth-1111)
+
+# FluidSynth 2.3.7
+
+* Fix SF3 decoder producing crackling sound for loud samples (#1380)
+* MIDI Format 2 is now rejected correctly since it was never supported (#1366)
+* Fix UTF8 encoding issues on Windows (#1388, thanks to @stardusteyes)
+* Fix a regression introduced in 2.3.2 causing fluidsynth to fail discovering Oboe (#1393)
+* Other minor bugs (#1291, #1403)
+
+# FluidSynth 2.3.6
+
+* Fix a build issue on OS/2 (#1320, thanks to @komh)
+* Fix various encoding issues on Windows related to device names (#1322, thanks to @pedrolcl)
+* Fix discovery of gobject by CMake
+* Fix a numerical instability that caused the chorus effect to stop working correctly when fluidsynth was compiled in single precision mode (affected all precompiled binaries, #1331, thanks to @jjceresa)
+* Fix timing issues in MIDI player related to incorrect handling of running status (#1351)
+* Fix ignoring LSB for RPN Pitch bend range events (#1357, thanks to @spessasus)
 
 # FluidSynth 2.3.5
 
