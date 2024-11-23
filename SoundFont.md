@@ -97,7 +97,7 @@ The main goal of FluidSynth is to implement SoundFont 2 spec as accurately as po
 
 ## Differentiation to SBK / SF1
 
-Before Soundfont2 existed, EMU released the AWE32 hardware synthesizer. The sound bank format used by this synths (and also supported by later synth's like Sound Blaster Live! and Audigy2 for backward compatibility) is known as SBK - a predecessor of the SF2 standard, whose implementation was heavily defined by its hardware. Due to technical reasons, fluidsynth isn't capable of handling SBK files. In order to use them, SBK needs to be converted to SF2.
+Before Soundfont2 existed, EMU released the AWE32 hardware synthesizer. The sound bank format used by this synth (and also by later synth's like Sound Blaster Live! and Audigy2 for backward compatibility) is known as SBK - a predecessor of the SF2 standard, whose implementation was heavily defined by its hardware. Due to technical reasons, fluidsynth isn't capable of handling SBK files. In order to use them, SBK needs to be converted to SF2.
 
 A first starting point is to use EMU's "SoundFont Librarian" program. Pls. google for a `sflib10c.zip` on the web. Load the SBK and safe it as SF2. If you like the result, you're done at this point.
 
