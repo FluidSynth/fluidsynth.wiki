@@ -94,6 +94,7 @@ The main goal of FluidSynth is to implement SoundFont 2 spec as accurately as po
 
 5. The spec makes various constraints to sample loop points and is absolutely clear, that samples should be dropped or ignored when these conditions are not met. On the other hand, those constraints do not consider the effects of loop offset modulators on instrument level, which could potentially turn invalid sample loops into valid loops on instrument level, or turn valid sample loops into invalid ones. This makes the entire sample loop topic yet another "grey-area" in the SoundFont spec. Rather than messing around with incorrect sample loops or even dropping entire samples, FluidSynth will be very permissive on sample loops. It reports any problems it experiences, but generally leaves them as-is.
 
+6. As of version 2.4.0, fluidsynth supports the sample mode 2 introduced in Polyphone 2.4, see [#1400](https://github.com/FluidSynth/fluidsynth/pull/1400) for details.
 
 ## Differentiation to SBK / SF1
 
