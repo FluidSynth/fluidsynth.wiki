@@ -1,3 +1,5 @@
+* [2.4.2](#fluidsynth-242)
+* [2.4.1](#fluidsynth-241)
 * [2.4.0](#fluidsynth-240)
 * [2.3.7](#fluidsynth-237)
 * [2.3.6](#fluidsynth-236)
@@ -38,6 +40,25 @@
 * [2.0.1](#fluidsynth-201)
 * [2.0.0](#fluidsynth-200)
 * [1.1.11 and older](#fluidsynth-1111)
+
+
+# FluidSynth 2.4.2
+
+* Fix audible clicks when turning off voices while using a high filter resonance (#1427)
+* Fix a build failure with MSYS2 and MinGW when processing `VersionResource.rc` (#1448, thanks to @pedrolcl)
+* Fix a crash on startup when there are no MIDI devices available on Windows (#1446, thanks to @pedrolcl)
+* Restore discovery of libsndfile (#1445)
+* Fix a race condition when loading SF3 files containing multiple uncompressed samples (#1457)
+
+
+# FluidSynth 2.4.1
+
+* Enable libsndfile to use filename with non-ASCII characters on Windows (#1416, thanks to @pedrolcl and @stardusteyes)
+* Fix a few commandline encoding related issues on Windows (#1388, #1421, thanks to @pedrolcl)
+* Fix build errors on Windows (#1419, #1422, thanks to @carlo-bramini)
+* Fix clicks and pops caused when changing parameters of the lowpass filter (#1415, #1417, #1424)
+* Minor adjustment to AWE32 NRPN behavior (#1430)
+
 
 # FluidSynth 2.4.0
 
