@@ -203,7 +203,7 @@ quit
 load filename [reset] [bankofs]
     
 
-> Load a [[SoundFont]] onto the SoundFont stack. If `reset` is 1, all currently in-use SoundFont presets will be re-evaluated with the newly loaded SoundFont taken into account. Optionally, you can specify a non-zero bank offset for the new SoundFont. For example the command
+> Load a [[SoundFont]] onto the SoundFont stack. If `reset` is 1 (which is the implicit default), all currently in-use SoundFont presets will be re-evaluated with the newly loaded SoundFont taken into account. Optionally, you can specify a non-zero bank offset for the new SoundFont. For example the command
 `load soundfont.sf2 0 10` will load the soundfont.sf2 with a bank offset of 10 without re-evaluating the presets.
 
 
