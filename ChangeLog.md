@@ -1,3 +1,4 @@
+* [2.4.4](#fluidsynth-244)
 * [2.4.3](#fluidsynth-243)
 * [2.4.2](#fluidsynth-242)
 * [2.4.1](#fluidsynth-241)
@@ -41,6 +42,22 @@
 * [2.0.1](#fluidsynth-201)
 * [2.0.0](#fluidsynth-200)
 * [1.1.11 and older](#fluidsynth-1111)
+
+
+# FluidSynth 2.4.4
+
+* Support for SDL3 has been added, support for SDL2 has been deprecated (#1485, #1478, thanks to @andyvand)
+* Soundfonts that are not respecting the 46 zero-sample padding-space previously sounded incorrect when
+  `synth.dynamic-sample-loading` was active (#1484)
+* Allow drum channels to profit from Soundfont Bank Offsets by no longer ignoring MSB Bank changes (#1475)
+* Revise the preset fallback logic for drum channels (#1486)
+* A regression introduced in 2.4.1 may have caused interrupted real-time playback when voices were using the lowpass filter (#1481)
+* Improve multi-user experience when running fluidsynth as systemd service (#1491, thanks to @andrew-sayers)
+* Fix ordering and dependencies of fluidsynth's systemd service (#1500, thanks to @fabiangreffrath)
+* Revise fluidsynth's man page (#1499, thanks to @fabiangreffrath)
+
+Note about cross-compilation: The CMake variable `FLUID_HOST_COMPILER` has been superseded by the Autools convention of using environment variables like `CC_FOR_BUILD` and friends (#1501, thanks to @fabiangreffrath)
+
 
 # FluidSynth 2.4.3
 
