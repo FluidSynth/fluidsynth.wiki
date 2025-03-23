@@ -79,7 +79,7 @@ The SoundFont format was originally created by Creative Labs and EMU Systems and
   * [Creative Labs Developer Documentation](https://web.archive.org/web/20100728160132/http://connect.creativelabs.com/developer/SoundFont/Forms/AllItems.aspx) - Specifications, docs, SF2 test files, etc. (on archive.org, the original is no longer accessible)
   * [Soundfont.com FAQ](https://web.archive.org/web/20070107111507/http://www.soundblaster.com/soundfont/faqs/) (on archive.org, the original is no longer accessible)
   * [[MuseScore's officially inofficial SoundFont 3 extension|SoundFont3Format]] - An extension of the SF2 format that allows sample compression.
-  * [SoundFont spec compliance test](https://github.com/mrbumpy409/SoundFont-Spec-Test) - An excellent testsuite created by S. Christian Collins
+  * [SoundFont spec compliance test](https://github.com/mrbumpy409/SoundFont-Spec-Test) - An excellent test suite created by S. Christian Collins
 
 ## FluidSynth's implementation details of the SoundFont 2 spec
 
@@ -89,13 +89,17 @@ The main goal of FluidSynth is to implement SoundFont 2 spec as accurately as po
 
 2. FluidSynth applies a custom default modulator to every SoundFont in order to handle CC 8 (Balance) correctly. For details, pls. have a look at [this Pull Request](https://github.com/FluidSynth/fluidsynth/pull/317) or the [related discussion on the mailing list](http://lists.nongnu.org/archive/html/fluid-dev/2018-01/msg00006.html).
 
-3. The SoundFont spec allows into link multiple modulators to each other. An [attempt](https://github.com/FluidSynth/fluidsynth/pull/505) was made to implement this. However, during implementation it was discovered that this feature is essentially "under-specified". Due to a lack for real-world use-cases and because it's hard to understand for a SoundFont designer what's going on in a linked modulator chain, implementing this feature was dropped.
+3. The SoundFont spec allows to link multiple modulators to each other. An [attempt](https://github.com/FluidSynth/fluidsynth/pull/505) was made to implement this. However, during implementation, it was discovered that this feature is essentially "under-specified". Due to a lack for real-world use-cases and because it's hard to understand for a SoundFont designer what's going on in a linked modulator chain, implementing this feature was dropped.
 
 4. According to the spec, stereo sample pairs should both use pitch generators from the right channel. This is not implemented at the moment, as we are lacking an example SoundFont file where this issue would really make an audible difference, see [related issue](https://github.com/FluidSynth/fluidsynth/issues/61).
 
 5. The spec makes various constraints to sample loop points and is absolutely clear, that samples should be dropped or ignored when these conditions are not met. On the other hand, those constraints do not consider the effects of loop offset modulators on instrument level, which could potentially turn invalid sample loops into valid loops on instrument level, or turn valid sample loops into invalid ones. This makes the entire sample loop topic yet another "grey-area" in the SoundFont spec. Rather than messing around with incorrect sample loops or even dropping entire samples, FluidSynth will be very permissive on sample loops. It reports any problems it experiences, but generally leaves them as-is.
 
 6. As of version 2.4.0, fluidsynth supports the sample mode 2 introduced in Polyphone 2.4, see [#1400](https://github.com/FluidSynth/fluidsynth/pull/1400) for details.
+
+7. Starting with version 2.4.4, fluidsynth will no longer enforce the 46 zero-sample-padding space between samples, as mentioned in section 7.10 of the spec.
+
+8. Starting with version 2.4.0, fluidsynth understands NRPN used by the AWE32 and tries to map those into the Soundfont2 world by overriding the initial amount of the destination generators.
 
 ## Differentiation to SBK / SF1
 
@@ -110,5 +114,5 @@ However, most SBK files converted to SF2 need further edits in order for the Sou
 3. Re-route mod wheel (CC1) and channel aftertouch to modulate modLFO (LFO1) instead of vibLFO (LFO2). (Was CC1 switched over to using vibLFO before SoundFont version 2.01?
 4. Increase reverb (CC91) and chorus (CC93) controller sensitivity to better match AWE32 fx levels when using Audigy2 or FluidSynth.
 5. Replace ROM samples with RAM copies.
-6. In the original SoundFont implementation, if note was played on a drum kit (MIDI channel 10) on bank 1 or higher that didn't have an assigned sample in the preset, the corresponding note from bank 0 would be played instead. This is not true for SoundFont 2.01 or 2.04 devices, where the notes missing from the bank 1 preset will just play silence. I'm not sure whether this was changed in SoundFont revision 2.0 or 2.01. Anyway, some AWE32 songs rely on this behavior, so the missing percussion sounds must be copied into the SoundFont's percussion preset from a GM bank.
+6. In the original SoundFont implementation, if a note was played on a drum kit (MIDI channel 10) on bank 1 or higher that didn't have an assigned sample in the preset, the corresponding note from bank 0 would be played instead. This is not true for SoundFont 2.01 or 2.04 devices, where the notes missing from the bank 1 preset will just play silence. I'm not sure whether this was changed in SoundFont revision 2.0 or 2.01. Anyway, some AWE32 songs rely on this behavior, so the missing percussion sounds must be copied into the SoundFont's percussion preset from a GM bank.
 7. Fix various SoundFont Librarian conversion errors as I encounter them. This part is very hard to do without reference to any AWE32 recordings. For example, I was able to find and fix a very bad pitch error in *Tekkniko* by Niko Boese thanks to [this YouTube video](https://www.youtube.com/watch?v=FZKDBpK9nbA). Without that, I might never have noticed one instrument playing inaudibly 5 octaves below its correct pitch.
