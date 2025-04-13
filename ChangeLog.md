@@ -1,3 +1,4 @@
+* [2.4.5](#fluidsynth-245)
 * [2.4.4](#fluidsynth-244)
 * [2.4.3](#fluidsynth-243)
 * [2.4.2](#fluidsynth-242)
@@ -42,6 +43,19 @@
 * [2.0.1](#fluidsynth-201)
 * [2.0.0](#fluidsynth-200)
 * [1.1.11 and older](#fluidsynth-1111)
+
+# FluidSynth 2.4.5
+
+* Prebuilt Windows Binaries were missing `SDL3.dll` (#1510)
+* Fix SDL3 intercepting signals, causing `CTRL+C` to not quit fluidsynth (#1509)
+* Fix a few flaws in the AWE32 NRPN implementation (#1452, #1473)
+* A regression introduced in 2.4.4 broke drum preset selection for XG MIDIs (#1508)
+* Fix for OpenMP thread affinity crashes on Android devices (#1521, thanks to @looechao)
+* Fix fluidsynth's systemd user daemon being unable to create lock file on some distros (#1527, thanks to @andrew-sayers)
+* Fix fluidsynth ignoring `initialFilterFc` generator limits (#1502)
+* A regression introduced in 2.3.6 prevented SF2 NRPN messages from being processed correctly (#1536)
+
+_Hint to package maintainers: Pls. make sure to install the newly added `fluidsynth.tmpfile`, as [shown here](https://github.com/FluidSynth/fluidsynth/blob/f8cdcb846b5c7c32a1de99db0ff69c4841142a99/contrib/fluidsynth.spec#L101C1-L101C83)._
 
 
 # FluidSynth 2.4.4
