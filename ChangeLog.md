@@ -1,3 +1,4 @@
+* [2.4.6](#fluidsynth-246)
 * [2.4.5](#fluidsynth-245)
 * [2.4.4](#fluidsynth-244)
 * [2.4.3](#fluidsynth-243)
@@ -43,6 +44,14 @@
 * [2.0.1](#fluidsynth-201)
 * [2.0.0](#fluidsynth-200)
 * [1.1.11 and older](#fluidsynth-1111)
+
+# FluidSynth 2.4.6
+
+* Fix inconsistent library naming for MSVC vs. MinGW builds (#1543)
+* Fix MIDI player skipping some events when seeking (#1532)
+* A regression introduced in 2.4.5 could have caused a heap-based buffer overrun (#1560)
+* Fix several issues when generating API docs with recent versions of Doxygen (#1566, thanks to @mmlr)
+
 
 # FluidSynth 2.4.5
 
