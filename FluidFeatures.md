@@ -87,7 +87,48 @@ Note that unless otherwise documented, CCs are interpreted individually, i.e. as
 
 ## NRPN Control Change Implementation Chart
 
-All SF2 generators can be altered with NRPN Control Change messages. See section 8.1.2 in the spec. 
+**All SF2 generators can be altered with NRPN Control Change messages.** See section 8.1.2 in the spec.
+
+As of version 2.4.5, fluidsynth also supports NPRN control found in the AWE32. Most of it is implemented according to the "AWE32 Developer's Information Pack", which however was found to be quite buggy, so fluidsynth's behavior may differ from that of real SoundBlaster card. Unless otherwise noted, the data value received by any of these NRPNs overrides the initial generator value of the corresponding SF2 generator.
+
+| NRPN MSB | NRPN LSB | Implementation Status |
+| --- | --- | --- |
+| 127 | 0 | :white_check_mark: overrides `Modulation LFO delay` generator |
+| 127 | 1 | :white_check_mark: overrides `Modulation LFO frequency` generator |
+| 127 | 2 | :white_check_mark: overrides `Vibrato LFO delay` generator |
+| 127 | 3 | :white_check_mark: overrides `Vibrato LFO frequency` generator |
+| 127 | 4 | :white_check_mark: overrides `Modulation envelope delay` generator |
+| 127 | 5 | :white_check_mark: overrides `Modulation envelope attack` generator |
+| 127 | 6 | :white_check_mark: overrides `Modulation envelope hold` generator |
+| 127 | 7 | :white_check_mark: overrides `Modulation envelope decay` generator |
+| 127 | 8 | :white_check_mark: overrides `Modulation envelope sustain` generator |
+| 127 | 9 | :white_check_mark: overrides `Modulation envelope release` generator |
+| 127 | 10 | :white_check_mark: overrides `Volume envelope delay` generator |
+| 127 | 11 | :white_check_mark: overrides `Volume envelope attack` generator |
+| 127 | 12 | :white_check_mark: overrides `Volume envelope hold` generator |
+| 127 | 13 | :white_check_mark: overrides `Volume envelope decay` generator |
+| 127 | 14 | :white_check_mark: overrides `Volume envelope sustain` generator |
+| 127 | 15 | :white_check_mark: overrides `Volume envelope release` generator |
+| 127 | 16 | :warning: treated as if a regular MIDI Pitch Wheel event is received |
+| 127 | 17 | :white_check_mark: overrides `Modulation LFO to pitch` generator |
+| 127 | 18 | :white_check_mark: overrides `Vibrato LFO to pitch` generator |
+| 127 | 19 | :white_check_mark: overrides `Modulation envelope to pitch` generator |
+| 127 | 20 | :white_check_mark: overrides `Modulation LFO to volume` generator |
+| 127 | 21 | :heavy_check_mark: overrides `Filter cutoff` generator, ranges verified through listening tests (AWE32 documentation is incorrect) |
+| 127 | 22 | :heavy_check_mark: overrides `Filter Q` generator, ranges verified through listening tests (AWE32 documentation is incorrect) |
+| 127 | 23 | :white_check_mark: overrides `Modulation LFO to filter cutoff` generator |
+| 127 | 24 | :white_check_mark: overrides `Modulation envelope to filter cutoff` generator |
+| 127 | 25 | :warning: received data value is transformed by default SF2 chorus modulator before applied to chorus generator |
+| 127 | 26 | :warning: received data value is transformed by default SF2 reverb modulator before applied to reverb generator |
+
+
+Additionally, as of version 2.5.0, fluidsynth maps the following Roland NRPNs to regular CCs, allowing them to be overridden in a Soundfont by using modulators. The mapping was implemented according to the [SC8850 owner's manual](https://cdn.roland.com/assets/media/pdf/SC-8850_OM.pdf#page=227&zoom=133,-64,835) pages 227 and 228.
+
+| NRPN MSB | NRPN LSB | Implementation Status |
+| --- | --- | --- |
+| 0x01 | 0x08 | :white_check_mark: mapped to CC 76 (vibrato rate) |
+| 0x01 | 0x09 | :white_check_mark: mapped to CC 77 (vibrato depth) |
+| 0x01 | 0x0A | :white_check_mark: mapped to CC 78 (vibrato delay) |
 
 ## SysEx Messages
 
