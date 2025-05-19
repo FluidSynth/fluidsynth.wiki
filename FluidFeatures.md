@@ -13,7 +13,7 @@ In order to control those _"underspecifed"_ aspects of the sound synthesis (like
 
 :white_check_mark: Partially or customly implemented and usable by default
 
-:warning: Requires special setup of fluidsynth to be usable by default
+:warning: Attention, this may require special setup of fluidsynth to be usable by default
 
 :x: Not handled by default, but usable via custom SoundFont modulators
 
