@@ -29,6 +29,8 @@ Feel free to add your application to this page if it *uses* FluidSynth. For musi
   * [~KMid~](http://kmid2.sourceforge.net/) - ~featured KDE4 MIDI/karaoke player~, now deprecated and unmaintained. Replacement for Qt5/Qt6: [Drumstick MIDI Player](https://github.com/pedrolcl/dmidiplayer).
   * [LilypondToBandVideoConverter](https://github.com/prof-spock/LilypondToBandVideoConverter): a generator for notation backing track videos from lilypond files orchestrating lilypond, fluidsynth, sox and ffmpeg.
   * [LMMS](http://github.com/LMMS) - free and open-source cross-platform digital audio workstation.
+  * [Maestro - Midi Player Tool Kit - Free](https://assetstore.unity.com/packages/tools/audio/maestro-midi-player-tool-kit-free-107994) - Fluidsynth on Unity
+  * [Maestro - Midi Player Tool Kit - Pro](https://assetstore.unity.com/packages/tools/audio/maestro-midi-player-tool-kit-pro-115331) - Fluidsynth with extra features on Unity
   * [Mechanical Tunes](https://mechtunes.com) - AI generated streaming music
   * [MidiEditor](http://www.midieditor.org/) - MIDI editor for Windows & Linux.
   * [MidiGurdy](http://github.com/midigurdy/) - Electronic musical instrument (hurdy-gurdy) using FluidSynth as internal synthesizer
@@ -55,6 +57,4 @@ Feel free to add your application to this page if it *uses* FluidSynth. For musi
   * [VMPK](https://vmpk.sourceforge.io/) - virtual MIDI Piano Keyboard with FluidSynth backend.
   * [XunScore](https://www.xunscore.cn/index_en.html) - A music notation software.
   * [Z-Maestro](http://www.z-sys.org/products/zmaestro) - Windows application which aims to be similar to Apple Garageband by Zachary Northrup.
-  * [Maestro - Midi Player Tool Kit - Free](https://assetstore.unity.com/packages/tools/audio/maestro-midi-player-tool-kit-free-107994) - Fluidsynth on Unity
-  * [Maestro - Midi Player Tool Kit - Pro](https://assetstore.unity.com/packages/tools/audio/maestro-midi-player-tool-kit-pro-115331) - Fluidsynth with extra features on Unity
 
