@@ -55,4 +55,6 @@ Feel free to add your application to this page if it *uses* FluidSynth. For musi
   * [VMPK](https://vmpk.sourceforge.io/) - virtual MIDI Piano Keyboard with FluidSynth backend.
   * [XunScore](https://www.xunscore.cn/index_en.html) - A music notation software.
   * [Z-Maestro](http://www.z-sys.org/products/zmaestro) - Windows application which aims to be similar to Apple Garageband by Zachary Northrup.
+  * [Maestro - Midi Player Tool Kit - Free](https://assetstore.unity.com/packages/tools/audio/maestro-midi-player-tool-kit-free-107994) - Fluidsynth on Unity
+  * [Maestro - Midi Player Tool Kit - Pro](https://assetstore.unity.com/packages/tools/audio/maestro-midi-player-tool-kit-pro-115331) - Fluidsynth with extra features on Unity
 
