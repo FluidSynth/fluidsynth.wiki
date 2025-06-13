@@ -81,6 +81,6 @@ If a SM24 chunk is present, its respective byte counterparts to the compressed b
 
 The SM24 size constraint, as required by the SF2 spec, no longer applies.????
 
-## Sample Links are not supported
+## Sample Links
 
-SF3 files do not contain sample link information in SHDR (`wSampleLink` left at 0).
+While musescore's SF3 converted files do not contain sample link information in SHDR (`wSampleLink` left at 0), softwares like Polyphone writes them correctly. It is recommended to preserve them for future editing purposes.
