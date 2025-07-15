@@ -1,3 +1,4 @@
+* [2.4.7](#fluidsynth-247)
 * [2.4.6](#fluidsynth-246)
 * [2.4.5](#fluidsynth-245)
 * [2.4.4](#fluidsynth-244)
@@ -44,6 +45,16 @@
 * [2.0.1](#fluidsynth-201)
 * [2.0.0](#fluidsynth-200)
 * [1.1.11 and older](#fluidsynth-1111)
+
+# FluidSynth 2.4.7
+
+* All previous versions of fluidsynth have incorrectly rejected Soundfont files with unknown `INFO` subchunks (#1580, thanks to @spessasus)
+* Fix build for Windows on ARM64 (#1586, thanks to @carlo-bramini)
+* Fix incorrect GS DT1 SysEx checksum validation (#1578)
+* Suppress a SIGFPE on OS/2 (#1592, thanks to @komh)
+* Android binaries are now compiled with page sizes aligned to 16kB boundary to allow for Android 15+ support (#1600)
+* Due to continuing problems with openMP, precompiled Android binaries are now built without openMP support (#1603)
+* Fix a NULL pointer dereference during legato mono playing (#1602)
 
 # FluidSynth 2.4.6
 
