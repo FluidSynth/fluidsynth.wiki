@@ -101,6 +101,8 @@ The main goal of FluidSynth is to implement SoundFont 2 spec as accurately as po
 
 8. Starting with version 2.4.0, fluidsynth understands NRPN used by the AWE32 and tries to map those into the Soundfont2 world by overriding the initial amount of the destination generators.
 
+9. Starting with version 2.5.0, fluidsynth supports dealing with default modulators read from `DMOD` INFO-subchunk, see [#1582](https://github.com/FluidSynth/fluidsynth/issues/1582), [here](https://github.com/spessasus/soundfont-proposals/blob/ff1e5d0af91f80f4b51dedbb7b6673fa04bbcd99/default_modulators.md) or [here](https://github.com/SFe-Team-was-taken/SFe/discussions/38) for details.
+
 ## Differentiation to SBK / SF1
 
 Before Soundfont2 existed, EMU released the AWE32 hardware synthesizer. The sound bank format used by this synth (and also by later synth's like Sound Blaster Live! and Audigy2 for backward compatibility) is known as SBK - a predecessor of the SF2 standard, whose implementation was heavily defined by its hardware. Due to technical reasons, fluidsynth isn't capable of handling SBK files. In order to use them, SBK needs to be converted to SF2.
