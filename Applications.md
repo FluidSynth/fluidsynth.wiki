@@ -37,6 +37,7 @@ Feel free to add your application to this page if it *uses* FluidSynth. For musi
   * [MonAMI](http://monami.sourceforge.net/) - universal sensor framework, with a FluidSynth reporting plugin. 
   * [MusE](https://muse-sequencer.github.io/) - Linux Music Editor by Werner Schweer, a multi-track sequencer and audio application. 
   * [MuseScore](http://musescore.org/) - free music composition &amp; notation software. 
+  * [MuSIC-TeN Pianos](https:/www.music-ten-pianos.com) - free virtual piano app on Microsoft app store that plays MIDI and MuSIC-TeN files.
   * [mt32-pi](https://github.com/dwhinham/mt32-pi) - a baremetal kernel for the Raspberry Pi that turns it into a MIDI synthesizer, based on Munt and FluidSynth.
   * [PianoBooster ](http://pianobooster.sourceforge.net/) - MIDI File Player that teaches you how to play the piano. 
   * [Pocket Composer](https://play.google.com/store/apps/details?id=com.own.pcomposer&hl=en&gl=US) - Ful music theory app that help you to compose and create songs from scratch.
