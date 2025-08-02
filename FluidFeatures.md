@@ -87,7 +87,11 @@ Note that unless otherwise documented, CCs are interpreted individually, i.e. as
 
 ## NRPN Control Change Implementation Chart
 
-**All SF2 generators can be altered with NRPN Control Change messages.** See section 8.1.2 in the spec.
+### SF2 NRPNs
+
+:heavy_check_mark: **All SF2 generators can be altered with NRPN Control Change messages.** See section 8.1.2 in the spec.
+
+### AWE32 NRPNs
 
 As of version 2.4.5, fluidsynth also supports NPRN control found in the AWE32. Most of it is implemented according to the "AWE32 Developer's Information Pack", which however was found to be quite buggy, so fluidsynth's behavior may differ from that of real SoundBlaster card. Unless otherwise noted, the data value received by any of these NRPNs overrides the initial generator value of the corresponding SF2 generator.
 
@@ -121,6 +125,8 @@ As of version 2.4.5, fluidsynth also supports NPRN control found in the AWE32. M
 | 127 | 25 | :warning: received data value is transformed by default SF2 chorus modulator before applied to chorus generator |
 | 127 | 26 | :warning: received data value is transformed by default SF2 reverb modulator before applied to reverb generator |
 
+
+### Roland NRPNs
 
 Additionally, as of version 2.5.0, fluidsynth maps the following Roland NRPNs to regular CCs, allowing them to be overridden in a Soundfont by using modulators. The mapping was implemented according to the [SC8850 owner's manual](https://cdn.roland.com/assets/media/pdf/SC-8850_OM.pdf#page=227&zoom=133,-64,835) pages 227 and 228.
 
