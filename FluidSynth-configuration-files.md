@@ -11,7 +11,7 @@ As those two functions suggest, fluidsynth knows about a system-wide and a user-
 
 Before fluidsynth 2.5.0, the user configuration file took precedence over the system configuration. If both were found, only the user configuration was processed.
 
-Starting with fluidsynth 2.5.0, this behavior was changed. Now if the system-wide config exists, it will always be loaded. If the user config exists, it will be loaded as well. If additionally a config file has been passed to fluidsynth via the `-f` flag, it will be loaded as well. This allows users to stack the configuration. E.g. the system config may contain "always use the jack audio-driver" on this system. The user config may always load the user's favorite GeneralMidi soundfont with an optional bank-offset, while setting user-preferred reverb and chorus parameters.
+Starting with fluidsynth 2.5.0, this behavior was changed. Now if the system-wide config exists, it will always be loaded. If the user config exists, it will be loaded as well, potentially overriding settings of the system-wide config. If additionally, a config file has been passed to fluidsynth via the `-f` flag, it will be loaded as well overriding settings of the user config. This allows users to stack the configuration. E.g., the system config may contain "always use the jack audio-driver" on this system. The user config may always load the user's favorite GeneralMidi soundfont with an optional bank-offset, while the config passed via the `-f` flag may set reverb and chorus parameters specific for a particular song or setup.
 
 ## User configuration
 
