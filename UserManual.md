@@ -6,9 +6,9 @@ This document has the same layout as the manpage, but it contains links to other
 
 FluidSynth - a [[SoundFont]] synthesizer 
 
-## SYNOPSIS
+## USAGE
 
-fluidsynth [options] [ [[SoundFonts|SoundFont]] ] [ midifiles ]
+`fluidsynth [options] [soundFonts] [ midifiles ]`
 
 ## DESCRIPTION
 
@@ -34,6 +34,15 @@ FluidSynth accepts the following options (call FluidSynth with the --help option
     
 
 > The audio driver to use. \"-a help\" to list valid options 
+
+-b, --bank-offset=[num]
+
+> A positional flag that specifies the bank-offset for any Soundfonts following that flag. Can be specified multiple times. Example:
+>
+> fluidsynth A.sf2 -b 1 someTune.mid B.sf2 C.sf2 -b 2 D.sf2
+>
+> Would cause A.sf2 to be loaded with a bank-offset of zero, B.sf2 and C.sf2 loaded with bank-offset=1, and D.sf2 loaded with bank-offset=2.
+
 
 -C, --chorus
     
