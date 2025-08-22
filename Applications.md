@@ -8,6 +8,7 @@ Feel free to add your application to this page if it *uses* FluidSynth. For musi
   * [Audacious](https://audacious-media-player.org/) - Open source audio player for Linux, BSD derivatives and Microsoft Windows.
   * <https://beatscratch.io> - BeatScratch uses FluidSynth for playback on Android.
   * [Beeano Midi](http://beeanomidi.com) - MIDI player and converter for Windows.
+  * [Cholidean Harmony Structure](https://github.com/jimishol/cholidean-harmony-structure#cholidean-harmony-structure) - A projection of 12-tone Equal Temperament music systems into 3D space that uses fluidsynth as MIDI player.
   * [Cydrea Music](https://www.cydrea.com) - Cydrea Music combines A.I. and procedural generation to bring you a catalog of 65 quadrillion songs that you can play, edit, export (audio and MIDI) and use for free for content creation, game development, music production, etc. The free tier gives you 100+ songs everyday, forever.
   * [Denemo](http://www.denemo.org) - front end for [LilyPond](http:///www.lilypond.org) music typesetter.
   * [DOSBox Staging](https://dosbox-staging.github.io/) - x86/DOS emulator.
