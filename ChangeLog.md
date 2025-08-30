@@ -46,6 +46,12 @@
 * [2.0.0](#fluidsynth-200)
 * [1.1.11 and older](#fluidsynth-1111)
 
+# FluidSynth 2.4.8
+
+* Fix systemd daemon failing with spaces in Soundfont filenames (#1608)
+* Fix a build issue on OpenIndiana (#1615)
+* Fluidsynth now explains why it discards invalid generators when run in verbose mode (#829)
+
 # FluidSynth 2.4.7
 
 * All previous versions of fluidsynth have incorrectly rejected Soundfont files with unknown `INFO` subchunks (#1580, thanks to @spessasus)
