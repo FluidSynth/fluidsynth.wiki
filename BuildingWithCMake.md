@@ -364,3 +364,21 @@ cmake -DCMAKE_TOOLCHAIN_FILE=my-fluid-toolchain.cmake -Denable-libsndfile=0 -Den
 ```
 
 If your environment is setup correctly cmake should find the compiler and the glib libraries for the target platform and exit successfully.
+
+## Output Library naming conventions
+
+Depending on the target OS and a several compilation settings, fluidsynth's cmake build system will generate library files with different naming. Below is a table which highlights the different naming conventions.
+
+`<FULL.SOVERSION>` refers to the full version of the library (this is different from fluidsynth's release version!), e.g. `3.5.1`.
+
+`<SOVERSION>` refers to the major part of the library version, e.g. `3`.
+
+OS | dynamic library | static library
+--- | --- | ---
+MacOS Framework | `FluidSynth.framework/Versions/<SOVERSION>/FluidSynth` | ?
+MacOS Universal Libs | `libfluidsynth.<FULL.SOVERSION>.dylib` | `libfluidsynth.a`
+Android | `libfluidsynth.so` | `libfluidsynth.a`
+Other Unixoids (Linux, BSD, Solaris, etc.) | `libfluidsynth.so.<VERSION>` | `libfluidsynth.a`
+Windows (native & MinGW) | `libfluidsynth-<SOVERSION>.dll` (import lib: `libfluidsynth-<SOVERSION>.lib`) | `libfluidsynth-<SOVERSION>.lib`
+Windows (CygWin) | ? | ?
+OS/2 | `FLUIDSY3.DLL` | ?
