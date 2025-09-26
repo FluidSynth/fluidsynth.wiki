@@ -9,6 +9,7 @@
 * [Building with Visual Studio on Windows](#building-with-visual-studio-on-windows)
 * [Building on OS X](#building-on-os-x)
 * [Cross-Compilation](#cross-compilation)
+* [Output library naming conventions](#output-library-naming-conventions)
 
 ## What is CMake?
 
