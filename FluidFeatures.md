@@ -128,7 +128,7 @@ As of version 2.4.5, fluidsynth also supports NPRN control found in the AWE32. M
 
 ### Roland NRPNs
 
-Additionally, as of version 2.5.0, fluidsynth maps the following Roland NRPNs to regular CCs, allowing them to be overridden in a Soundfont by using modulators. The mapping was implemented according to the [SC8850 owner's manual](https://cdn.roland.com/assets/media/pdf/SC-8850_OM.pdf#page=227&zoom=133,-64,835) pages 227 and 228.
+Additionally, as of version 2.5.0, fluidsynth maps the following Roland NRPNs to regular CCs, allowing them to be overridden in a Soundfont by using modulators. The mapping was implemented according to the [SC8850 owner's manual](https://cdn.roland.com/assets/media/pdf/SC-8850_OM.pdf#page=227&zoom=133,-64,835) pages 227 and 228. Note that this mapping will only occur if the synth is operated in GS mode (i.e. `synth.midi-bank-select` is set to `gs`).
 
 | NRPN MSB | NRPN LSB | Implementation Status |
 | --- | --- | --- |
