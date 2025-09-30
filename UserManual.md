@@ -31,7 +31,7 @@ For some scenarios, it might be useful to execute certain shell commands right u
 FluidSynth accepts the following options (call FluidSynth with the --help option to get most up-to-date information): 
 
 -a, --audio-driver=[label]
-    
+
 
 > The audio driver to use. \"-a help\" to list valid options 
 
@@ -45,92 +45,92 @@ FluidSynth accepts the following options (call FluidSynth with the --help option
 
 
 -C, --chorus
-    
+
 
 > Turn the chorus on or off [0|1|yes|no, default = on] 
 
 -c, --audio-bufcount=[count]
-    
+
 
 > Number of audio buffers 
 
 -d, --dump
-    
+
 
 > Dump incoming and outgoing MIDI events to stdout 
 
 -E, --audio-file-endian
-    
+
 
 > Audio file endian for fast rendering or aufile driver (\"-E help\" for list) 
 
 -f, --load-config
-    
+
 
 > Right upon starting, load and execute a configuration file containing fluidsynth related shell commands as described [in the Section below](https://github.com/FluidSynth/fluidsynth/wiki/UserManual#shell-commands). 
 
 -F, --fast-render=[file]
-    
+
 
 > Render MIDI file to raw audio data and store in [file] 
 
 -G, --audio-groups
-    
+
 
 > Defines the number of LADSPA audio nodes 
 
 -g, --gain
-    
+
 
 > Set the master gain [0 &lt; gain &lt; 10, default = 0.2] 
 
 -h, --help
-    
+
 
 > Print out this help summary 
 
 -i, --no-shell
-    
+
 
 > Don't read commands from the shell [default = yes] 
 
 -j, --connect-jack-outputs
-    
+
 
 > Attempt to connect the jack outputs to the physical ports 
 
 -K, --midi-channels=[num]
-    
+
 
 > The number of midi channels [default = 16] 
 
 -L, --audio-channels=[num]
-    
+
 
 > The number of stereo audio channels [default = 1] 
 
 -l, --disable-lash
-    
+
 
 > Don't connect to LASH server 
 
 -m, --midi-driver=[label]
-    
+
 
 > The name of the midi driver to use [oss,alsa,alsa_seq,...] 
 
 -n, --no-midi-in
-    
+
 
 > Don't create a midi driver to read MIDI input events [default = yes] 
 
 -O, --audio-file-format
-    
+
 
 > Audio file format for fast rendering or aufile driver (\"-O help\" for list) 
 
 -o
-    
+
 
 > Define a setting, -o name=value (\"-o help\" to dump current values). See [[FluidSettings]] for details 
 
@@ -148,37 +148,37 @@ FluidSynth accepts the following options (call FluidSynth with the --help option
 
 
 -R, --reverb
-    
+
 
 > Turn the reverb on or off [0|1|yes|no, default = on] 
 
 -r, --sample-rate
-    
+
 
 > Set the sample rate 
 
 -s, --server
-    
+
 
 > Start FluidSynth as a server process 
 
 -T, --audio-file-type
-    
+
 
 > Audio file type for fast rendering or aufile driver (\"-T help\" for list) 
 
 -v, --verbose
-    
+
 
 > Print out verbose messages about midi events (synth.verbose=1) as well as other debug messages
 
 -V, --version
-    
+
 
 > Show version of program 
 
 -z, --audio-bufsize=[size]
-    
+
 
 > Size of each audio buffer 
 
@@ -192,274 +192,295 @@ When starting FluidSynth an interactive shell opens. This section describes the 
 
 ### GENERAL
 
-help
-    
+- `help`  
+  Shows help topics (`help TOPIC` for more info)
 
-> Prints out a summary of the main commands 
+- `help help`  
+  Shows a list of help topics (`help <topic>`)
 
-help help
-    
+- `help all`  
+  Prints help for all topics
 
-> Prints out list of other help topics (type \"help &lt;topic&gt;\") 
+- `quit`  
+  Quits the synthesizer
 
-quit
-    
+- `source filename`  
+  Loads commands from a file and executes them line by line
 
-> Quit the synthesizer 
+- `echo arg`  
+  Prints `arg` to output
 
-### SOUNDFONTS
+- `sleep duration`  
+  Sleeps for `duration` milliseconds
 
-load filename [reset] [bankofs]
-    
+- `reset`  
+  System reset (all notes off, all sound off, reset controllers, etc.)
 
-> Load a [[SoundFont]] onto the SoundFont stack. If `reset` is 1 (which is the implicit default), all currently in-use SoundFont presets will be re-evaluated with the newly loaded SoundFont taken into account. Optionally, you can specify a non-zero bank offset for the new SoundFont. For example the command
-`load soundfont.sf2 0 10` will load the soundfont.sf2 with a bank offset of 10 without re-evaluating the presets.
+### SOUNDFONTS & SYNTH
 
+- `load filename [reset] [bankofs]`  
+  Load a SoundFont onto the SoundFont stack. If `reset` is 1 (which is the implicit default), all currently in-use SoundFont presets will be re-evaluated with the newly loaded SoundFont taken into account. Optionally, you can specify a _non-zero_ bank offset for the new SoundFont. For example the command `load soundfont.sf2 0 10` will load the `soundfont.sf2` with a bank offset of 10 without re-evaluating the presets.
 
-unload number
-    
+- `unload number [reset]`  
+  Unload a [[SoundFont]] by its stack index (`reset=1` default)
 
-> Unload a [[SoundFont]]. The number is the index of the [[SoundFont]] on the stack. 
+- `reload number`  
+  Reload the [[SoundFont]] by its stack index
 
-fonts
-    
+- `fonts`  
+  List all loaded [[SoundFonts|SoundFont]] on the stack
 
-> Lists the current [[SoundFonts|SoundFont]] on the stack 
+- `inst number`  
+  Print available instruments for the [[SoundFont]] at given stack index
 
-inst number
-    
+- `channels [-verbose]`  
+  Print out the presets of all channels. Use `-verbose` for more details.
 
-> Print out the available instruments for the [[SoundFont]]. 
+- `voice_count`  
+  Prints the number of active synthesis voices
 
-### MIDI MESSAGES
+### MIDI EVENTS
 
-noteon channel key velocity
-    
+- `noteon channel key velocity`  
+  Send a note-on event
 
-> Send a note-on event 
+- `noteoff channel key`  
+  Send a note-off event
 
-noteoff channel key
-    
+- `pitch_bend channel offset`  
+  Send a pitch bend event
 
-> Send a note-off event 
+- `pitch_bend_range channel range`  
+  Set pitch bend range for the MIDI channel
 
-cc channel ctrl value
-    
+- `cc channel ctrl value`  
+  Send a control change MIDI event
 
-> Send a control change event 
+- `prog channel num`  
+  Send a program change event
 
-prog chan num
-    
-
-> Send program-change message 
-
-select chan sfont bank prog
-    
-
-> Combination of bank-select and program-change 
-
-channels
-    
-
-> Print out the presets of all channels. 
+- `select channel sfont bank prog`  
+  Combination of bank-select and program-change
 
 ### AUDIO SYNTHESIS
 
-gain value
-    
+- `gain value`  
+  Set the master gain (0 < gain < 5)
 
-> Set the master gain (0 &lt; gain &lt; 5) 
+- `interp num`  
+  Choose the interpolation method for all channels
 
-interp num
-    
+- `interpc channel num`  
+  Choose the interpolation method for one channel
 
-> Choose the interpolation method for all channels 
+### POLYMONO & CHANNEL MODES
 
-interpc chan num
-    
+- `basicchannels`  
+  Prints the list of basic channels
 
-> Choose the interpolation method for one channel 
+- `resetbasicchannels [chan1 chan2..]`  
+  Resets all or some basic channels
+
+- `setbasicchannels [chan mode val...]`  
+  Sets default, adds basic channels
+
+- `channelsmode [chan1 chan2..]`  
+  Prints channel mode for specified/all channels
+
+- `legatomode [chan1 chan2..]`  
+  Prints legato mode for specified/all channels
+
+- `setlegatomode chan mode [chan mode..]`  
+  Set legato mode for channels
+
+- `portamentomode [chan1 chan2..]`  
+  Prints portamento mode for specified/all channels
+
+- `setportamentomode chan mode [chan mode..]`  
+  Set portamento mode for channels. The mode corresponds to the `enum fluid_channel_portamento_mode`, i.e.
+  * Mode 0 - Portamento on every note (staccato or legato)
+  * Mode 1 - Portamento only on legato notes
+  * Mode 2 - Portamento only on staccato notes
+
+- `breathmode [chan1 chan2..]`  
+  Print breath options for channels
+
+- `setbreathmode chan poly(1/0) mono(1/0) breath_sync(1/0) [..]`  
+  Set breath mode for channels
+
+### TUNING COMMANDS
+
+- `tuning name bank prog`  
+  Create a tuning with name, bank, and program number
+
+- `tune bank prog key pitch`  
+  Tune a key to a specific pitch
+
+- `settuning chan bank prog`  
+  Set a tuning for a MIDI channel
+
+- `resettuning chan`  
+  Restore default tuning for a MIDI channel
+
+- `tunings`  
+  Lists available tunings
+
+- `dumptuning bank prog`  
+  Print pitch details of the tuning
+
+
+### SETTINGS
+
+- `set name value`  
+  Set the value of a setting (must be real-time for immediate effect)
+
+- `get name`  
+  Get the value of a setting
+
+- `info name`  
+  Get information about a setting
+
+- `settings`  
+  List all settings
+
 
 ### REVERB
 
 *Note:* Before FluidSynth 2.0 custom reverb commands existed. Starting with 2.0 users are encouraged to set reverb parameters via the realtime [[FluidSettings]] as described below.
 
-set synth.reverb.active [0|1]
+- `set synth.reverb.active [0|1]`  
+  Turn the reverb on or off 
 
-> Turn the reverb on or off 
 
+- `set synth.reverb.room-size num`__
+  Change reverb room size (i.e the reverb time) in the range `[0 to 1.0]` (default: 0.2) 
 
-set synth.reverb.room-size num
+- `set synth.reverb.damp num`  
+  Change reverb damping in the range `[0.0 to 1.0]` (default: 0.0)
+    * When 0.0, no damping.
+    * Between 0.0 and 1.0, higher frequencies have less reverb time than lower frequencies.
+    * When 1.0, all frequencies are damped even if room size is at maximum value.
 
-> Change reverb room size (i.e the reverb time) in the range [0 to 1.0] (default: 0.2) 
+- `set synth.reverb.width num`  
+  Change reverb width in the range `[0.0 to 100.0]` (default: 0.5)
+  `num` value defines how much the right channel output is separated of the left channel output.
+    * When 0.0, there is no separation (i.e the output is mono).
+    * When 100.0, the stereo effect is maximum.
 
-set synth.reverb.damp num
-    
-> Change reverb damping in the range [0.0 to 1.0] (default: 0.0)
-> * When 0.0, no damping.
-> * Between 0.0 and 1.0, higher frequencies have less reverb time than lower frequencies.
-> * When 1.0, all frequencies are damped even if room size is at maximum value.
-
-set synth.reverb.width num
-    
-> Change reverb width in the range [0.0 to 100.0] (default: 0.5)
-
-> num value defines how much the right channel output is separated of the left channel output.
-> * When 0.0, there is no separation (i.e the output is mono).
-> * When 100.0, the stereo effect is maximum.
-
-set synth.reverb.level num
-    
-> Change reverb output level in the range [0.0 to 1.0] (default: 0.9)
+- `set synth.reverb.level num`  
+  Change reverb output level in the range `[0.0 to 1.0]` (default: 0.9)
 
 ### CHORUS
 
 *Note:* Before FluidSynth 2.0 custom chorus commands existed. Starting with 2.0 users are encouraged to set chorus parameters via the realtime [[FluidSettings]] as described below.
 
-set synth.chorus.active [0|1]
+- `set synth.chorus.active [0|1]`  
+  Turn the chorus on or off
 
-> Turn the chorus on or off
+- `set synth.chorus.nr n`  
+  Use n delay lines (default 3)
 
-set synth.chorus.nr n
+- `set synth.chorus.level num`  
+  Set output level of each chorus line to `num`
 
-> Use n delay lines (default 3)
+- `set synth.chorus.speed num`  
+  Set mod speed of chorus to `num` (Hz)
 
-set synth.chorus.level num
+- `set synth.chorus.depth num`  
+  Set chorus modulation depth to `num` (ms)
 
-> Set output level of each chorus line to num 
+### ROUTER
 
-set synth.chorus.speed num
+- `router_default`  
+  Reload default MIDI routing rules
 
-> Set mod speed of chorus to num (Hz) 
+- `router_clear`  
+  Delete all MIDI routing rules
 
-set synth.chorus.depth num
+- `router_begin [note|cc|prog|pbend|cpress|kpress]`  
+  Start a new routing rule for an event type
 
-> Set chorus modulation depth to num (ms) 
+- `router_chan min max mul add`  
+  Filter/map MIDI channels for the current rule
 
-### MIDI ROUTER
+- `router_par1 min max mul add`  
+  Filter/map parameter 1 (key/ctrl nr) for the current rule
 
-router_default
-    
+- `router_par2 min max mul add`  
+  Filter/map parameter 2 (vel/cc val) for the current rule
 
-> Reloads the default MIDI routing rules (input channels are mapped 1:1 to the synth) 
+- `router_end`  
+  Commit the current routing rule
 
-router_clear
-    
+### PLAYER
 
-> Deletes all MIDI routing rules. Please note that deleting all rules means that all events for all types are dropped. Please see the examples below on how to modify only a selected type of event and pass all the rest unchanged.
+- `player_start`  
+  Start playing from the beginning of the current song
 
-router_begin [note|cc|prog|pbend|cpress|kpress]
-    
+- `player_stop`  
+  Stop playing
 
-> Starts a new routing rule for events of the given type:
-> - note - note-on and note-off
-> - cc - control change
-> - prog - program change
-> - pbend - pitch bend
-> - cpress - channel pressure (channel aftertouch)
-> - kpress - key pressure (polyphonic aftertouch)
+- `player_cont`  
+  Continue playing
 
-router_chan min max mul add
-    
+- `player_seek num`  
+  Move forward/backward in current song by +/-num ticks
 
-> Limits the rule for events on min &lt;= chan &lt;= max. If the channel falls into the window, it is multiplied by 'mul', then 'add' is added. 
+- `player_next`  
+  Move to next song
 
-router_par1 min max mul add
-    
+- `player_loop num`  
+  Set loop number (-1 = loop forever)
 
-> Limits parameter 1 (for example note number in a note events). Similar to router_chan. 
+- `player_tempo_bpm num`  
+  Set tempo to num beats per minute
 
-router_par2 min max mul add
-    
+- `player_tempo_int [mul]`  
+  Set internal tempo multiplied by mul (default 1.0)
 
-> Limits parameter 2 (for example velocity in a note event). Similar to router_chan. 
+### LADSPA (if compiled with LADSPA support and enabled via `synth.ladspa.active=1`)
 
-router_end
-    
+- `ladspa_effect <name> <library> [plugin] [--mix [gain]]`  
+  Create a new effect from a LADSPA plugin
 
-> Finishes the current rule and adds it to the router. 
+- `ladspa_link <effect> <port> <buffer or host port>`  
+  Connect an effect port to a host port or buffer
 
-#### Router examples
+- `ladspa_buffer <name>`  
+  Create a LADSPA buffer
 
-```shell
-router_clear  
-router_begin note  
-router_chan 0 7 0 15  
-router_end  
-```
+- `ladspa_set <effect> <port> <value>`  
+  Set the value of an effect control port
 
-Will accept only events of type "note" from the lower 8 MIDI channels, all other events of different types or note events on other channels will be dropped. Regardless of the channel (0-7), the synthesizer plays the note on ch 15 (synthchannel=midichannel*0+15). 
+- `ladspa_check`  
+  Check LADSPA configuration
 
-```shell
-router_begin cc  
-router_chan 0 7 0 15  
-router_par1 1 1 0 64  
-router_end  
-```
+- `ladspa_start`  
+  Start LADSPA effects
 
-Configures the modulation wheel to act as sustain pedal (transforms CC 1 to CC 64 on the lower 8 MIDI channels, routes to ch 15). 
+- `ladspa_stop`  
+  Stop LADSPA effect unit
 
-```shell
-router_clear
+- `ladspa_reset`  
+  Stop and reset LADSPA effects
 
-router_begin note
-router_par2 0 127 0 60
-router_end
+### PROFILING (if compiled with profiling support)
 
-router_begin cc
-router_end
+- `profile`  
+  Prints default profiling parameters
 
-router_begin prog
-router_end
-```
+- `prof_set_notes nbr [bank prog]`  
+  Sets notes number and preset bank/program for profiling
 
-This router will only pass note, cc and progam change events. Note events will always have a fixed velocity of 60, cc and prog events are passed on unchanged.
+- `prof_set_print mode`  
+  Sets the profiling print mode
 
+- `prof_start [n_prof [dur]]`  
+  Starts n_prof profiling measures of duration dur (ms) each
 
-### LADSPA
-
-LADSPA must be enabled for these commands to work (`-o synth.ladspa.active=1`). Please also see the [LADSPA documentation](https://github.com/FluidSynth/fluidsynth/blob/master/doc/ladspa.md) for more details on how to use these commands.
-
-ladspa_effect
-> Create a new effect from a LADSPA plugin
-
-ladspa_link
-> Connect an effect port to a host port or buffer
-
-ladspa_buffer
-> Create a LADSPA buffer
-
-ladspa_set
-> Set the value of an effect control port
-
-ladspa_check
-> Check LADSPA configuration
-
-ladspa_start
-> Start LADSPA effects
-
-ladspa_stop
-> Stop LADSPA effect unit
-
-ladspa_reset
-> Stop and reset LADSPA effects
+---
 
 ## AUTHORS
-
-Peter Hanappe  
-
-
-Markus Nentwig  
-
-
-Antoine Schmitt  
-
-
-Joshua \"Element\" Green  
-
-
-Stephane Letz  
-
 
 Please check the [AUTHORS](https://github.com/FluidSynth/fluidsynth/blob/master/AUTHORS) and [THANKS](https://github.com/FluidSynth/fluidsynth/blob/master/THANKS) files for all credits 
 
