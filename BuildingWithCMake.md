@@ -23,22 +23,24 @@ More information and documentation is available at the [CMake project site](http
 
 CMake is free software. You can get the [sources and pre-compiled packages](http://www.cmake.org/cmake/resources/software.html) for Linux and other systems. 
 
-You need CMake 3.13 or later to build FluidSynth. However we **recommend to use CMake 3.15 or later**.
+You need CMake 3.13 or later to build FluidSynth. However we **recommend to use CMake 3.18 or later**.
 
 ## Requirements
 
 A minimal build of fluidsynth has the following requirements:
 
   * A C compiler. [GCC](http://gcc.gnu.org/) is the primary compiler, including the [MinGW](http://mingw.org) port for Windows, and the [Apple port](http://developer.apple.com/tools/gcc_overview.html) for Mac OSX. MS Visual C is also supported. Technically, _any_ C90 compliant compiler should work.
-  * Starting with fluidsynth 2.2.0, a C++98 compliant compiler will be required.
-  * CMake >= 3.1.0
+  * Starting with fluidsynth 2.5.0, a C++11 compliant compiler will be required.
+  * CMake >= 3.13.0
   * make, gmake, nmake, or an IDE as [MS VisualStudio Express](http://www.microsoft.com/express/), [Eclipse CDT](http://www.eclipse.org/cdt/), [Xcode](http://developer.apple.com/tools/xcode/) and others.
   * [pkg-config](http://pkg-config.freedesktop.org/wiki/) tool.
-  * [glib and gthread](http://www.gtk.org) libraries.
+  *  Starting with version 2.5.0, fluidsynth additionally requires a submodule [gcem](https://github.com/kthohr/gcem), that Github unfortunately doesn't include in the auto-generated source archive. If gcem is unavailable (i.e. the `gcem` directory in the source archive root is empty), it will be automatically downloaded from Github, i.e. **an internet connection will be required during the build**.
 
 
 <details><summary>Some other libraries can be <strong>optionally</strong> included at build time, providing additional functionality. Click here to view them.</summary><br />
 
+  * C++17 compliant compiler and standard library
+  * [glib and gthread](http://www.gtk.org) libraries.
   * [libsndfile](http://www.mega-nerd.com/libsndfile/) - Allows for rendering MIDI to numerous audio file formats. Otherwise only rendering to RAW PCM files is supported.
   * [libinstpatch](https://github.com/swami/libinstpatch) - Enables loading of Downloadable Sounds (DLS) files as alternative Soundfont format
   * [JACK](http://jackaudio.org) - Jack Audio Connection Kit, inter-application audio routing found on Linux and Mac OS X
@@ -89,7 +91,7 @@ Valid values for boolean (`enable-xxxx`) options: 1, 0, yes, no, on, off.
 
   * There are also several alternative CMake front-ends, if you don't want to use the command line interface: 
     * ncurses based program, for Linux and Unix: `ccmake`
-    * GUI, Qt4 based program, multiplatform: `cmake-gui`
+    * GUI, Qt-based program, multiplatform: `cmake-gui`
     * GUI, Windows native program: `CMakeSetup.exe`
 
 Then, **execute the build command**. If you used the Makefiles generator (the default in Linux and other Unix systems) then execute `make`, `gmake` or `mingw32-make`. If you generated a project file, e.g. a MSVS solution, use your IDE to build it.
