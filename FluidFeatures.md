@@ -93,7 +93,7 @@ Note that unless otherwise documented, CCs are interpreted individually, i.e. as
 
 ### AWE32 NRPNs
 
-As of version 2.4.5, fluidsynth also supports NPRN control found in the AWE32. Most of it is implemented according to the "AWE32 Developer's Information Pack", which however was found to be quite buggy, so fluidsynth's behavior may differ from that of real SoundBlaster card. Unless otherwise noted, the data value received by any of these NRPNs overrides the initial generator value of the corresponding SF2 generator.
+As of version 2.4.5, fluidsynth also supports NRPN control found in the AWE32. Most of it is implemented according to the "AWE32 Developer's Information Pack", which however was found to be quite buggy, so fluidsynth's behavior may differ from that of real SoundBlaster card. Unless otherwise noted, the data value received by any of these NRPNs overrides the initial generator value of the corresponding SF2 generator.
 
 | NRPN MSB | NRPN LSB | Implementation Status |
 | --- | --- | --- |
