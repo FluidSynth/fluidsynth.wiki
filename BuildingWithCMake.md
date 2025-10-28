@@ -9,6 +9,7 @@
 * [Building with Visual Studio on Windows](#building-with-visual-studio-on-windows)
 * [Building on OS X](#building-on-os-x)
 * [Cross-Compilation](#cross-compilation)
+* [Installation](#installation)
 * [Output library naming conventions](#output-library-naming-conventions)
 
 ## What is CMake?
@@ -367,6 +368,21 @@ cmake -DCMAKE_TOOLCHAIN_FILE=my-fluid-toolchain.cmake -Denable-libsndfile=0 -Den
 ```
 
 If your environment is setup correctly cmake should find the compiler and the glib libraries for the target platform and exit successfully.
+
+## Installation
+
+Starting with 2.5.1 fluidsynth provides three cmake components:
+
+* `fluidsynth_program`
+* `fluidsynth_runtime`
+* `fluidsynth_development`
+
+Those can be used at install time to selectively install built files. E.g.:
+```
+$ cmake --install build --component fluidsynth_runtime
+```
+will install only the shared library, without installing the CLI program or the headers.
+
 
 ## Output Library naming conventions
 
