@@ -1,3 +1,4 @@
+* [2.5.1](#fluidsynth-251)
 * [2.5.0](#fluidsynth-250)
 * [2.4.8](#fluidsynth-248)
 * [2.4.7](#fluidsynth-247)
@@ -47,6 +48,21 @@
 * [2.0.1](#fluidsynth-201)
 * [2.0.0](#fluidsynth-200)
 * [1.1.11 and older](#fluidsynth-1111)
+
+# FluidSynth 2.5.1
+
+* Previous versions have incorrectly exposed private C++ and inline symbols; they are now hidden from the library (#1676)
+* Fluidsynth now resets DataEntry values when it receives (N)RPN MSB/LSB to prevent off-tuned channels (#1672, thanks to @rsp4jack)
+* It is now possible to install the library, header and executable independently from each other (#1693, refer to [wiki](https://github.com/FluidSynth/fluidsynth/wiki/BuildingWithCMake#installation) for details, thanks to @pedrolcl)
+* Add a CI pipeline for iOS and publish precompiled iOS binaries for each release (#1703, #1677, thanks to @withSang)
+* Fix the precompiled Windows binaries lacking dependency libraries (#1668)
+* Fix a regression introduced in 2.5.0, that could have caused a NULL pointer deref when playing AWE32 NRPN MIDIs (#1691)
+* Fix a regression introduced in 2.5.0, that caused convex unipolar modulators to use a concave mapping (#1697)
+* Fix a regression introduced in 2.4.6, which in rare cases could have caused the cutoff frequency of the IIR filter to get stuck or change abruptly (#1679)
+* Fix a build issue where fluidsynth was trying to find glib even when it shouldn't (#1673, thanks to @dg0yt)
+* Fix a build issue on MacOS (#1684, thanks to @pedrolcl)
+* Fix typos in ALSA log messages (#1704, thanks to @toadster172)
+
 
 # FluidSynth 2.5.0
 
