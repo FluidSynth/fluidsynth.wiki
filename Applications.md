@@ -44,6 +44,7 @@ Feel free to add your application to this page if it *uses* FluidSynth. For musi
   * [Pocket Composer](https://play.google.com/store/apps/details?id=com.own.pcomposer&hl=en&gl=US) - Ful music theory app that help you to compose and create songs from scratch.
   * [pygame](http://www.pygame.org/) - multi media library for the python language. Uses fluidsynth to play midi music, mostly on linux.
   * [Radium](http://users.notam02.no/~kjetism/radium) - music editor inspired by the tracker interface.
+  * [Raagas](https://play.google.com/store/apps/details?id=rc.raagas) - Powered by FluidSynth, the app renders generated MIDI into expressive, high-fidelity sound using real Indian instrument soundfonts, bringing algorithmic compositions to life on device.
   * [QSynth](http://qsynth.sourceforge.net) - Qt front end for FluidSynth brought to you by Rui Capela. 
   * [Quote2Note](https://github.com/llang629/quote2note) - Translates stock quotes into musical notes. 
   * [ScoreDate](https://github.com/shlomiv/ScoreDate) - open source software written in Java that helps musicians to learn music reading and ear training. 
