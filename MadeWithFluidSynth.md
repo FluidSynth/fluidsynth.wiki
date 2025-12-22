@@ -7,3 +7,4 @@ This page is for links to Music and Audio created by FluidSynth.
   * <http://www.youtube.com/XRayAus> - All X-Ray Oz songs are created with Rosegarden and QSynth (using the FluidR3 soundfont). 
   * <http://suedwestlicht.saar.de> - Some songs created with free software including FluidSynth and Rosegarden, with female vocals. Many instruments come from the FluidR3 [[SoundFont]]. Website is in German.
   * <https://www.crowdsupply.com/cardona-bits/haxophone> - This hackable electronic saxophone uses FluidSynth for sound.
+  * <https://play.google.com/store/apps/details?id=rc.raagas> - Powered by FluidSynth, the app renders generated MIDI into expressive, high-fidelity sound using real Indian instrument soundfonts, bringing algorithmic compositions to life on device.
