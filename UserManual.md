@@ -37,7 +37,7 @@ FluidSynth accepts the following options (call FluidSynth with the --help option
 
 -b, --bank-offset=[num]
 
-> A positional flag that specifies the bank-offset for any Soundfonts following that flag. Can be specified multiple times. Example:
+> A positional flag that specifies the bank-offset for any Soundfonts following that flag. Can be specified multiple times. Available since FluidSynth 2.5.0. Example:
 >
 > fluidsynth A.sf2 -b 1 someTune.mid B.sf2 C.sf2 -b 2 D.sf2
 >
