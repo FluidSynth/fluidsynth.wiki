@@ -1,3 +1,4 @@
+* [2.5.2](#fluidsynth-252)
 * [2.5.1](#fluidsynth-251)
 * [2.5.0](#fluidsynth-250)
 * [2.4.8](#fluidsynth-248)
@@ -48,6 +49,13 @@
 * [2.0.1](#fluidsynth-201)
 * [2.0.0](#fluidsynth-200)
 * [1.1.11 and older](#fluidsynth-1111)
+
+# FluidSynth 2.5.2
+
+* The CoreAudio driver has gained iOS support (#1720, thanks to @neoharp-dev)
+* Improve error handling and reporting when loading default soundfont (#1712)
+* Improve logging and side-effect mitigation when basic channel configuration changes (#1695)
+* Fix `CVE-2025-68617` - a heap-based use-after-free involving DLS files (GHSA-ffw2-xvvp-39ch)
 
 # FluidSynth 2.5.1
 
