@@ -50,6 +50,9 @@
 * [2.0.0](#fluidsynth-200)
 * [1.1.11 and older](#fluidsynth-1111)
 
+<audio id="mwe_player_0_placeholder" preload="none" data-mw-tmh="" class="" width="250" style="width:250px;" data-durationhint="13" data-mwtitle="Flanger.ogg" data-mwprovider="wikimediacommons" resource="https://github.com/FluidSynth/testdata/blob/master/iir_filter/1415_the-nervous-filter/The%20Nervous%20Filter%20trimmed.ogg" playsinline="" disabled="disabled" tabindex="-1"></audio>
+
+
 # FluidSynth 2.5.2
 
 * The CoreAudio driver has gained iOS support (#1720, thanks to @neoharp-dev)
