@@ -1,3 +1,4 @@
+* [2.5.3](#fluidsynth-253)
 * [2.5.2](#fluidsynth-252)
 * [2.5.1](#fluidsynth-251)
 * [2.5.0](#fluidsynth-250)
@@ -50,8 +51,14 @@
 * [2.0.0](#fluidsynth-200)
 * [1.1.11 and older](#fluidsynth-1111)
 
-<audio id="mwe_player_0_placeholder" preload="none" data-mw-tmh="" class="" width="250" style="width:250px;" data-durationhint="13" data-mwtitle="Flanger.ogg" data-mwprovider="wikimediacommons" resource="https://github.com/FluidSynth/testdata/blob/master/iir_filter/1415_the-nervous-filter/The%20Nervous%20Filter%20trimmed.ogg" playsinline="" disabled="disabled" tabindex="-1"></audio>
 
+# FluidSynth 2.5.3
+
+* Support building for tvOS (#1743, thanks to @Ghabry)
+* Several minor fixes for the CMake buildsystem (#1742)
+* Several documentation updates (#1745, #1736, thanks to @jimhen3ry)
+* Fix a build issue when fluidsynth is consumed as part of a bigger CMake project (#1752, thanks to @thal)
+* Fix fluidsynth being unable to load SoundFonts when being compiled with an old version of MinGW (#1755)
 
 # FluidSynth 2.5.2
 
@@ -73,7 +80,6 @@
 * Fix a build issue where fluidsynth was trying to find glib even when it shouldn't (#1673, thanks to @dg0yt)
 * Fix a build issue on MacOS (#1684, thanks to @pedrolcl)
 * Fix typos in ALSA log messages (#1704, thanks to @toadster172)
-
 
 # FluidSynth 2.5.0
 
