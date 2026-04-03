@@ -82,7 +82,7 @@ Note that unless otherwise documented, CCs are interpreted individually, i.e. as
 | (002) RPN_CHANNEL_COARSE_TUNE    | :heavy_check_mark: |
 | (003) Tuning Program Select      | :heavy_check_mark: |
 | (004) Tuning Bank Select         | :heavy_check_mark: |
-| (005) Modulation Depth Range     | :x: Not yet implemented |
+| (005) Modulation Depth Range     | :heavy_check_mark: Supported added in fluidsynth 2.6.0 |
 | (006) MPE Configuration Message  | :x: Not yet implemented |
 
 ## NRPN Control Change Implementation Chart
