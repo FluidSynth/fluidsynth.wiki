@@ -58,6 +58,7 @@ Feel free to add your application to this page if it *uses* FluidSynth. For musi
   * [VLC](http://www.videolan.org/) - highly portable multimedia player for various audio and video formats. 
   * [~VMPK &amp; FluidSynth~](https://vmpk.sourceforge.io/n9/) - ~virtual MIDI Piano Keyboard with FluidSynth for MeeGo Harmattan devices (Nokia N9 and N950)~. Deprecated and unmaintained.
   * [VMPK](https://vmpk.sourceforge.io/) - virtual MIDI Piano Keyboard with FluidSynth backend.
+  * [wxFluid](https://github.com/bbouchez/wxFluid) - wxWidgets based FluidSynth frontend with RTP-MIDI and Network MIDI 2.0 support. Runs on Windows, macOS and Raspberry Pi OS
   * [XunScore](https://www.xunscore.cn/index_en.html) - A music notation software.
   * [Z-Maestro](http://www.z-sys.org/products/zmaestro) - Windows application which aims to be similar to Apple Garageband by Zachary Northrup.
 
